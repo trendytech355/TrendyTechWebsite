@@ -23,6 +23,18 @@
   const section = (title, body) => `<section class="panel"><h2>${esc(title)}</h2>${body}</section>`;
   const sourceLink = (href, label) => `<a class="text-link" href="${href}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
 
+  const tutorialLink = '<a href="/apps/qurankareem/tutorials/" hreflang="en">Tutorials</a>';
+  const latestFeatures = [
+    ['Reading and appearance', 'Choose the Madinah or Qatar Mushaf, read in single-page, two-page, or reflow layouts, and adjust colors, bold text, night mode, and auto-scroll. Search Quran words and jump straight to an ayah.'],
+    ['Recitation and learning', 'Choose a reciter, play one ayah or continue listening, repeat verses, and listen in the background. Learn Tilawa lets you practice word by word, and Learn Tajweed and the color-coded Mushaf help you study recitation rules.'],
+    ['Tafsir, translation, and stories', 'Read tafsir, translations, and transliteration, browse Quran stories, and optionally discuss an ayah with AI. Download supported recitations, tafsir, translations, and Mushaf content for offline use.'],
+    ['Personal reading and Khatma', 'Keep separate Mushafs with their own reading progress, bookmarks, notes, and favorites. Plan a Khatma around your target and reading days, choose how progress is saved, and set reminders.'],
+    ['Sharing and daily use', 'Share an ayah as a card, share reading or Khatma progress, and use Read Together for recitation and memorisation groups. Find the Qibla and set a Friday reminder for Surah Al-Kahf.'],
+  ];
+  const featureOverview = '<section class="panel" lang="en" dir="ltr"><h2>Feature overview</h2><p>Some features depend on your app version, device, or reading mode.</p>' +
+    latestFeatures.map(([title, description]) => '<h3>' + esc(title) + '</h3>' + paragraph(description)).join('') +
+    '<p>' + tutorialLink + '</p></section>';
+
   function render(t) {
     const legal = window.qkLegalTranslations[language] || window.qkLegalTranslations.en;
     document.documentElement.lang = language;
@@ -31,7 +43,7 @@
     const pageTitle = ({home:t.homeTitle,privacy:t.privacyTitle,deletion:t.deletionTitle,about:t.aboutTitle,aiGuide:guide?.title,terms:legal.termsTitle})[page];
     document.title = `${t.app} — ${pageTitle || t.app}`;
     const select = `<label class="language"><span>${esc(t.language)}</span><select id="language" aria-label="${esc(t.language)}">${supported.map(([code,name]) => `<option value="${code}"${code === language ? ' selected' : ''}>${esc(name)}</option>`).join('')}</select></label>`;
-    const nav = `<nav class="nav" aria-label="${esc(t.app)}">${link('home',t.home,page==='home')}${link('privacy',t.privacy,page==='privacy')}${link('deletion',t.deletion,page==='deletion')}${link('about',t.about,page==='about')}${link('aiGuide',guideNavLabels[language] || guideNavLabels.en,page==='aiGuide')}</nav>`;
+    const nav = `<nav class="nav" aria-label="${esc(t.app)}">${link('home',t.home,page==='home')}${link('privacy',t.privacy,page==='privacy')}${link('deletion',t.deletion,page==='deletion')}${link('about',t.about,page==='about')}${link('aiGuide',guideNavLabels[language] || guideNavLabels.en,page==='aiGuide')}${tutorialLink}</nav>`;
     let content = '';
     if (page === 'terms') {
       content = `<header class="hero"><h1>${esc(legal.termsTitle)}</h1><p class="notice">${esc(t.translationNote)}</p></header><article class="panel">${legal.termsText.map(paragraph).join('')}<p>${sourceLink('https://www.apple.com/legal/internet-services/itunes/dev/stdeula/', 'Apple — Standard EULA')}</p><p>${link('privacy', t.privacy)}</p></article>`;
@@ -53,6 +65,7 @@
       const credits = `<section class="panel"><h2>${esc(t.sourcesTitle)}</h2>${paragraph(t.sourcesIntro)}<ul><li>${sourceLink('https://api-docs.quran.com/docs/tutorials/fonts/font-rendering/','Quran Foundation — QCF V4 Tajweed fonts')}: ${esc(t.qcfCredit)}</li><li>${sourceLink('https://github.com/quran-ws/quran-svg','quran-ws/quran-svg')}: ${esc(t.svgCredit)}</li><li>${sourceLink('https://tanzil.net/docs/Text_License','Tanzil Project — Quran text license')}: ${esc(t.tanzilCredit)}</li><li>${sourceLink('https://api-docs.quran.com/docs/api-reference/','Quran Foundation / Quran.com Content API')}: ${esc(t.tafsirCredit)}</li><li>${sourceLink('https://everyayah.com/','EveryAyah.com')} · ${sourceLink('https://alquran.cloud/','AlQuran Cloud')}: ${esc(t.recitationCredit)}</li></ul><p>${esc(t.sourceTerms)}</p><p>${link('privacy',t.privacy)} · ${link('deletion',t.deletion)}</p></section>`;
       content = `<header class="hero"><h1>${esc(t.aboutTitle)}</h1>${paragraph(t.aboutIntro)}<p class="notice">${esc(t.translationNote)}</p></header>${section(t.readingTitle,paragraph(t.readingText))}${section(t.tajwidTitle,paragraph(t.tajwidText))}${section(t.tafsirTitle,paragraph(t.tafsirText))}${section(t.personalTitle,paragraph(t.personalText))}${section(t.aiTitle,paragraph(t.aiText))}${credits}`;
     }
+    if (page === 'about') content += featureOverview;
     document.getElementById('app').innerHTML = `<div class="top"><a class="brand" href="${hrefs.home}?lang=${language}"><img class="brand-icon" src="${root}quran-kareem-icon.png" alt=""><span>${esc(t.app)}</span></a>${select}</div>${nav}${content}<footer class="footer"><p>${esc(t.contact)}: <a class="ltr" href="mailto:trendytech355@gmail.com">trendytech355@gmail.com</a></p><p>${link('privacy',t.privacy)} · ${link('deletion',t.deletion)} · ${link('about',t.about)} · ${link('aiGuide',guideNavLabels[language] || guideNavLabels.en)}</p></footer>`;
     if (page === 'privacy') document.querySelector('article.panel').insertAdjacentHTML('beforeend', `<h2>${esc(legal.diagnosticsTitle)}</h2>${paragraph(legal.diagnosticsText)}<h2>${esc(legal.retentionTitle)}</h2>${paragraph(legal.retentionText)}`);
     if (page === 'deletion') document.querySelector('article.panel').insertAdjacentHTML('beforeend', `<h2>${esc(legal.retentionTitle)}</h2>${paragraph(legal.retentionText)}`);

@@ -22,3 +22,5 @@ Existing game URLs, including case-sensitive `/PipeCraft/about.html`, `/PipeCraf
 4. Review, commit, and push the resulting static files. Adding a project updates its category catalog; the homepage remains focused on the studio and categories.
 
 Support uses `trendytech355@gmail.com` with project-specific email subjects. Buttons open the visitor's email application; messages are not sent by this website.
+
+Quran Kareem web tutorials live under `/apps/qurankareem/tutorials/`. The written guides follow the app’s User Guide walkthroughs, feature tips, and reader gesture onboarding. Keep the individual URLs stable when refreshing the instructions.
