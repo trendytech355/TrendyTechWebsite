@@ -62,7 +62,7 @@
         "أين تجد خطة الختمة، وكيف تنشئها، وما معنى كل خيار فيها.",
         [
           "اضغط على زر المحفوظات في الشريط.",
-          "اضغط «Khatma». تجدها أيضًا في الصفحة الرئيسية.",
+          "اضغط «خطة الختمة». تجدها أيضًا في الصفحة الرئيسية.",
           "اضغط «إنشاء خطة» لتفتح خيارات الخطة. لديك خطة هنا. اضغط زر التعديل (القلم) لترى خياراتها. لن يتغير شيء إلا إذا حفظت.",
           "صفحة البداية: الصفحة التي تبدأ منها ختمتك.",
           "الهدف: اختر تاريخ الانتهاء فيحسب التطبيق وردك اليومي، أو اختر عدد الصفحات اليومي فيحسب تاريخ الانتهاء.",
@@ -81,7 +81,7 @@
           "«العلامات المرجعية»: احفظ موضع الآية المحددة لترجع إليه لاحقًا، وتصفّح علاماتك المحفوظة.",
           "«المفضلة»: أضف الآية المحددة إلى آياتك المفضلة، واقرأها متى شئت.",
           "«الملاحظات»: اكتب ملاحظة على الآية المحددة، وارجع إلى ملاحظاتك.",
-          "«Khatma»: أنشئ خطة لختم القرآن وتابع تقدمك فيها.",
+          "«خطة الختمة»: أنشئ خطة لختم القرآن وتابع تقدمك فيها.",
           "«مصاحفي»: أكثر من مصحف، لكل واحد صفحته وعلاماته وملاحظاته."
         ]
       ],
@@ -257,7 +257,23 @@
         ]
       ]
     },
-    "home": "الصفحة الرئيسية"
+    "home": "الصفحة الرئيسية",
+    "screens": {
+      "home": "الصفحة الرئيسية",
+      "reader": "المصحف",
+      "recite": "تلاوة الآية",
+      "appearance": "المظهر",
+      "modes": "أوضاع القراءة",
+      "search": "البحث في القرآن",
+      "saved": "المحفوظات",
+      "khatma": "خطة الختمة",
+      "settings": "الإعدادات",
+      "offline": "التنزيل والمحتوى دون اتصال",
+      "ayahOptions": "خيارات الآية",
+      "contents": "الفهرس"
+    },
+    "shotStep": "لقطة شاشة: {screen}. موضع الخطوة {n} مميَّز.",
+    "shotTip": "لقطة شاشة: {screen}. موضع هذا الإرشاد مميَّز."
   },
   "en": {
     "title": "User guide",
@@ -271,7 +287,7 @@
           "Tap any ayah on the page to select it.",
           "Tap the recitation button in the bar to open the recitation menu.",
           "Tap the reciter’s name to pick another one, or tap “Next” to keep this one.",
-          "Choose “Play ayah” to hear only the selected ayah, or “Continue recitation” to keep going after it."
+          "Choose “Play ayah once” to hear only the selected ayah, or “Continue recitation” to keep going after it."
         ]
       ],
       "mushaf-edition": [
@@ -309,12 +325,12 @@
         [
           "Tap the appearance button in the bar to open the Appearance menu.",
           "Tap “Mushaf appearance”.",
-          "Tap “Customize or Change text color”.",
+          "Tap “Customise”.",
           "Choose a colour; the Mushaf page shows it straight away.",
           "To go back to the original colours: tap the back arrow, then “Default view”. Or tap “Next” to keep your colour.",
           "Tap the back arrow until you reach the Appearance menu.",
           "“Bold text” is turned on or off here. Try it if you like, then tap “Next”.",
-          "“Colored Mushaf” is turned on or off here. Try it if you like, then tap “Next”."
+          "“Colour-coded Mushaf” is turned on or off here. Try it if you like, then tap “Next”."
         ]
       ],
       "khatma-plan": [
@@ -322,7 +338,7 @@
         "Where the Khatma plan is, how to create one, and what each option means.",
         [
           "Tap the saved items button in the bar.",
-          "Tap “Khatma”. It is also on the home page.",
+          "Tap “Khatma plan”. It is also on the home page.",
           "Tap “Create plan” to open the plan’s options. You already have a plan here. Tap the edit button (the pencil) to see its options. Nothing changes unless you save.",
           "Start page: the page your khatma begins from.",
           "Goal: choose a finish date and the app works out your daily pages, or choose the daily pages and it works out the finish date.",
@@ -339,9 +355,9 @@
           "Tap any ayah on the page to select it.",
           "Tap the saved items button in the bar.",
           "“Bookmarks”: keep the selected ayah’s place to come back to later, and browse your bookmarks.",
-          "“Favorites”: add the selected ayah to your favourite ayahs, and read them any time.",
+          "“Favourites”: add the selected ayah to your favourite ayahs, and read them any time.",
           "“Notes”: write a note on the selected ayah, and go back to your notes.",
-          "“Khatma”: make a plan to complete the Quran and follow your progress.",
+          "“Khatma plan”: make a plan to complete the Quran and follow your progress.",
           "“My Mushafs”: more than one Mushaf, each with its own page, bookmarks and notes."
         ]
       ],
@@ -517,7 +533,23 @@
         ]
       ]
     },
-    "home": "Home page"
+    "home": "Home page",
+    "screens": {
+      "home": "Home page",
+      "reader": "Mushaf",
+      "recite": "Recite ayah",
+      "appearance": "Appearance",
+      "modes": "Reading modes",
+      "search": "Search Quran",
+      "saved": "Saved items",
+      "khatma": "Khatma plan",
+      "settings": "Settings",
+      "offline": "Downloads and offline content",
+      "ayahOptions": "Ayah options",
+      "contents": "Contents"
+    },
+    "shotStep": "Screenshot: {screen}. The control for step {n} is highlighted.",
+    "shotTip": "Screenshot: {screen}. The control for this tip is highlighted."
   },
   "ur": {
     "title": "استعمال کی رہنمائی",
@@ -531,7 +563,7 @@
           "صفحے پر کسی بھی آیت پر ٹیپ کر کے اسے منتخب کریں۔",
           "تلاوت کا مینو کھولنے کے لیے بار میں تلاوت کے بٹن پر ٹیپ کریں۔",
           "دوسرا قاری چننے کے لیے قاری کے نام پر ٹیپ کریں، یا اسی کو رکھنے کے لیے «اگلا» دبائیں۔",
-          "صرف منتخب آیت سننے کے لیے «Play ayah» چنیں، یا اس کے بعد تلاوت جاری رکھنے کے لیے «تلاوت آگے جاری رکھیں»۔"
+          "صرف منتخب آیت سننے کے لیے «ایک بار آیہ بجاو» چنیں، یا اس کے بعد تلاوت جاری رکھنے کے لیے «تلاوت جاری رکھیں»۔"
         ]
       ],
       "mushaf-edition": [
@@ -568,13 +600,13 @@
         "رنگ اپنی پسند کے کریں، پھر طے شدہ حالت پر واپس آئیں، اور موٹے خط اور رنگین مصحف کو جانیں۔",
         [
           "ظاہری شکل کا مینو کھولنے کے لیے بار میں ظاہری شکل کے بٹن پر ٹیپ کریں۔",
-          "«Mushaf appearance» پر ٹیپ کریں۔",
-          "«Customize or Change text color» پر ٹیپ کریں۔",
+          "«مصحف کی ظاہری شکل» پر ٹیپ کریں۔",
+          "«حسب ضرورت» پر ٹیپ کریں۔",
           "کوئی رنگ چنیں؛ مصحف کا صفحہ اسے فوراً دکھائے گا۔",
-          "اصل رنگوں پر واپس جانے کے لیے: واپسی کے تیر پر، پھر «Default view» پر ٹیپ کریں۔ یا اپنا رنگ رکھنے کے لیے «اگلا» دبائیں۔",
+          "اصل رنگوں پر واپس جانے کے لیے: واپسی کے تیر پر، پھر «طے شدہ منظر» پر ٹیپ کریں۔ یا اپنا رنگ رکھنے کے لیے «اگلا» دبائیں۔",
           "واپسی کے تیر پر ٹیپ کرتے رہیں یہاں تک کہ ظاہری شکل کے مینو تک پہنچ جائیں۔",
           "«موٹا متن» یہاں سے چالو یا بند ہوتا ہے۔ چاہیں تو آزمائیں، پھر «اگلا» دبائیں۔",
-          "«Colored Mushaf» یہاں سے چالو یا بند ہوتا ہے۔ چاہیں تو آزمائیں، پھر «اگلا» دبائیں۔"
+          "«رنگین مصحف» یہاں سے چالو یا بند ہوتا ہے۔ چاہیں تو آزمائیں، پھر «اگلا» دبائیں۔"
         ]
       ],
       "khatma-plan": [
@@ -582,14 +614,14 @@
         "ختم کا منصوبہ کہاں ہے، کیسے بنتا ہے، اور ہر اختیار کا کیا مطلب ہے۔",
         [
           "بار میں محفوظات کے بٹن پر ٹیپ کریں۔",
-          "«Khatma» پر ٹیپ کریں۔ یہ ہوم صفحے پر بھی ہے۔",
+          "«ختم قرآن کا منصوبہ» پر ٹیپ کریں۔ یہ ہوم صفحے پر بھی ہے۔",
           "منصوبے کے اختیارات کھولنے کے لیے «منصوبہ بنائیں» پر ٹیپ کریں۔ یہاں آپ کا منصوبہ پہلے سے موجود ہے۔ اس کے اختیارات دیکھنے کے لیے ترمیم کے بٹن (قلم) پر ٹیپ کریں۔ محفوظ کیے بغیر کچھ نہیں بدلے گا۔",
           "آغاز کا صفحہ: وہ صفحہ جہاں سے آپ کا ختم شروع ہوتا ہے۔",
           "ہدف: اختتام کی تاریخ چنیں تو ایپ روزانہ کے صفحات نکالے گی، یا روزانہ کے صفحات چنیں تو وہ اختتام کی تاریخ نکالے گی۔",
           "مطالعے کے دن: جن دنوں آپ نہیں پڑھتے انہیں ہٹا دیں، صفحات باقی دنوں پر تقسیم ہو جائیں گے۔",
           "پیش رفت محفوظ کرنا۔ «پیش رفت محفوظ کریں» بٹن سے: صرف بٹن دبانے پر محفوظ ہوتی ہے۔ بند کرتے وقت خودکار: آپ کی پیش رفت کھلے صفحے سے پہلے والے صفحے تک محفوظ ہوتی ہے، تاکہ واپسی پر وہیں سے جاری رکھیں۔ اگر آخری صفحہ کھلا ہو تو ختم مکمل شمار ہوتا ہے۔",
           "یاد دہانی: اسے چالو کریں اور وقت چنیں، ایپ آپ کو روزانہ کے صفحات یاد دلائے گی۔",
-          "منصوبہ محفوظ کرنے کے لیے «محفوظ» پر ٹیپ کریں، یا بغیر تبدیلی نکلنے کے لیے «Cancel» پر۔"
+          "منصوبہ محفوظ کرنے کے لیے «محفوظ کریں» پر ٹیپ کریں، یا بغیر تبدیلی نکلنے کے لیے «منسوخ» پر۔"
         ]
       ],
       "saved-items": [
@@ -598,11 +630,11 @@
         [
           "صفحے پر کسی بھی آیت پر ٹیپ کر کے اسے منتخب کریں۔",
           "بار میں محفوظات کے بٹن پر ٹیپ کریں۔",
-          "«Bookmarks»: منتخب آیت کی جگہ محفوظ کریں تاکہ بعد میں واپس آ سکیں، اور اپنے نشانات دیکھیں۔",
-          "«Favorites»: منتخب آیت کو اپنی پسندیدہ آیات میں شامل کریں، اور جب چاہیں پڑھیں۔",
-          "«Notes»: منتخب آیت پر نوٹ لکھیں، اور اپنے نوٹس دوبارہ دیکھیں۔",
-          "«Khatma»: قرآن ختم کرنے کا منصوبہ بنائیں اور اپنی پیش رفت دیکھیں۔",
-          "«My Mushafs»: ایک سے زیادہ مصحف، ہر ایک کا اپنا صفحہ، نشانات اور نوٹس۔"
+          "«نشانات»: منتخب آیت کی جگہ محفوظ کریں تاکہ بعد میں واپس آ سکیں، اور اپنے نشانات دیکھیں۔",
+          "«پسندیدہ»: منتخب آیت کو اپنی پسندیدہ آیات میں شامل کریں، اور جب چاہیں پڑھیں۔",
+          "«نوٹس»: منتخب آیت پر نوٹ لکھیں، اور اپنے نوٹس دوبارہ دیکھیں۔",
+          "«ختم قرآن کا منصوبہ»: قرآن ختم کرنے کا منصوبہ بنائیں اور اپنی پیش رفت دیکھیں۔",
+          "«میرے مصاحف»: ایک سے زیادہ مصحف، ہر ایک کا اپنا صفحہ، نشانات اور نوٹس۔"
         ]
       ],
       "offline-use": [
@@ -610,11 +642,11 @@
         "آف لائن مواد کے صفحے تک کیسے پہنچیں، اور مصاحف اور تلاوتیں کیسے ڈاؤن لوڈ کریں۔",
         [
           "بار میں ترتیبات کے بٹن پر ٹیپ کریں۔",
-          "«Downloads and offline content» پر ٹیپ کریں۔",
+          "«ڈاؤن لوڈ اور آف لائن مواد» پر ٹیپ کریں۔",
           "مطالعہ ہمیشہ تیار ہے: مدینہ مصحف ایپ کے اندر موجود ہے اور کچھ ڈاؤن لوڈ کیے بغیر انٹرنیٹ کے بغیر چلتا ہے۔",
           "«تجوید کا موٹا متن»: اختیاری ڈاؤن لوڈ، صرف تب درکار ہے جب آپ تجوید مصحف میں موٹا خط چاہیں۔",
           "«قطر مصحف»: اسے یہاں سے ایک بار ڈاؤن لوڈ کریں، پھر یہ انٹرنیٹ کے بغیر چلتا ہے۔",
-          "«Offline recitations»: قاری چنیں، پھر انٹرنیٹ کے بغیر سننے کے لیے پورا قرآن یا صرف موجودہ پارہ ڈاؤن لوڈ کریں۔"
+          "«آف لائن تلاوتیں»: قاری چنیں، پھر انٹرنیٹ کے بغیر سننے کے لیے پورا قرآن یا صرف موجودہ پارہ ڈاؤن لوڈ کریں۔"
         ]
       ],
       "tips/tips-page": [
@@ -777,7 +809,23 @@
         ]
       ]
     },
-    "home": "ہوم صفحہ"
+    "home": "ہوم صفحہ",
+    "screens": {
+      "home": "ہوم صفحہ",
+      "reader": "مصحف",
+      "recite": "آیت سنائیں",
+      "appearance": "ظاہری شکل",
+      "modes": "پڑھنے کے انداز",
+      "search": "قرآن میں تلاش کریں",
+      "saved": "محفوظ شدہ اشیاء",
+      "khatma": "ختم قرآن کا منصوبہ",
+      "settings": "ترتیبات",
+      "offline": "ڈاؤن لوڈ اور آف لائن مواد",
+      "ayahOptions": "آیت کے اختیارات",
+      "contents": "فہرست"
+    },
+    "shotStep": "اسکرین شاٹ: {screen}۔ مرحلہ {n} کی جگہ نمایاں ہے۔",
+    "shotTip": "اسکرین شاٹ: {screen}۔ اس مشورے کی جگہ نمایاں ہے۔"
   },
   "tr": {
     "title": "Kullanım kılavuzu",
@@ -791,7 +839,7 @@
           "Seçmek için sayfadaki herhangi bir ayete dokunun.",
           "Tilavet menüsünü açmak için çubuktaki tilavet düğmesine dokunun.",
           "Başka bir kâri seçmek için kârinin adına dokunun veya bunu korumak için “İleri”ye dokunun.",
-          "Yalnızca seçili ayeti dinlemek için “Play ayah”, ardından devam etmesi için “Tilavete sonraki ayetlerle devam et” seçin."
+          "Yalnızca seçili ayeti dinlemek için “Ayeti bir kez dinle”, ardından devam etmesi için “Okumaya devam et” seçin."
         ]
       ],
       "mushaf-edition": [
@@ -828,13 +876,13 @@
         "Renkleri özelleştirin, varsayılana dönün; kalın yazıyı ve renkli Mushafı tanıyın.",
         [
           "Görünüm menüsünü açmak için çubuktaki görünüm düğmesine dokunun.",
-          "“Mushaf appearance” öğesine dokunun.",
-          "“Customize or Change text color” öğesine dokunun.",
+          "“Mushaf görünümü” öğesine dokunun.",
+          "“Özelleştir” öğesine dokunun.",
           "Bir renk seçin; Mushaf sayfasında hemen görünür.",
-          "Özgün renklere dönmek için: geri okuna, sonra “Default view” öğesine dokunun. Renginizi korumak için “İleri”ye dokunun.",
+          "Özgün renklere dönmek için: geri okuna, sonra “Varsayılan görünüm” öğesine dokunun. Renginizi korumak için “İleri”ye dokunun.",
           "Görünüm menüsüne ulaşana kadar geri okuna dokunun.",
           "“Kalın yazı” buradan açılıp kapatılır. İsterseniz deneyin, sonra “İleri”ye dokunun.",
-          "“Colored Mushaf” buradan açılıp kapatılır. İsterseniz deneyin, sonra “İleri”ye dokunun."
+          "“Renk kodlu Mushaf” buradan açılıp kapatılır. İsterseniz deneyin, sonra “İleri”ye dokunun."
         ]
       ],
       "khatma-plan": [
@@ -842,14 +890,14 @@
         "Hatim planı nerede, nasıl oluşturulur ve her seçenek ne anlama gelir.",
         [
           "Çubuktaki kaydedilenler düğmesine dokunun.",
-          "“Khatma” öğesine dokunun. Ana sayfada da bulunur.",
+          "“Hatim planı” öğesine dokunun. Ana sayfada da bulunur.",
           "Plan seçeneklerini açmak için “Plan oluştur” öğesine dokunun. Burada zaten bir planınız var. Seçeneklerini görmek için düzenle düğmesine (kalem) dokunun. Kaydetmedikçe hiçbir şey değişmez.",
           "Başlangıç sayfası: hatminizin başladığı sayfa.",
           "Hedef: bir bitiş tarihi seçin, uygulama günlük sayfanızı hesaplar; ya da günlük sayfa sayısını seçin, bitiş tarihini hesaplar.",
           "Okuma günleri: okumadığınız günlerin işaretini kaldırın; sayfalar diğer günlere dağıtılır.",
           "İlerlemeyi kaydetme. “İlerlemeyi kaydet” düğmesiyle: yalnızca düğmeye bastığınızda kaydedilir. Kapatırken otomatik: ilerlemeniz açık sayfadan önceki sayfaya kadar kaydedilir; döndüğünüzde açık sayfadan devam edersiniz. Son sayfa açıksa hatim tamamlanmış sayılır.",
           "Hatırlatıcı: açın ve bir saat seçin; uygulama günlük sayfalarınızı hatırlatır.",
-          "Planı kaydetmek için “Kaydet” öğesine, değişiklik yapmadan çıkmak için “Cancel” öğesine dokunun."
+          "Planı kaydetmek için “Kaydet” öğesine, değişiklik yapmadan çıkmak için “İptal” öğesine dokunun."
         ]
       ],
       "saved-items": [
@@ -858,11 +906,11 @@
         [
           "Seçmek için sayfadaki herhangi bir ayete dokunun.",
           "Çubuktaki kaydedilenler düğmesine dokunun.",
-          "“Bookmarks”: seçili ayetin yerini sonra dönmek için kaydedin ve yer imlerinize göz atın.",
-          "“Favorites”: seçili ayeti favori ayetlerinize ekleyin ve istediğiniz zaman okuyun.",
-          "“Notes”: seçili ayete not yazın ve notlarınıza dönün.",
-          "“Khatma”: Kur’an’ı hatmetmek için plan yapın ve ilerlemenizi izleyin.",
-          "“My Mushafs”: birden fazla mushaf; her birinin kendi sayfası, yer imleri ve notları vardır."
+          "“Yer imleri”: seçili ayetin yerini sonra dönmek için kaydedin ve yer imlerinize göz atın.",
+          "“Favoriler”: seçili ayeti favori ayetlerinize ekleyin ve istediğiniz zaman okuyun.",
+          "“Notlar”: seçili ayete not yazın ve notlarınıza dönün.",
+          "“Hatim planı”: Kur’an’ı hatmetmek için plan yapın ve ilerlemenizi izleyin.",
+          "“Mushaflarım”: birden fazla mushaf; her birinin kendi sayfası, yer imleri ve notları vardır."
         ]
       ],
       "offline-use": [
@@ -870,11 +918,11 @@
         "Çevrimdışı içerik sayfasına nasıl gidilir, mushaflar ve tilavetler nasıl indirilir.",
         [
           "Çubuktaki ayarlar düğmesine dokunun.",
-          "“Downloads and offline content” öğesine dokunun.",
+          "“İndirilenler ve çevrimdışı içerik” öğesine dokunun.",
           "Okuma her zaman hazır: Medine Mushafı uygulamanın içindedir ve hiçbir şey indirmeden internetsiz çalışır.",
           "“Kalın tecvid yazısı”: isteğe bağlı bir indirme; yalnızca Tecvid Mushafında kalın yazı isterseniz gerekir.",
           "“Katar Mushafı”: buradan bir kez indirin; sonra internetsiz çalışır.",
-          "“Offline recitations”: kâriyi seçin, sonra internetsiz dinlemek için Kur’an’ın tamamını ya da yalnızca geçerli cüzü indirin."
+          "“Çevrimdışı tilavetler”: kâriyi seçin, sonra internetsiz dinlemek için Kur’an’ın tamamını ya da yalnızca geçerli cüzü indirin."
         ]
       ],
       "tips/tips-page": [
@@ -1037,7 +1085,23 @@
         ]
       ]
     },
-    "home": "Ana sayfa"
+    "home": "Ana sayfa",
+    "screens": {
+      "home": "Ana sayfa",
+      "reader": "Mushaf",
+      "recite": "Ayeti oku",
+      "appearance": "Görünüm",
+      "modes": "Okuma modları",
+      "search": "Kur’an’da ara",
+      "saved": "Kayıtlı öğeler",
+      "khatma": "Hatim planı",
+      "settings": "Ayarlar",
+      "offline": "İndirilenler ve çevrimdışı içerik",
+      "ayahOptions": "Ayet seçenekleri",
+      "contents": "İçindekiler"
+    },
+    "shotStep": "Ekran görüntüsü: {screen}. {n}. adımın yeri vurgulanmıştır.",
+    "shotTip": "Ekran görüntüsü: {screen}. Bu ipucunun yeri vurgulanmıştır."
   },
   "fr": {
     "title": "Guide d’utilisation",
@@ -1051,7 +1115,7 @@
           "Touchez un verset de la page pour le sélectionner.",
           "Touchez le bouton de récitation dans la barre pour ouvrir son menu.",
           "Touchez le nom du récitateur pour en choisir un autre, ou « Suivant » pour le garder.",
-          "Choisissez « Play ayah » pour n’écouter que le verset sélectionné, ou « Continuer la récitation » pour continuer ensuite."
+          "Choisissez « Joue à Ayah une fois » pour n’écouter que le verset sélectionné, ou « Continuer la récitation » pour continuer ensuite."
         ]
       ],
       "mushaf-edition": [
@@ -1088,13 +1152,13 @@
         "Personnalisez les couleurs, revenez au réglage par défaut, et découvrez la police en gras et le mushaf en couleurs.",
         [
           "Touchez le bouton d’apparence dans la barre pour ouvrir le menu Apparence.",
-          "Touchez « Mushaf appearance ».",
-          "Touchez « Customize or Change text color ».",
+          "Touchez « Apparence du Mushaf ».",
+          "Touchez « Personnaliser ».",
           "Choisissez une couleur ; la page du mushaf l’affiche aussitôt.",
-          "Pour revenir aux couleurs d’origine : touchez la flèche de retour, puis « Default view ». Ou « Suivant » pour garder votre couleur.",
+          "Pour revenir aux couleurs d’origine : touchez la flèche de retour, puis « Vue par défaut ». Ou « Suivant » pour garder votre couleur.",
           "Touchez la flèche de retour jusqu’au menu Apparence.",
           "« Texte en gras » s’active ou se désactive ici. Essayez si vous voulez, puis touchez « Suivant ».",
-          "« Colored Mushaf » s’active ou se désactive ici. Essayez si vous voulez, puis touchez « Suivant »."
+          "« Mushaf avec code couleur » s’active ou se désactive ici. Essayez si vous voulez, puis touchez « Suivant »."
         ]
       ],
       "khatma-plan": [
@@ -1102,14 +1166,14 @@
         "Où se trouve le plan de khatma, comment en créer un et ce que signifie chaque option.",
         [
           "Touchez le bouton des éléments enregistrés dans la barre.",
-          "Touchez « Khatma ». Il se trouve aussi sur la page d’accueil.",
+          "Touchez « Plan de khatma ». Il se trouve aussi sur la page d’accueil.",
           "Touchez « Créer un plan » pour ouvrir les options du plan. Vous avez déjà un plan ici. Touchez le bouton de modification (le crayon) pour voir ses options. Rien ne change sans enregistrement.",
           "Page de départ : la page où commence votre khatma.",
           "Objectif : choisissez une date de fin et l’application calcule vos pages par jour, ou choisissez les pages par jour et elle calcule la date de fin.",
           "Jours de lecture : décochez les jours où vous ne lisez pas, les pages sont réparties sur les autres.",
           "Enregistrement de la progression. Avec le bouton « Enregistrer la progression » : enregistrée seulement quand vous appuyez sur le bouton. Automatiquement à la fermeture : votre progression est enregistrée jusqu’à la page précédant la page ouverte, pour reprendre à celle-ci à votre retour. Si la dernière page est ouverte, la khatma compte comme terminée.",
           "Rappel : activez-le et choisissez une heure, l’application vous rappelle vos pages du jour.",
-          "Touchez « Enregistrer » pour enregistrer le plan, ou « Cancel » pour sortir sans rien changer."
+          "Touchez « Enregistrer » pour enregistrer le plan, ou « Annuler » pour sortir sans rien changer."
         ]
       ],
       "saved-items": [
@@ -1118,11 +1182,11 @@
         [
           "Touchez un verset de la page pour le sélectionner.",
           "Touchez le bouton des éléments enregistrés dans la barre.",
-          "« Bookmarks » : gardez la place du verset sélectionné pour y revenir, et parcourez vos signets.",
-          "« Favorites » : ajoutez le verset sélectionné à vos versets favoris et relisez-les quand vous voulez.",
+          "« Signets » : gardez la place du verset sélectionné pour y revenir, et parcourez vos signets.",
+          "« Favoris » : ajoutez le verset sélectionné à vos versets favoris et relisez-les quand vous voulez.",
           "« Notes » : écrivez une note sur le verset sélectionné et retrouvez vos notes.",
-          "« Khatma » : créez un plan pour terminer le Coran et suivez votre progression.",
-          "« My Mushafs » : plusieurs mushafs, chacun avec sa page, ses signets et ses notes."
+          "« Plan de khatma » : créez un plan pour terminer le Coran et suivez votre progression.",
+          "« Mes Mushafs » : plusieurs mushafs, chacun avec sa page, ses signets et ses notes."
         ]
       ],
       "offline-use": [
@@ -1130,11 +1194,11 @@
         "Comment ouvrir la page du contenu hors ligne et télécharger les mushafs et les récitations.",
         [
           "Touchez le bouton des réglages dans la barre.",
-          "Touchez « Downloads and offline content ».",
+          "Touchez « Téléchargements et contenu hors ligne ».",
           "La lecture est toujours prête : le mushaf de Médine est dans l’application et fonctionne sans internet, sans rien télécharger.",
           "« Texte Tajwid en gras » : téléchargement facultatif, utile seulement si vous voulez le texte gras dans le mushaf Tajwid.",
           "« Moushaf du Qatar » : téléchargez-le ici une fois, il fonctionne ensuite sans internet.",
-          "« Offline recitations » : choisissez le récitateur, puis téléchargez tout le Coran ou seulement le juz en cours pour l’écouter sans internet."
+          "« Récitations hors ligne » : choisissez le récitateur, puis téléchargez tout le Coran ou seulement le juz en cours pour l’écouter sans internet."
         ]
       ],
       "tips/tips-page": [
@@ -1297,7 +1361,23 @@
         ]
       ]
     },
-    "home": "Page d’accueil"
+    "home": "Page d’accueil",
+    "screens": {
+      "home": "Page d’accueil",
+      "reader": "Mouchaf",
+      "recite": "Réciter l’ayah",
+      "appearance": "Apparence",
+      "modes": "Modes de lecture",
+      "search": "Rechercher dans le Coran",
+      "saved": "Éléments enregistrés",
+      "khatma": "Plan de khatma",
+      "settings": "Paramètres",
+      "offline": "Téléchargements et contenu hors ligne",
+      "ayahOptions": "Options de l’ayah",
+      "contents": "Sommaire"
+    },
+    "shotStep": "Capture d’écran : {screen}. L’élément de l’étape {n} est mis en évidence.",
+    "shotTip": "Capture d’écran : {screen}. L’élément de cette astuce est mis en évidence."
   },
   "es": {
     "title": "Guía de uso",
@@ -1311,7 +1391,7 @@
           "Toca cualquier aleya de la página para seleccionarla.",
           "Toca el botón de recitación de la barra para abrir su menú.",
           "Toca el nombre del recitador para elegir otro, o «Siguiente» para mantenerlo.",
-          "Elige «Play ayah» para oír solo la aleya seleccionada, o «Continuar la recitación» para seguir después."
+          "Elige «Juega ayah una vez» para oír solo la aleya seleccionada, o «Continuar recitando» para seguir después."
         ]
       ],
       "mushaf-edition": [
@@ -1348,13 +1428,13 @@
         "Personaliza los colores, vuelve al modo predeterminado y conoce la letra en negrita y el mushaf en color.",
         [
           "Toca el botón de apariencia de la barra para abrir el menú Apariencia.",
-          "Toca «Mushaf appearance».",
-          "Toca «Customize or Change text color».",
+          "Toca «Apariencia del Mushaf».",
+          "Toca «Personalizar».",
           "Elige un color; la página del mushaf lo muestra al instante.",
-          "Para volver a los colores originales: toca la flecha atrás y luego «Default view». O «Siguiente» para mantener tu color.",
+          "Para volver a los colores originales: toca la flecha atrás y luego «Vista predeterminada». O «Siguiente» para mantener tu color.",
           "Toca la flecha atrás hasta llegar al menú Apariencia.",
           "«Texto en negrita» se activa o desactiva aquí. Pruébalo si quieres y toca «Siguiente».",
-          "«Colored Mushaf» se activa o desactiva aquí. Pruébalo si quieres y toca «Siguiente»."
+          "«Mushaf con código de colores» se activa o desactiva aquí. Pruébalo si quieres y toca «Siguiente»."
         ]
       ],
       "khatma-plan": [
@@ -1362,14 +1442,14 @@
         "Dónde está el plan de jatma, cómo crearlo y qué significa cada opción.",
         [
           "Toca el botón de guardados de la barra.",
-          "Toca «Khatma». También está en la página de inicio.",
+          "Toca «Plan de lectura completa». También está en la página de inicio.",
           "Toca «Crear plan» para abrir las opciones del plan. Ya tienes un plan aquí. Toca el botón de edición (el lápiz) para ver sus opciones. Nada cambia si no guardas.",
           "Página de inicio: la página desde la que empieza tu jatma.",
           "Objetivo: elige una fecha de fin y la app calcula tus páginas diarias, o elige las páginas diarias y calcula la fecha de fin.",
           "Días de lectura: desmarca los días en que no lees y las páginas se reparten entre los demás.",
           "Guardar el progreso. Con el botón «Guardar progreso»: se guarda solo cuando pulsas el botón. Automáticamente al cerrar: tu progreso se guarda hasta la página anterior a la abierta, para continuar desde ella al volver. Si está abierta la última página, la jatma cuenta como completada.",
           "Recordatorio: actívalo y elige una hora, y la app te recuerda tus páginas diarias.",
-          "Toca «Guardar» para guardar el plan, o «Cancel» para salir sin cambios."
+          "Toca «Guardar» para guardar el plan, o «Cancelar» para salir sin cambios."
         ]
       ],
       "saved-items": [
@@ -1378,11 +1458,11 @@
         [
           "Toca cualquier aleya de la página para seleccionarla.",
           "Toca el botón de guardados de la barra.",
-          "«Bookmarks»: guarda el lugar de la aleya seleccionada para volver después y consulta tus marcadores.",
-          "«Favorites»: añade la aleya seleccionada a tus aleyas favoritas y léelas cuando quieras.",
-          "«Notes»: escribe una nota sobre la aleya seleccionada y vuelve a tus notas.",
-          "«Khatma»: crea un plan para completar el Corán y sigue tu progreso.",
-          "«My Mushafs»: más de un mushaf, cada uno con su página, sus marcadores y sus notas."
+          "«Marcadores»: guarda el lugar de la aleya seleccionada para volver después y consulta tus marcadores.",
+          "«Favoritos»: añade la aleya seleccionada a tus aleyas favoritas y léelas cuando quieras.",
+          "«Notas»: escribe una nota sobre la aleya seleccionada y vuelve a tus notas.",
+          "«Plan de lectura completa»: crea un plan para completar el Corán y sigue tu progreso.",
+          "«Mis Mushafs»: más de un mushaf, cada uno con su página, sus marcadores y sus notas."
         ]
       ],
       "offline-use": [
@@ -1390,11 +1470,11 @@
         "Cómo llegar a la página de contenido sin conexión y descargar los mushaf y las recitaciones.",
         [
           "Toca el botón de ajustes de la barra.",
-          "Toca «Downloads and offline content».",
+          "Toca «Descargas y contenido sin conexión».",
           "La lectura siempre está lista: el mushaf de Medina está dentro de la app y funciona sin internet, sin descargar nada.",
           "«Texto de Tajwid en negrita»: descarga opcional, necesaria solo si quieres texto en negrita en el mushaf de tajwid.",
           "«Mushaf de Catar»: descárgalo aquí una vez y después funciona sin internet.",
-          "«Offline recitations»: elige el recitador y descarga todo el Corán o solo el yuz actual para escucharlo sin internet."
+          "«Recitaciones sin conexión»: elige el recitador y descarga todo el Corán o solo el yuz actual para escucharlo sin internet."
         ]
       ],
       "tips/tips-page": [
@@ -1557,7 +1637,23 @@
         ]
       ]
     },
-    "home": "Página de inicio"
+    "home": "Página de inicio",
+    "screens": {
+      "home": "Página de inicio",
+      "reader": "Mushaf",
+      "recite": "Recitar aleya",
+      "appearance": "Apariencia",
+      "modes": "Modos de lectura",
+      "search": "Buscar en el Corán",
+      "saved": "Artículos guardados",
+      "khatma": "Plan de lectura completa",
+      "settings": "Configuración",
+      "offline": "Descargas y contenido sin conexión",
+      "ayahOptions": "Opciones de la aleya",
+      "contents": "Índice"
+    },
+    "shotStep": "Captura de pantalla: {screen}. El elemento del paso {n} está resaltado.",
+    "shotTip": "Captura de pantalla: {screen}. El elemento de este consejo está resaltado."
   },
   "hi": {
     "title": "उपयोग गाइड",
@@ -1571,7 +1667,7 @@
           "पेज पर किसी भी आयत पर टैप करके उसे चुनें।",
           "तिलावत मेनू खोलने के लिए बार में तिलावत बटन पर टैप करें।",
           "दूसरा क़ारी चुनने के लिए क़ारी के नाम पर टैप करें, या इसे ही रखने के लिए «आगे» दबाएँ।",
-          "सिर्फ़ चुनी हुई आयत सुनने के लिए «Play ayah» चुनें, या उसके बाद जारी रखने के लिए «तिलावत आगे जारी रखें»।"
+          "सिर्फ़ चुनी हुई आयत सुनने के लिए «एक बार अयाह खेलें» चुनें, या उसके बाद जारी रखने के लिए «पाठ जारी रखें»।"
         ]
       ],
       "mushaf-edition": [
@@ -1608,13 +1704,13 @@
         "रंग अपनी पसंद के करें, फिर डिफ़ॉल्ट पर लौटें, और मोटे फ़ॉन्ट व रंगीन मुसहफ़ को जानें।",
         [
           "रूप मेनू खोलने के लिए बार में रूप बटन पर टैप करें।",
-          "«Mushaf appearance» पर टैप करें।",
-          "«Customize or Change text color» पर टैप करें।",
+          "«मुसहफ़ का रूप» पर टैप करें।",
+          "«अनुकूलित करें» पर टैप करें।",
           "कोई रंग चुनें; मुसहफ़ का पेज उसे तुरंत दिखाएगा।",
-          "मूल रंगों पर लौटने के लिए: वापसी के तीर पर, फिर «Default view» पर टैप करें। या अपना रंग रखने के लिए «आगे» दबाएँ।",
+          "मूल रंगों पर लौटने के लिए: वापसी के तीर पर, फिर «डिफ़ॉल्ट दृश्य» पर टैप करें। या अपना रंग रखने के लिए «आगे» दबाएँ।",
           "रूप मेनू तक पहुँचने तक वापसी के तीर पर टैप करें।",
           "«मोटा पाठ» यहीं से चालू या बंद होता है। चाहें तो आज़माएँ, फिर «आगे» दबाएँ।",
-          "«Colored Mushaf» यहीं से चालू या बंद होता है। चाहें तो आज़माएँ, फिर «आगे» दबाएँ।"
+          "«रंग-कोड वाला मुसहफ़» यहीं से चालू या बंद होता है। चाहें तो आज़माएँ, फिर «आगे» दबाएँ।"
         ]
       ],
       "khatma-plan": [
@@ -1622,14 +1718,14 @@
         "ख़त्म की योजना कहाँ है, कैसे बनती है और हर विकल्प का क्या मतलब है।",
         [
           "बार में सहेजी गई चीज़ों के बटन पर टैप करें।",
-          "«Khatma» पर टैप करें। यह होम पेज पर भी है।",
+          "«ख़त्म योजना» पर टैप करें। यह होम पेज पर भी है।",
           "योजना के विकल्प खोलने के लिए «योजना बनाएँ» पर टैप करें। यहाँ आपकी योजना पहले से है। उसके विकल्प देखने के लिए संपादन बटन (पेंसिल) पर टैप करें। सहेजे बिना कुछ नहीं बदलेगा।",
           "शुरुआती पेज: वह पेज जहाँ से आपका ख़त्म शुरू होता है।",
           "लक्ष्य: समाप्ति की तारीख़ चुनें तो ऐप रोज़ के पेज निकालेगा, या रोज़ के पेज चुनें तो वह समाप्ति की तारीख़ निकालेगा।",
           "पढ़ने के दिन: जिन दिनों आप नहीं पढ़ते उन्हें हटा दें, पेज बाक़ी दिनों में बँट जाएँगे।",
           "प्रगति सहेजना। «प्रगति सहेजें» बटन से: केवल बटन दबाने पर सहेजी जाती है। बंद करते समय अपने-आप: आपकी प्रगति खुले पेज से पहले वाले पेज तक सहेजी जाती है, ताकि लौटने पर वहीं से जारी रखें। अगर आख़िरी पेज खुला हो तो ख़त्म पूरा माना जाता है।",
           "रिमाइंडर: इसे चालू करें और समय चुनें, ऐप आपको रोज़ के पेज याद दिलाएगा।",
-          "योजना सहेजने के लिए «सहेजें» पर टैप करें, या बिना बदलाव निकलने के लिए «Cancel» पर।"
+          "योजना सहेजने के लिए «सहेजें» पर टैप करें, या बिना बदलाव निकलने के लिए «रद्द करें» पर।"
         ]
       ],
       "saved-items": [
@@ -1638,11 +1734,11 @@
         [
           "पेज पर किसी भी आयत पर टैप करके उसे चुनें।",
           "बार में सहेजी गई चीज़ों के बटन पर टैप करें।",
-          "«Bookmarks»: चुनी हुई आयत की जगह बाद में लौटने के लिए सहेजें, और अपने बुकमार्क देखें।",
-          "«Favorites»: चुनी हुई आयत को अपनी पसंदीदा आयतों में जोड़ें, और जब चाहें पढ़ें।",
-          "«Notes»: चुनी हुई आयत पर नोट लिखें, और अपने नोट दोबारा देखें।",
-          "«Khatma»: क़ुरआन पूरा करने की योजना बनाएँ और अपनी प्रगति देखें।",
-          "«My Mushafs»: एक से ज़्यादा मुसहफ़, हर एक का अपना पेज, बुकमार्क और नोट।"
+          "«बुकमार्क»: चुनी हुई आयत की जगह बाद में लौटने के लिए सहेजें, और अपने बुकमार्क देखें।",
+          "«पसंदीदा»: चुनी हुई आयत को अपनी पसंदीदा आयतों में जोड़ें, और जब चाहें पढ़ें।",
+          "«नोट्स»: चुनी हुई आयत पर नोट लिखें, और अपने नोट दोबारा देखें।",
+          "«ख़त्म योजना»: क़ुरआन पूरा करने की योजना बनाएँ और अपनी प्रगति देखें।",
+          "«मेरे मुस्हफ़»: एक से ज़्यादा मुसहफ़, हर एक का अपना पेज, बुकमार्क और नोट।"
         ]
       ],
       "offline-use": [
@@ -1650,11 +1746,11 @@
         "ऑफ़लाइन सामग्री के पेज तक कैसे पहुँचें, और मुसहफ़ व तिलावतें कैसे डाउनलोड करें।",
         [
           "बार में सेटिंग्स के बटन पर टैप करें।",
-          "«Downloads and offline content» पर टैप करें।",
+          "«डाउनलोड और ऑफ़लाइन सामग्री» पर टैप करें।",
           "पढ़ना हमेशा तैयार है: मदीना मुसहफ़ ऐप के अंदर है और बिना कुछ डाउनलोड किए बिना इंटरनेट चलता है।",
           "«मोटा तजवीद पाठ»: वैकल्पिक डाउनलोड, केवल तब चाहिए जब आप तजवीद मुसहफ़ में मोटा पाठ चाहें।",
           "«क़तर मुसहफ़»: इसे यहाँ से एक बार डाउनलोड करें, फिर यह बिना इंटरनेट चलता है।",
-          "«Offline recitations»: क़ारी चुनें, फिर बिना इंटरनेट सुनने के लिए पूरा क़ुरआन या केवल मौजूदा पारा डाउनलोड करें।"
+          "«ऑफ़लाइन तिलावत»: क़ारी चुनें, फिर बिना इंटरनेट सुनने के लिए पूरा क़ुरआन या केवल मौजूदा पारा डाउनलोड करें।"
         ]
       ],
       "tips/tips-page": [
@@ -1817,7 +1913,23 @@
         ]
       ]
     },
-    "home": "होम पेज"
+    "home": "होम पेज",
+    "screens": {
+      "home": "होम पेज",
+      "reader": "मुसहफ़",
+      "recite": "आयत सुनें",
+      "appearance": "दिखावट",
+      "modes": "पढ़ने के मोड",
+      "search": "क़ुरआन में खोजें",
+      "saved": "सहेजे गए आइटम",
+      "khatma": "ख़त्म योजना",
+      "settings": "सेटिंग्स",
+      "offline": "डाउनलोड और ऑफ़लाइन सामग्री",
+      "ayahOptions": "आयत विकल्प",
+      "contents": "विषय सूची"
+    },
+    "shotStep": "स्क्रीनशॉट: {screen}। चरण {n} की जगह हाइलाइट की गई है।",
+    "shotTip": "स्क्रीनशॉट: {screen}। इस सुझाव की जगह हाइलाइट की गई है।"
   },
   "id": {
     "title": "Panduan penggunaan",
@@ -1831,7 +1943,7 @@
           "Ketuk ayat mana pun di halaman untuk memilihnya.",
           "Ketuk tombol tilawah di bilah untuk membuka menunya.",
           "Ketuk nama qari untuk memilih yang lain, atau ketuk “Lanjut” untuk tetap memakainya.",
-          "Pilih “Play ayah” untuk mendengar ayat terpilih saja, atau “Teruskan tilawah” agar berlanjut setelahnya."
+          "Pilih “Mainkan ayah sekali” untuk mendengar ayat terpilih saja, atau “Lanjutkan pembacaan” agar berlanjut setelahnya."
         ]
       ],
       "mushaf-edition": [
@@ -1868,13 +1980,13 @@
         "Sesuaikan warna, kembali ke bawaan, dan kenali huruf tebal serta mushaf berwarna.",
         [
           "Ketuk tombol tampilan di bilah untuk membuka menu Tampilan.",
-          "Ketuk “Mushaf appearance”.",
-          "Ketuk “Customize or Change text color”.",
+          "Ketuk “Tampilan Mushaf”.",
+          "Ketuk “Sesuaikan”.",
           "Pilih warna; halaman mushaf langsung menampilkannya.",
-          "Untuk kembali ke warna asli: ketuk panah kembali, lalu “Default view”. Atau ketuk “Lanjut” untuk mempertahankan warna Anda.",
+          "Untuk kembali ke warna asli: ketuk panah kembali, lalu “Tampilan bawaan”. Atau ketuk “Lanjut” untuk mempertahankan warna Anda.",
           "Ketuk panah kembali sampai tiba di menu Tampilan.",
           "“Teks tebal” dinyalakan atau dimatikan di sini. Coba jika mau, lalu ketuk “Lanjut”.",
-          "“Colored Mushaf” dinyalakan atau dimatikan di sini. Coba jika mau, lalu ketuk “Lanjut”."
+          "“Mushaf berkode warna” dinyalakan atau dimatikan di sini. Coba jika mau, lalu ketuk “Lanjut”."
         ]
       ],
       "khatma-plan": [
@@ -1882,14 +1994,14 @@
         "Di mana rencana khatam, cara membuatnya, dan arti setiap pilihan.",
         [
           "Ketuk tombol Tersimpan di bilah.",
-          "Ketuk “Khatma”. Ini juga ada di halaman beranda.",
+          "Ketuk “Rencana khatam”. Ini juga ada di halaman beranda.",
           "Ketuk “Buat rencana” untuk membuka pilihan rencana. Anda sudah punya rencana di sini. Ketuk tombol edit (pensil) untuk melihat pilihannya. Tidak ada yang berubah kecuali Anda menyimpan.",
           "Halaman awal: halaman tempat khatam Anda dimulai.",
           "Target: pilih tanggal selesai dan aplikasi menghitung halaman harian Anda, atau pilih halaman harian dan aplikasi menghitung tanggal selesai.",
           "Hari membaca: hapus centang hari saat Anda tidak membaca, dan halaman dibagi ke hari lainnya.",
           "Menyimpan kemajuan. Dengan tombol “Simpan kemajuan”: disimpan hanya saat Anda menekan tombol. Otomatis saat ditutup: kemajuan Anda disimpan sampai halaman sebelum halaman yang terbuka, agar Anda melanjutkan dari halaman itu saat kembali. Jika halaman terakhir terbuka, khatam dihitung selesai.",
           "Pengingat: aktifkan dan pilih waktu, lalu aplikasi mengingatkan halaman harian Anda.",
-          "Ketuk “Simpan” untuk menyimpan rencana, atau “Cancel” untuk keluar tanpa perubahan."
+          "Ketuk “Simpan” untuk menyimpan rencana, atau “Batal” untuk keluar tanpa perubahan."
         ]
       ],
       "saved-items": [
@@ -1898,11 +2010,11 @@
         [
           "Ketuk ayat mana pun di halaman untuk memilihnya.",
           "Ketuk tombol Tersimpan di bilah.",
-          "“Bookmarks”: simpan posisi ayat terpilih untuk kembali nanti, dan lihat penanda Anda.",
-          "“Favorites”: tambahkan ayat terpilih ke ayat favorit Anda, dan baca kapan saja.",
-          "“Notes”: tulis catatan pada ayat terpilih, dan lihat kembali catatan Anda.",
-          "“Khatma”: buat rencana mengkhatamkan Al-Qur’an dan pantau kemajuan Anda.",
-          "“My Mushafs”: lebih dari satu mushaf, masing-masing dengan halaman, penanda, dan catatannya sendiri."
+          "“Penanda”: simpan posisi ayat terpilih untuk kembali nanti, dan lihat penanda Anda.",
+          "“Favorit”: tambahkan ayat terpilih ke ayat favorit Anda, dan baca kapan saja.",
+          "“Catatan”: tulis catatan pada ayat terpilih, dan lihat kembali catatan Anda.",
+          "“Rencana khatam”: buat rencana mengkhatamkan Al-Qur’an dan pantau kemajuan Anda.",
+          "“Mushaf Saya”: lebih dari satu mushaf, masing-masing dengan halaman, penanda, dan catatannya sendiri."
         ]
       ],
       "offline-use": [
@@ -1910,11 +2022,11 @@
         "Cara membuka halaman konten offline, serta mengunduh mushaf dan tilawah.",
         [
           "Ketuk tombol pengaturan di bilah.",
-          "Ketuk “Downloads and offline content”.",
+          "Ketuk “Unduhan dan konten offline”.",
           "Membaca selalu siap: Mushaf Madinah ada di dalam aplikasi dan berfungsi tanpa internet, tanpa perlu mengunduh.",
           "“Teks tajwid tebal”: unduhan opsional, hanya diperlukan jika Anda ingin teks tebal di Mushaf Tajwid.",
           "“Mushaf Qatar”: unduh di sini sekali, lalu berfungsi tanpa internet.",
-          "“Offline recitations”: pilih qari, lalu unduh seluruh Al-Qur’an atau hanya juz saat ini untuk didengar tanpa internet."
+          "“Tilawah offline”: pilih qari, lalu unduh seluruh Al-Qur’an atau hanya juz saat ini untuk didengar tanpa internet."
         ]
       ],
       "tips/tips-page": [
@@ -2077,7 +2189,23 @@
         ]
       ]
     },
-    "home": "Beranda"
+    "home": "Beranda",
+    "screens": {
+      "home": "Beranda",
+      "reader": "Mushaf",
+      "recite": "Lantunkan ayat",
+      "appearance": "Penampilan",
+      "modes": "Mode membaca",
+      "search": "Cari Al-Qur’an",
+      "saved": "Item yang disimpan",
+      "khatma": "Rencana khatam",
+      "settings": "Pengaturan",
+      "offline": "Unduhan dan konten offline",
+      "ayahOptions": "Pilihan ayat",
+      "contents": "Daftar isi"
+    },
+    "shotStep": "Tangkapan layar: {screen}. Bagian untuk langkah {n} disorot.",
+    "shotTip": "Tangkapan layar: {screen}. Bagian untuk tips ini disorot."
   },
   "fa": {
     "title": "راهنمای استفاده",
@@ -2091,7 +2219,7 @@
           "روی هر آیه در صفحه بزنید تا انتخاب شود.",
           "برای باز کردن منوی تلاوت، دکمهٔ تلاوت را در نوار بزنید.",
           "برای انتخاب قاری دیگر روی نام قاری بزنید، یا برای نگه داشتن همین، «بعدی» را بزنید.",
-          "برای شنیدن فقط آیهٔ انتخاب‌شده «Play ayah» را برگزینید، یا «ادامهٔ تلاوت آیات بعدی» را تا پس از آن ادامه یابد."
+          "برای شنیدن فقط آیهٔ انتخاب‌شده «یه بار بازی کن» را برگزینید، یا «ادامه تلاوت» را تا پس از آن ادامه یابد."
         ]
       ],
       "mushaf-edition": [
@@ -2128,13 +2256,13 @@
         "رنگ‌ها را سفارشی کنید، به حالت پیش‌فرض برگردید و با قلم پررنگ و مصحف رنگی آشنا شوید.",
         [
           "برای باز کردن منوی ظاهر، دکمهٔ ظاهر را در نوار بزنید.",
-          "روی «Mushaf appearance» بزنید.",
-          "روی «Customize or Change text color» بزنید.",
+          "روی «ظاهر مصحف» بزنید.",
+          "روی «شخصی‌سازی» بزنید.",
           "رنگی انتخاب کنید؛ صفحهٔ مصحف بی‌درنگ آن را نشان می‌دهد.",
-          "برای بازگشت به رنگ‌های اصلی: پیکان بازگشت و سپس «Default view» را بزنید. یا برای نگه داشتن رنگ خود «بعدی» را بزنید.",
+          "برای بازگشت به رنگ‌های اصلی: پیکان بازگشت و سپس «نمای پیش‌فرض» را بزنید. یا برای نگه داشتن رنگ خود «بعدی» را بزنید.",
           "پیکان بازگشت را بزنید تا به منوی ظاهر برسید.",
           "«متن پررنگ» از اینجا روشن یا خاموش می‌شود. اگر خواستید امتحان کنید، سپس «بعدی» را بزنید.",
-          "«Colored Mushaf» از اینجا روشن یا خاموش می‌شود. اگر خواستید امتحان کنید، سپس «بعدی» را بزنید."
+          "«مصحف رنگ‌بندی‌شده» از اینجا روشن یا خاموش می‌شود. اگر خواستید امتحان کنید، سپس «بعدی» را بزنید."
         ]
       ],
       "khatma-plan": [
@@ -2142,14 +2270,14 @@
         "برنامهٔ ختم کجاست، چگونه ساخته می‌شود و هر گزینه چه معنایی دارد.",
         [
           "روی دکمهٔ ذخیره‌شده‌ها در نوار بزنید.",
-          "روی «Khatma» بزنید. در صفحهٔ اصلی هم هست.",
+          "روی «برنامه ختم» بزنید. در صفحهٔ اصلی هم هست.",
           "برای باز کردن گزینه‌های برنامه روی «ایجاد برنامه» بزنید. اینجا از قبل برنامه دارید. برای دیدن گزینه‌هایش روی دکمهٔ ویرایش (مداد) بزنید. تا ذخیره نکنید چیزی تغییر نمی‌کند.",
           "صفحهٔ شروع: صفحه‌ای که ختم شما از آن آغاز می‌شود.",
           "هدف: تاریخ پایان را انتخاب کنید تا برنامه صفحه‌های روزانه را حساب کند، یا صفحه‌های روزانه را انتخاب کنید تا تاریخ پایان را حساب کند.",
           "روزهای خواندن: روزهایی را که نمی‌خوانید بردارید تا صفحه‌ها میان روزهای دیگر تقسیم شود.",
           "ذخیرهٔ پیشرفت. با دکمه «ذخیره پیشرفت»: فقط وقتی دکمه را بزنید ذخیره می‌شود. خودکار هنگام بستن: پیشرفت شما تا صفحهٔ پیش از صفحهٔ باز ذخیره می‌شود تا هنگام بازگشت از همان‌جا ادامه دهید. اگر صفحهٔ آخر باز باشد، ختم کامل به شمار می‌آید.",
           "یادآور: آن را روشن کنید و زمانی انتخاب کنید تا برنامه صفحه‌های روزانه را یادآوری کند.",
-          "برای ذخیرهٔ برنامه روی «ذخیره» بزنید، یا برای خروج بدون تغییر روی «Cancel»."
+          "برای ذخیرهٔ برنامه روی «ذخیره» بزنید، یا برای خروج بدون تغییر روی «لغو»."
         ]
       ],
       "saved-items": [
@@ -2158,11 +2286,11 @@
         [
           "روی هر آیه در صفحه بزنید تا انتخاب شود.",
           "روی دکمهٔ ذخیره‌شده‌ها در نوار بزنید.",
-          "«Bookmarks»: جای آیهٔ انتخاب‌شده را برای بازگشت بعدی نگه دارید و نشانک‌هایتان را ببینید.",
-          "«Favorites»: آیهٔ انتخاب‌شده را به آیه‌های دلخواهتان اضافه کنید و هر وقت خواستید بخوانید.",
-          "«Notes»: روی آیهٔ انتخاب‌شده یادداشت بنویسید و به یادداشت‌هایتان برگردید.",
-          "«Khatma»: برای ختم قرآن برنامه بسازید و پیشرفتتان را دنبال کنید.",
-          "«My Mushafs»: بیش از یک مصحف، هر کدام با صفحه، نشانک‌ها و یادداشت‌های خودش."
+          "«نشانک‌ها»: جای آیهٔ انتخاب‌شده را برای بازگشت بعدی نگه دارید و نشانک‌هایتان را ببینید.",
+          "«موارد دلخواه»: آیهٔ انتخاب‌شده را به آیه‌های دلخواهتان اضافه کنید و هر وقت خواستید بخوانید.",
+          "«یادداشت‌ها»: روی آیهٔ انتخاب‌شده یادداشت بنویسید و به یادداشت‌هایتان برگردید.",
+          "«برنامه ختم»: برای ختم قرآن برنامه بسازید و پیشرفتتان را دنبال کنید.",
+          "«مصحف‌های من»: بیش از یک مصحف، هر کدام با صفحه، نشانک‌ها و یادداشت‌های خودش."
         ]
       ],
       "offline-use": [
@@ -2170,11 +2298,11 @@
         "چگونه به صفحهٔ محتوای آفلاین بروید و مصحف‌ها و تلاوت‌ها را دانلود کنید.",
         [
           "روی دکمهٔ تنظیمات در نوار بزنید.",
-          "روی «Downloads and offline content» بزنید.",
+          "روی «بارگیری‌ها و محتوای آفلاین» بزنید.",
           "خواندن همیشه آماده است: مصحف مدینه درون برنامه است و بدون دانلود، بدون اینترنت کار می‌کند.",
           "«متن تجوید پررنگ»: دانلود اختیاری؛ فقط اگر در مصحف تجوید متن پررنگ بخواهید لازم است.",
           "«مصحف قطر»: یک بار از اینجا دانلودش کنید؛ بعد بدون اینترنت کار می‌کند.",
-          "«Offline recitations»: قاری را انتخاب کنید، سپس کل قرآن یا فقط جزء فعلی را برای شنیدن بدون اینترنت دانلود کنید."
+          "«تلاوت‌های آفلاین»: قاری را انتخاب کنید، سپس کل قرآن یا فقط جزء فعلی را برای شنیدن بدون اینترنت دانلود کنید."
         ]
       ],
       "tips/tips-page": [
@@ -2337,7 +2465,23 @@
         ]
       ]
     },
-    "home": "صفحهٔ اصلی"
+    "home": "صفحهٔ اصلی",
+    "screens": {
+      "home": "صفحهٔ اصلی",
+      "reader": "مصحف",
+      "recite": "تلاوت آیه",
+      "appearance": "ظاهر",
+      "modes": "حالت‌های مطالعه",
+      "search": "جست‌وجو در قرآن",
+      "saved": "موارد ذخیره شده",
+      "khatma": "برنامه ختم",
+      "settings": "تنظیمات",
+      "offline": "بارگیری‌ها و محتوای آفلاین",
+      "ayahOptions": "گزینه‌های آیه",
+      "contents": "فهرست"
+    },
+    "shotStep": "نماگرفت: {screen}. جای گام {n} برجسته شده است.",
+    "shotTip": "نماگرفت: {screen}. جای این نکته برجسته شده است."
   },
   "fil": {
     "title": "Gabay sa paggamit",
@@ -2351,7 +2495,7 @@
           "I-tap ang alinmang ayah sa pahina para piliin ito.",
           "I-tap ang button ng pagbigkas sa bar para buksan ang menu nito.",
           "I-tap ang pangalan ng qari para pumili ng iba, o i-tap ang “Susunod” para manatili rito.",
-          "Piliin ang “Play ayah” para marinig lang ang napiling ayah, o “Ituloy ang pagbigkas” para magpatuloy pagkatapos nito."
+          "Piliin ang “Laruin mo si ayah minsan” para marinig lang ang napiling ayah, o “Ipagpatuloy ang pagbigkas” para magpatuloy pagkatapos nito."
         ]
       ],
       "mushaf-edition": [
@@ -2388,13 +2532,13 @@
         "I-customize ang mga kulay, bumalik sa default, at kilalanin ang makapal na font at ang may kulay na Mushaf.",
         [
           "I-tap ang button ng itsura sa bar para buksan ang menu ng Itsura.",
-          "I-tap ang “Mushaf appearance”.",
-          "I-tap ang “Customize or Change text color”.",
+          "I-tap ang “Hitsura ng Mushaf”.",
+          "I-tap ang “I-customize”.",
           "Pumili ng kulay; agad itong makikita sa pahina ng Mushaf.",
-          "Para bumalik sa orihinal na mga kulay: i-tap ang back arrow, saka “Default view”. O i-tap ang “Susunod” para panatilihin ang kulay mo.",
+          "Para bumalik sa orihinal na mga kulay: i-tap ang back arrow, saka “Default na view”. O i-tap ang “Susunod” para panatilihin ang kulay mo.",
           "I-tap ang back arrow hanggang marating ang menu ng Itsura.",
           "Dito ino-on o ino-off ang “Makapal na teksto”. Subukan kung gusto mo, saka i-tap ang “Susunod”.",
-          "Dito ino-on o ino-off ang “Colored Mushaf”. Subukan kung gusto mo, saka i-tap ang “Susunod”."
+          "Dito ino-on o ino-off ang “Mushaf na may color coding”. Subukan kung gusto mo, saka i-tap ang “Susunod”."
         ]
       ],
       "khatma-plan": [
@@ -2402,14 +2546,14 @@
         "Nasaan ang plano ng khatma, paano ito gawin, at ano ang ibig sabihin ng bawat opsyon.",
         [
           "I-tap ang button ng mga naka-save sa bar.",
-          "I-tap ang “Khatma”. Nasa home page din ito.",
+          "I-tap ang “Plano ng khatma”. Nasa home page din ito.",
           "I-tap ang “Gumawa ng plano” para buksan ang mga opsyon ng plano. May plano ka na rito. I-tap ang edit button (lapis) para makita ang mga opsyon nito. Walang magbabago hangga’t hindi mo sine-save.",
           "Panimulang pahina: ang pahinang pagsisimulan ng iyong khatma.",
           "Layunin: pumili ng petsa ng pagtatapos at kukuwentahin ng app ang mga pahina mo bawat araw, o pumili ng mga pahina bawat araw at kukuwentahin nito ang petsa ng pagtatapos.",
           "Mga araw ng pagbasa: alisin ang tsek sa mga araw na hindi ka nagbabasa, at hahatiin ang mga pahina sa ibang araw.",
           "Pag-save ng progreso. Gamit ang button na “I-save ang progreso”: nase-save lang kapag pinindot mo ang button. Awtomatiko kapag isinara: nase-save ang progreso mo hanggang sa pahinang bago ang bukas na pahina, para doon ka magpatuloy pagbalik mo. Kung ang huling pahina ang bukas, ibibilang na tapos ang khatma.",
           "Paalala: i-on ito at pumili ng oras, at ipapaalala ng app ang mga pahina mo bawat araw.",
-          "I-tap ang “I-save” para i-save ang plano, o “Cancel” para umalis nang walang binabago."
+          "I-tap ang “I-save” para i-save ang plano, o “Kanselahin” para umalis nang walang binabago."
         ]
       ],
       "saved-items": [
@@ -2418,11 +2562,11 @@
         [
           "I-tap ang alinmang ayah sa pahina para piliin ito.",
           "I-tap ang button ng mga naka-save sa bar.",
-          "“Bookmarks”: i-save ang kinalalagyan ng napiling ayah para mabalikan, at tingnan ang mga bookmark mo.",
-          "“Favorites”: idagdag ang napiling ayah sa mga paborito mong ayah, at basahin kahit kailan.",
-          "“Notes”: sumulat ng tala sa napiling ayah, at balikan ang mga tala mo.",
-          "“Khatma”: gumawa ng plano para matapos ang Quran at subaybayan ang progreso mo.",
-          "“My Mushafs”: higit sa isang Mushaf, bawat isa ay may sariling pahina, bookmark at tala."
+          "“Mga bookmark”: i-save ang kinalalagyan ng napiling ayah para mabalikan, at tingnan ang mga bookmark mo.",
+          "“Mga paborito”: idagdag ang napiling ayah sa mga paborito mong ayah, at basahin kahit kailan.",
+          "“Mga tala”: sumulat ng tala sa napiling ayah, at balikan ang mga tala mo.",
+          "“Plano ng khatma”: gumawa ng plano para matapos ang Quran at subaybayan ang progreso mo.",
+          "“Aking mga Mushaf”: higit sa isang Mushaf, bawat isa ay may sariling pahina, bookmark at tala."
         ]
       ],
       "offline-use": [
@@ -2430,11 +2574,11 @@
         "Paano pumunta sa pahina ng offline na nilalaman, at paano i-download ang mga Mushaf at pagbigkas.",
         [
           "I-tap ang button ng mga setting sa bar.",
-          "I-tap ang “Downloads and offline content”.",
+          "I-tap ang “Mga download at offline na content”.",
           "Laging handa ang pagbasa: nasa loob ng app ang Madinah Mushaf at gumagana nang walang internet, walang kailangang i-download.",
           "“Makapal na tekstong Tajweed”: opsyonal na download, kailangan lang kung gusto mo ng makapal na teksto sa Tajweed Mushaf.",
           "“Mushaf ng Qatar”: i-download ito rito nang isang beses, at gagana na ito nang walang internet.",
-          "“Offline recitations”: piliin ang tagabigkas, pagkatapos ay i-download ang buong Quran o ang kasalukuyang juz lang para mapakinggan nang walang internet."
+          "“Mga offline na pagbigkas”: piliin ang tagabigkas, pagkatapos ay i-download ang buong Quran o ang kasalukuyang juz lang para mapakinggan nang walang internet."
         ]
       ],
       "tips/tips-page": [
@@ -2597,7 +2741,23 @@
         ]
       ]
     },
-    "home": "Home page"
+    "home": "Home page",
+    "screens": {
+      "home": "Home page",
+      "reader": "Mushaf",
+      "recite": "Bigkasin ang ayah",
+      "appearance": "Hitsura",
+      "modes": "Mga mode ng pagbabasa",
+      "search": "Maghanap sa Quran",
+      "saved": "Mga naka-save na item",
+      "khatma": "Plano ng khatma",
+      "settings": "Mga setting",
+      "offline": "Mga download at offline na content",
+      "ayahOptions": "Mga opsyon sa ayah",
+      "contents": "Nilalaman"
+    },
+    "shotStep": "Screenshot: {screen}. Naka-highlight ang bahagi para sa hakbang {n}.",
+    "shotTip": "Screenshot: {screen}. Naka-highlight ang bahagi para sa tip na ito."
   },
   "it": {
     "title": "Guida all’uso",
@@ -2611,7 +2771,7 @@
           "Tocca un versetto della pagina per selezionarlo.",
           "Tocca il pulsante della recitazione nella barra per aprirne il menu.",
           "Tocca il nome del recitatore per sceglierne un altro, oppure «Avanti» per tenerlo.",
-          "Scegli «Play ayah» per ascoltare solo il versetto selezionato, oppure «Continua la recitazione» per proseguire."
+          "Scegli «Gioca ad Ayah una volta» per ascoltare solo il versetto selezionato, oppure «Continua la recitazione» per proseguire."
         ]
       ],
       "mushaf-edition": [
@@ -2648,13 +2808,13 @@
         "Personalizza i colori, torna al predefinito e scopri il grassetto e il mushaf a colori.",
         [
           "Tocca il pulsante dell’aspetto nella barra per aprire il menu Aspetto.",
-          "Tocca «Mushaf appearance».",
-          "Tocca «Customize or Change text color».",
+          "Tocca «Aspetto del Mushaf».",
+          "Tocca «Personalizza».",
           "Scegli un colore: la pagina del mushaf lo mostra subito.",
-          "Per tornare ai colori originali: tocca la freccia indietro, poi «Default view». Oppure «Avanti» per tenere il tuo colore.",
+          "Per tornare ai colori originali: tocca la freccia indietro, poi «Vista predefinita». Oppure «Avanti» per tenere il tuo colore.",
           "Tocca la freccia indietro fino al menu Aspetto.",
           "«Testo in grassetto» si attiva o disattiva qui. Provalo se vuoi, poi tocca «Avanti».",
-          "«Colored Mushaf» si attiva o disattiva qui. Provalo se vuoi, poi tocca «Avanti»."
+          "«Mushaf con codice colore» si attiva o disattiva qui. Provalo se vuoi, poi tocca «Avanti»."
         ]
       ],
       "khatma-plan": [
@@ -2662,14 +2822,14 @@
         "Dove si trova il piano di khatma, come crearlo e cosa significa ogni opzione.",
         [
           "Tocca il pulsante degli elementi salvati nella barra.",
-          "Tocca «Khatma». Si trova anche nella pagina iniziale.",
+          "Tocca «Piano di khatma». Si trova anche nella pagina iniziale.",
           "Tocca «Crea piano» per aprire le opzioni del piano. Qui hai già un piano. Tocca il pulsante di modifica (la matita) per vederne le opzioni. Non cambia nulla se non salvi.",
           "Pagina iniziale: la pagina da cui parte la tua khatma.",
           "Obiettivo: scegli una data di fine e l’app calcola le pagine al giorno, oppure scegli le pagine al giorno e calcola la data di fine.",
           "Giorni di lettura: deseleziona i giorni in cui non leggi e le pagine si distribuiscono sugli altri.",
           "Salvataggio dei progressi. Con il pulsante «Salva progressi»: salvati solo quando premi il pulsante. Automaticamente alla chiusura: i progressi vengono salvati fino alla pagina che precede quella aperta, così al ritorno riprendi da lì. Se è aperta l’ultima pagina, la khatma risulta completata.",
           "Promemoria: attivalo e scegli un orario, e l’app ti ricorda le pagine del giorno.",
-          "Tocca «Salva» per salvare il piano, oppure «Cancel» per uscire senza modifiche."
+          "Tocca «Salva» per salvare il piano, oppure «Annulla» per uscire senza modifiche."
         ]
       ],
       "saved-items": [
@@ -2678,11 +2838,11 @@
         [
           "Tocca un versetto della pagina per selezionarlo.",
           "Tocca il pulsante degli elementi salvati nella barra.",
-          "«Bookmarks»: conserva la posizione del versetto selezionato per tornarci, e sfoglia i tuoi segnalibri.",
-          "«Favorites»: aggiungi il versetto selezionato ai tuoi versetti preferiti e rileggili quando vuoi.",
-          "«Notes»: scrivi una nota sul versetto selezionato e ritrova le tue note.",
-          "«Khatma»: crea un piano per completare il Corano e segui i tuoi progressi.",
-          "«My Mushafs»: più di un mushaf, ognuno con la sua pagina, i suoi segnalibri e le sue note."
+          "«Segnalibri»: conserva la posizione del versetto selezionato per tornarci, e sfoglia i tuoi segnalibri.",
+          "«Preferiti»: aggiungi il versetto selezionato ai tuoi versetti preferiti e rileggili quando vuoi.",
+          "«Note»: scrivi una nota sul versetto selezionato e ritrova le tue note.",
+          "«Piano di khatma»: crea un piano per completare il Corano e segui i tuoi progressi.",
+          "«I miei Mushaf»: più di un mushaf, ognuno con la sua pagina, i suoi segnalibri e le sue note."
         ]
       ],
       "offline-use": [
@@ -2690,11 +2850,11 @@
         "Come aprire la pagina dei contenuti offline e scaricare i mushaf e le recitazioni.",
         [
           "Tocca il pulsante delle impostazioni nella barra.",
-          "Tocca «Downloads and offline content».",
+          "Tocca «Download e contenuti offline».",
           "La lettura è sempre pronta: il mushaf di Medina è dentro l’app e funziona senza internet, senza scaricare nulla.",
           "«Testo Tajwid in grassetto»: download facoltativo, serve solo se vuoi il testo in grassetto nel mushaf Tajwid.",
           "«Mushaf del Qatar»: scaricalo qui una volta, poi funziona senza internet.",
-          "«Offline recitations»: scegli il recitatore, poi scarica tutto il Corano o solo il juz corrente per ascoltarlo senza internet."
+          "«Recitazioni offline»: scegli il recitatore, poi scarica tutto il Corano o solo il juz corrente per ascoltarlo senza internet."
         ]
       ],
       "tips/tips-page": [
@@ -2857,7 +3017,23 @@
         ]
       ]
     },
-    "home": "Pagina iniziale"
+    "home": "Pagina iniziale",
+    "screens": {
+      "home": "Pagina iniziale",
+      "reader": "Mushaf",
+      "recite": "Recita ayah",
+      "appearance": "Aspetto",
+      "modes": "Modalità di lettura",
+      "search": "Cerca nel Corano",
+      "saved": "Elementi salvati",
+      "khatma": "Piano di khatma",
+      "settings": "Impostazioni",
+      "offline": "Download e contenuti offline",
+      "ayahOptions": "Opzioni dell’ayah",
+      "contents": "Indice"
+    },
+    "shotStep": "Schermata: {screen}. L’elemento del passo {n} è evidenziato.",
+    "shotTip": "Schermata: {screen}. L’elemento di questo suggerimento è evidenziato."
   },
   "de": {
     "title": "Benutzerhandbuch",
@@ -2871,7 +3047,7 @@
           "Tippen Sie auf einen Vers der Seite, um ihn auszuwählen.",
           "Tippen Sie in der Leiste auf die Rezitationstaste, um das Menü zu öffnen.",
           "Tippen Sie auf den Namen des Rezitators, um einen anderen zu wählen, oder auf „Weiter“, um ihn zu behalten.",
-          "Wählen Sie „Play ayah“, um nur den ausgewählten Vers zu hören, oder „Rezitation weiterführen“, um danach fortzufahren."
+          "Wählen Sie „Spielen Sie Ayah einmal“, um nur den ausgewählten Vers zu hören, oder „Setzen Sie die Rezitation fort“, um danach fortzufahren."
         ]
       ],
       "mushaf-edition": [
@@ -2908,13 +3084,13 @@
         "Farben anpassen, zum Standard zurückkehren und fette Schrift sowie farbigen Mushaf kennenlernen.",
         [
           "Tippen Sie in der Leiste auf die Darstellungstaste, um das Menü zu öffnen.",
-          "Tippen Sie auf „Mushaf appearance“.",
-          "Tippen Sie auf „Customize or Change text color“.",
+          "Tippen Sie auf „Erscheinungsbild des Mushafs“.",
+          "Tippen Sie auf „Anpassen“.",
           "Wählen Sie eine Farbe; die Mushaf-Seite zeigt sie sofort.",
-          "Zurück zu den ursprünglichen Farben: Tippen Sie auf den Zurück-Pfeil und dann auf „Default view“. Oder auf „Weiter“, um Ihre Farbe zu behalten.",
+          "Zurück zu den ursprünglichen Farben: Tippen Sie auf den Zurück-Pfeil und dann auf „Standardansicht“. Oder auf „Weiter“, um Ihre Farbe zu behalten.",
           "Tippen Sie auf den Zurück-Pfeil, bis Sie im Menü Darstellung sind.",
           "„Fetter Text“ wird hier ein- oder ausgeschaltet. Probieren Sie es aus, wenn Sie möchten, und tippen Sie dann auf „Weiter“.",
-          "„Colored Mushaf“ wird hier ein- oder ausgeschaltet. Probieren Sie es aus, wenn Sie möchten, und tippen Sie dann auf „Weiter“."
+          "„Farbcodierter Mushaf“ wird hier ein- oder ausgeschaltet. Probieren Sie es aus, wenn Sie möchten, und tippen Sie dann auf „Weiter“."
         ]
       ],
       "khatma-plan": [
@@ -2922,14 +3098,14 @@
         "Wo der Khatma-Plan ist, wie Sie einen anlegen und was jede Option bedeutet.",
         [
           "Tippen Sie in der Leiste auf die Taste für Gespeichertes.",
-          "Tippen Sie auf „Khatma“. Sie finden es auch auf der Startseite.",
+          "Tippen Sie auf „Khatma-Plan“. Sie finden es auch auf der Startseite.",
           "Tippen Sie auf „Plan erstellen“, um die Optionen des Plans zu öffnen. Hier haben Sie bereits einen Plan. Tippen Sie auf die Bearbeiten-Taste (den Stift), um seine Optionen zu sehen. Ohne Speichern ändert sich nichts.",
           "Startseite: die Seite, ab der Ihre Khatma beginnt.",
           "Ziel: Wählen Sie ein Enddatum, dann berechnet die App Ihre täglichen Seiten; oder wählen Sie die täglichen Seiten, dann berechnet sie das Enddatum.",
           "Lesetage: Entfernen Sie die Tage, an denen Sie nicht lesen; die Seiten werden auf die übrigen verteilt.",
           "Fortschritt speichern. Mit der Taste „Fortschritt speichern“: wird nur gespeichert, wenn Sie die Taste drücken. Automatisch beim Schließen: Ihr Fortschritt wird bis zur Seite vor der geöffneten gespeichert, damit Sie bei der Rückkehr dort weiterlesen. Ist die letzte Seite geöffnet, gilt die Khatma als abgeschlossen.",
           "Erinnerung: Schalten Sie sie ein und wählen Sie eine Uhrzeit; die App erinnert Sie an Ihre täglichen Seiten.",
-          "Tippen Sie auf „Speichern“, um den Plan zu speichern, oder auf „Cancel“, um ohne Änderungen zu gehen."
+          "Tippen Sie auf „Speichern“, um den Plan zu speichern, oder auf „Abbrechen“, um ohne Änderungen zu gehen."
         ]
       ],
       "saved-items": [
@@ -2938,11 +3114,11 @@
         [
           "Tippen Sie auf einen Vers der Seite, um ihn auszuwählen.",
           "Tippen Sie in der Leiste auf die Taste für Gespeichertes.",
-          "„Bookmarks“: Merken Sie sich die Stelle der gewählten Aya für später und sehen Sie Ihre Lesezeichen durch.",
-          "„Favorites“: Fügen Sie die gewählte Aya zu Ihren Lieblings-Ayat hinzu und lesen Sie sie jederzeit.",
-          "„Notes“: Schreiben Sie eine Notiz zur gewählten Aya und kehren Sie zu Ihren Notizen zurück.",
-          "„Khatma“: Legen Sie einen Plan an, um den Koran abzuschließen, und verfolgen Sie Ihren Fortschritt.",
-          "„My Mushafs“: mehrere Mushafs, jeder mit eigener Seite, eigenen Lesezeichen und Notizen."
+          "„Lesezeichen“: Merken Sie sich die Stelle der gewählten Aya für später und sehen Sie Ihre Lesezeichen durch.",
+          "„Favoriten“: Fügen Sie die gewählte Aya zu Ihren Lieblings-Ayat hinzu und lesen Sie sie jederzeit.",
+          "„Notizen“: Schreiben Sie eine Notiz zur gewählten Aya und kehren Sie zu Ihren Notizen zurück.",
+          "„Khatma-Plan“: Legen Sie einen Plan an, um den Koran abzuschließen, und verfolgen Sie Ihren Fortschritt.",
+          "„Meine Mushafs“: mehrere Mushafs, jeder mit eigener Seite, eigenen Lesezeichen und Notizen."
         ]
       ],
       "offline-use": [
@@ -2950,11 +3126,11 @@
         "Wie Sie zur Seite der Offline-Inhalte kommen und Mushafs und Rezitationen herunterladen.",
         [
           "Tippen Sie in der Leiste auf die Taste für Einstellungen.",
-          "Tippen Sie auf „Downloads and offline content“.",
+          "Tippen Sie auf „Downloads und Offline-Inhalte“.",
           "Lesen geht immer: Der Madinah-Mushaf ist in der App enthalten und funktioniert ohne Internet, ganz ohne Download.",
           "„Fetter Tadschwid-Text“: ein optionaler Download, nur nötig, wenn Sie im Tajwid-Mushaf fetten Text möchten.",
           "„Katar-Mushaf“: Laden Sie ihn hier einmal herunter, danach funktioniert er ohne Internet.",
-          "„Offline recitations“: Wählen Sie den Rezitator und laden Sie dann den ganzen Koran oder nur den aktuellen Dschuz herunter, um ohne Internet zu hören."
+          "„Offline-Rezitationen“: Wählen Sie den Rezitator und laden Sie dann den ganzen Koran oder nur den aktuellen Dschuz herunter, um ohne Internet zu hören."
         ]
       ],
       "tips/tips-page": [
@@ -3117,7 +3293,23 @@
         ]
       ]
     },
-    "home": "Startseite"
+    "home": "Startseite",
+    "screens": {
+      "home": "Startseite",
+      "reader": "Mushaf",
+      "recite": "Ayah rezitieren",
+      "appearance": "Aussehen",
+      "modes": "Lesemodi",
+      "search": "Im Koran suchen",
+      "saved": "Gespeicherte Artikel",
+      "khatma": "Khatma-Plan",
+      "settings": "Einstellungen",
+      "offline": "Downloads und Offline-Inhalte",
+      "ayahOptions": "Ayah-Optionen",
+      "contents": "Inhalt"
+    },
+    "shotStep": "Screenshot: {screen}. Das Element für Schritt {n} ist hervorgehoben.",
+    "shotTip": "Screenshot: {screen}. Das Element für diesen Tipp ist hervorgehoben."
   },
   "nl": {
     "title": "Gebruikershandleiding",
@@ -3131,7 +3323,7 @@
           "Tik op een vers op de pagina om het te selecteren.",
           "Tik op de recitatieknop in de balk om het menu te openen.",
           "Tik op de naam van de recitator om een andere te kiezen, of op ‘Volgende’ om deze te houden.",
-          "Kies ‘Play ayah’ om alleen het geselecteerde vers te horen, of ‘Recitatie voortzetten’ om daarna door te gaan."
+          "Kies ‘Speel een keer aya’ om alleen het geselecteerde vers te horen, of ‘Ga door met reciteren’ om daarna door te gaan."
         ]
       ],
       "mushaf-edition": [
@@ -3168,13 +3360,13 @@
         "Pas de kleuren aan, ga terug naar de standaard en ontdek het vette lettertype en de gekleurde Mushaf.",
         [
           "Tik op de weergaveknop in de balk om het menu Weergave te openen.",
-          "Tik op ‘Mushaf appearance’.",
-          "Tik op ‘Customize or Change text color’.",
+          "Tik op ‘Uiterlijk van de Mushaf’.",
+          "Tik op ‘Aanpassen’.",
           "Kies een kleur; de Mushaf-pagina toont die meteen.",
-          "Terug naar de oorspronkelijke kleuren: tik op de terugpijl en dan op ‘Default view’. Of tik op ‘Volgende’ om uw kleur te houden.",
+          "Terug naar de oorspronkelijke kleuren: tik op de terugpijl en dan op ‘Standaardweergave’. Of tik op ‘Volgende’ om uw kleur te houden.",
           "Tik op de terugpijl tot u in het menu Weergave bent.",
           "‘Vetgedrukte tekst’ zet u hier aan of uit. Probeer het als u wilt en tik dan op ‘Volgende’.",
-          "‘Colored Mushaf’ zet u hier aan of uit. Probeer het als u wilt en tik dan op ‘Volgende’."
+          "‘Mushaf met kleurcodering’ zet u hier aan of uit. Probeer het als u wilt en tik dan op ‘Volgende’."
         ]
       ],
       "khatma-plan": [
@@ -3182,14 +3374,14 @@
         "Waar het khatma-plan staat, hoe u er een maakt en wat elke optie betekent.",
         [
           "Tik op de knop voor opgeslagen items in de balk.",
-          "Tik op ‘Khatma’. Het staat ook op de startpagina.",
+          "Tik op ‘Khatma-plan’. Het staat ook op de startpagina.",
           "Tik op ‘Plan maken’ om de opties van het plan te openen. U hebt hier al een plan. Tik op de bewerkknop (het potlood) om de opties te zien. Er verandert niets tenzij u opslaat.",
           "Beginpagina: de pagina waar uw khatma begint.",
           "Doel: kies een einddatum en de app berekent uw pagina’s per dag, of kies de pagina’s per dag en de app berekent de einddatum.",
           "Leesdagen: vink de dagen uit waarop u niet leest; de pagina’s worden over de andere dagen verdeeld.",
           "Voortgang opslaan. Met de knop ‘Voortgang opslaan’: wordt alleen opgeslagen wanneer u op de knop drukt. Automatisch bij het sluiten: uw voortgang wordt opgeslagen tot de pagina vóór de geopende pagina, zodat u daar verdergaat wanneer u terugkomt. Is de laatste pagina geopend, dan telt de khatma als voltooid.",
           "Herinnering: zet hem aan en kies een tijd; de app herinnert u aan uw pagina’s van de dag.",
-          "Tik op ‘Opslaan’ om het plan op te slaan, of op ‘Cancel’ om zonder wijzigingen te stoppen."
+          "Tik op ‘Opslaan’ om het plan op te slaan, of op ‘Annuleren’ om zonder wijzigingen te stoppen."
         ]
       ],
       "saved-items": [
@@ -3198,11 +3390,11 @@
         [
           "Tik op een vers op de pagina om het te selecteren.",
           "Tik op de knop voor opgeslagen items in de balk.",
-          "‘Bookmarks’: bewaar de plaats van de geselecteerde aya om later terug te keren, en blader door uw bladwijzers.",
-          "‘Favorites’: voeg de geselecteerde aya toe aan uw favoriete aya’s en lees ze wanneer u wilt.",
-          "‘Notes’: schrijf een notitie bij de geselecteerde aya en bekijk uw notities opnieuw.",
-          "‘Khatma’: maak een plan om de Koran uit te lezen en volg uw voortgang.",
-          "‘My Mushafs’: meer dan één mushaf, elk met een eigen pagina, bladwijzers en notities."
+          "‘Bladwijzers’: bewaar de plaats van de geselecteerde aya om later terug te keren, en blader door uw bladwijzers.",
+          "‘Favorieten’: voeg de geselecteerde aya toe aan uw favoriete aya’s en lees ze wanneer u wilt.",
+          "‘Notities’: schrijf een notitie bij de geselecteerde aya en bekijk uw notities opnieuw.",
+          "‘Khatma-plan’: maak een plan om de Koran uit te lezen en volg uw voortgang.",
+          "‘Mijn Mushafs’: meer dan één mushaf, elk met een eigen pagina, bladwijzers en notities."
         ]
       ],
       "offline-use": [
@@ -3210,11 +3402,11 @@
         "Hoe u bij de pagina met offline inhoud komt en de mushafs en recitaties downloadt.",
         [
           "Tik op de instellingenknop in de balk.",
-          "Tik op ‘Downloads and offline content’.",
+          "Tik op ‘Downloads en offline inhoud’.",
           "Lezen kan altijd: de Medina-mushaf zit in de app en werkt zonder internet, zonder iets te downloaden.",
           "‘Vetgedrukte tajwid-tekst’: een optionele download, alleen nodig als u vette tekst in de Tajwied-mushaf wilt.",
           "‘Qatar-Mushaf’: download hem hier één keer, daarna werkt hij zonder internet.",
-          "‘Offline recitations’: kies de recitator en download daarna de hele Koran of alleen de huidige juz om zonder internet te luisteren."
+          "‘Offline-recitaties’: kies de recitator en download daarna de hele Koran of alleen de huidige juz om zonder internet te luisteren."
         ]
       ],
       "tips/tips-page": [
@@ -3377,7 +3569,712 @@
         ]
       ]
     },
-    "home": "Startpagina"
+    "home": "Startpagina",
+    "screens": {
+      "home": "Startpagina",
+      "reader": "Mushaf",
+      "recite": "Ayah reciteren",
+      "appearance": "Uiterlijk",
+      "modes": "Leesmodi",
+      "search": "Zoeken in de Koran",
+      "saved": "Opgeslagen artikelen",
+      "khatma": "Khatma-plan",
+      "settings": "Instellingen",
+      "offline": "Downloads en offline inhoud",
+      "ayahOptions": "Ayah-opties",
+      "contents": "Inhoud"
+    },
+    "shotStep": "Schermafbeelding: {screen}. Het onderdeel voor stap {n} is gemarkeerd.",
+    "shotTip": "Schermafbeelding: {screen}. Het onderdeel voor deze tip is gemarkeerd."
   },
-  "screenshots": {}
+  "screenshots": {
+    "play-recitation": [
+      [
+        "reader-select-ayah"
+      ],
+      [
+        "reader-recitation-button"
+      ],
+      [
+        "recitation-reciter"
+      ],
+      [
+        "recitation-play"
+      ]
+    ],
+    "mushaf-edition": [
+      [
+        "reader-appearance-button"
+      ],
+      [
+        "appearance-edition"
+      ]
+    ],
+    "reading-modes": [
+      [
+        "reader-modes-button"
+      ],
+      [
+        "modes-tab-tajweed"
+      ],
+      [
+        "modes-tab-tafsir"
+      ],
+      [
+        "modes-tab-translation"
+      ],
+      [
+        "modes-tab-recitation"
+      ],
+      [
+        "modes-choose"
+      ]
+    ],
+    "search-words": [
+      [
+        "reader-search-button"
+      ],
+      [
+        "search-type"
+      ],
+      [
+        "search-result"
+      ]
+    ],
+    "page-colors": [
+      [
+        "reader-appearance-button"
+      ],
+      [
+        "appearance-mushaf-appearance"
+      ],
+      [
+        "colors-customise"
+      ],
+      [
+        "colors-choose"
+      ],
+      [
+        "colors-back",
+        "colors-default"
+      ],
+      [
+        "colors-back-to-appearance"
+      ],
+      [
+        "appearance-bold"
+      ],
+      [
+        "appearance-colored"
+      ]
+    ],
+    "khatma-plan": [
+      [
+        "reader-saved-button"
+      ],
+      [
+        "saved-khatma"
+      ],
+      [
+        "khatma-create"
+      ],
+      [
+        "khatma-start"
+      ],
+      [
+        "khatma-goal"
+      ],
+      [
+        "khatma-days"
+      ],
+      [
+        "khatma-save-mode"
+      ],
+      [
+        "khatma-reminder"
+      ],
+      [
+        "khatma-save"
+      ]
+    ],
+    "saved-items": [
+      [
+        "reader-select-ayah"
+      ],
+      [
+        "reader-saved-button-ayah"
+      ],
+      [
+        "saved-bookmarks"
+      ],
+      [
+        "saved-favourites"
+      ],
+      [
+        "saved-notes"
+      ],
+      [
+        "saved-khatma"
+      ],
+      [
+        "saved-mushafs"
+      ]
+    ],
+    "offline-use": [
+      [
+        "reader-settings-button"
+      ],
+      [
+        "settings-offline"
+      ],
+      [
+        "offline-bundled"
+      ],
+      [
+        "offline-bold"
+      ],
+      [
+        "offline-qatar"
+      ],
+      [
+        "offline-recitations"
+      ]
+    ],
+    "reader-gestures": [
+      [
+        "reader-hold-ayah",
+        "ayah-options"
+      ],
+      [
+        "reader-zoom"
+      ],
+      [
+        "reader-modes-button",
+        "modes-two-page"
+      ]
+    ],
+    "tips/tips-page": [
+      [
+        "home-tips"
+      ]
+    ],
+    "tips/khatma": [
+      [
+        "home-khatma"
+      ]
+    ],
+    "tips/new-mushaf": [
+      [
+        "home-mushafs"
+      ]
+    ],
+    "tips/learn": [
+      [
+        "home-learn"
+      ]
+    ],
+    "tips/tafsir": [
+      [
+        "home-tafsir"
+      ]
+    ],
+    "tips/translation": [
+      [
+        "home-translation"
+      ]
+    ],
+    "tips/qibla": [
+      [
+        "home-qibla"
+      ]
+    ],
+    "tips/auto-scroll": [
+      [
+        "reader-auto-scroll"
+      ]
+    ],
+    "tips/ayah-options": [
+      [
+        "reader-hold-ayah",
+        "ayah-options"
+      ]
+    ],
+    "tips/ayah-card": [
+      [
+        "reader-hold-ayah",
+        "ayah-card"
+      ]
+    ],
+    "tips/full-screen": [
+      [
+        "reader-double-tap"
+      ]
+    ],
+    "tips/lock-menus": [
+      [
+        "reader-lock-button"
+      ]
+    ],
+    "tips/zoom": [
+      [
+        "reader-zoom"
+      ]
+    ],
+    "tips/index": [
+      [
+        "reader-index-button",
+        "index"
+      ]
+    ],
+    "tips/search": [
+      [
+        "reader-search-button"
+      ]
+    ],
+    "tips/bookmarks": [
+      [
+        "reader-saved-button",
+        "saved-bookmarks"
+      ]
+    ],
+    "tips/reciter": [
+      [
+        "reader-recitation-button",
+        "recitation-reciter"
+      ]
+    ],
+    "tips/repeat-ayah": [
+      [
+        "reader-recitation-button",
+        "recitation-repeat"
+      ]
+    ],
+    "tips/background-listening": [
+      [
+        "reader-recitation-button",
+        "recitation-background"
+      ]
+    ],
+    "tips/tafsir-source": [
+      [
+        "modes-tafsir-view",
+        "tafsir-source"
+      ]
+    ],
+    "tips/ai-discussion": [
+      [
+        "reader-hold-ayah",
+        "ayah-discuss"
+      ]
+    ],
+    "tips/offline": [
+      [
+        "reader-settings-button",
+        "settings-offline"
+      ]
+    ],
+    "tips/appearance": [
+      [
+        "reader-appearance-button",
+        "appearance-menu"
+      ]
+    ],
+    "tips/spread": [
+      [
+        "reader-modes-button",
+        "modes-two-page"
+      ]
+    ],
+    "tips/tajweed-mushaf": [
+      [
+        "reader-modes-button",
+        "modes-tajweed-mushaf"
+      ]
+    ],
+    "tips/bold-font": [
+      [
+        "reader-appearance-button",
+        "appearance-bold"
+      ]
+    ],
+    "tips/qatar-mushaf": [
+      [
+        "reader-appearance-button",
+        "appearance-qatar"
+      ]
+    ],
+    "tips/kahf-reminder": [
+      [
+        "reader-settings-button",
+        "settings-kahf"
+      ]
+    ],
+    "tips/auto-open": [
+      [
+        "home-auto-open"
+      ]
+    ],
+    "tips/read-together": [
+      [
+        "home-read-together"
+      ]
+    ]
+  },
+  "shots": {
+    "appearance-bold": [
+      "appearance",
+      640,
+      1312
+    ],
+    "appearance-colored": [
+      "appearance",
+      640,
+      1312
+    ],
+    "appearance-edition": [
+      "appearance",
+      640,
+      1312
+    ],
+    "appearance-menu": [
+      "appearance",
+      640,
+      1312
+    ],
+    "appearance-mushaf-appearance": [
+      "appearance",
+      640,
+      1312
+    ],
+    "appearance-qatar": [
+      "appearance",
+      640,
+      1312
+    ],
+    "ayah-card": [
+      "ayahOptions",
+      640,
+      1312
+    ],
+    "ayah-discuss": [
+      "ayahOptions",
+      640,
+      1312
+    ],
+    "ayah-options": [
+      "ayahOptions",
+      640,
+      1312
+    ],
+    "colors-back": [
+      "appearance",
+      640,
+      1312
+    ],
+    "colors-back-to-appearance": [
+      "appearance",
+      640,
+      1312
+    ],
+    "colors-choose": [
+      "appearance",
+      640,
+      1312
+    ],
+    "colors-customise": [
+      "appearance",
+      640,
+      1312
+    ],
+    "colors-default": [
+      "appearance",
+      640,
+      1312
+    ],
+    "home-auto-open": [
+      "home",
+      640,
+      959
+    ],
+    "home-khatma": [
+      "home",
+      640,
+      959
+    ],
+    "home-learn": [
+      "home",
+      640,
+      959
+    ],
+    "home-mushafs": [
+      "home",
+      640,
+      959
+    ],
+    "home-qibla": [
+      "home",
+      640,
+      959
+    ],
+    "home-read-together": [
+      "home",
+      640,
+      959
+    ],
+    "home-tafsir": [
+      "home",
+      640,
+      959
+    ],
+    "home-tips": [
+      "home",
+      640,
+      959
+    ],
+    "home-translation": [
+      "home",
+      640,
+      959
+    ],
+    "index": [
+      "contents",
+      640,
+      1312
+    ],
+    "khatma-create": [
+      "khatma",
+      640,
+      1312
+    ],
+    "khatma-days": [
+      "khatma",
+      640,
+      1312
+    ],
+    "khatma-goal": [
+      "khatma",
+      640,
+      1312
+    ],
+    "khatma-reminder": [
+      "khatma",
+      640,
+      1312
+    ],
+    "khatma-save": [
+      "khatma",
+      640,
+      1312
+    ],
+    "khatma-save-mode": [
+      "khatma",
+      640,
+      1312
+    ],
+    "khatma-start": [
+      "khatma",
+      640,
+      1312
+    ],
+    "modes-choose": [
+      "modes",
+      640,
+      1312
+    ],
+    "modes-tab-recitation": [
+      "modes",
+      640,
+      1312
+    ],
+    "modes-tab-tafsir": [
+      "modes",
+      640,
+      1312
+    ],
+    "modes-tab-tajweed": [
+      "modes",
+      640,
+      1312
+    ],
+    "modes-tab-translation": [
+      "modes",
+      640,
+      1312
+    ],
+    "modes-tafsir-view": [
+      "modes",
+      640,
+      1312
+    ],
+    "modes-tajweed-mushaf": [
+      "modes",
+      640,
+      1312
+    ],
+    "modes-two-page": [
+      "modes",
+      640,
+      1312
+    ],
+    "offline-bold": [
+      "offline",
+      640,
+      1312
+    ],
+    "offline-bundled": [
+      "offline",
+      640,
+      1312
+    ],
+    "offline-qatar": [
+      "offline",
+      640,
+      1312
+    ],
+    "offline-recitations": [
+      "offline",
+      640,
+      1312
+    ],
+    "reader-appearance-button": [
+      "reader",
+      640,
+      1312
+    ],
+    "reader-auto-scroll": [
+      "reader",
+      640,
+      1312
+    ],
+    "reader-double-tap": [
+      "reader",
+      640,
+      1312
+    ],
+    "reader-hold-ayah": [
+      "reader",
+      640,
+      1312
+    ],
+    "reader-index-button": [
+      "reader",
+      640,
+      1312
+    ],
+    "reader-lock-button": [
+      "reader",
+      640,
+      1312
+    ],
+    "reader-modes-button": [
+      "reader",
+      640,
+      1312
+    ],
+    "reader-recitation-button": [
+      "reader",
+      640,
+      1312
+    ],
+    "reader-saved-button": [
+      "reader",
+      640,
+      1312
+    ],
+    "reader-saved-button-ayah": [
+      "reader",
+      640,
+      1312
+    ],
+    "reader-search-button": [
+      "reader",
+      640,
+      1312
+    ],
+    "reader-select-ayah": [
+      "reader",
+      640,
+      1312
+    ],
+    "reader-settings-button": [
+      "reader",
+      640,
+      1312
+    ],
+    "reader-zoom": [
+      "reader",
+      640,
+      1312
+    ],
+    "recitation-background": [
+      "recite",
+      640,
+      1312
+    ],
+    "recitation-play": [
+      "recite",
+      640,
+      1312
+    ],
+    "recitation-reciter": [
+      "recite",
+      640,
+      1312
+    ],
+    "recitation-repeat": [
+      "recite",
+      640,
+      1312
+    ],
+    "saved-bookmarks": [
+      "saved",
+      640,
+      1312
+    ],
+    "saved-favourites": [
+      "saved",
+      640,
+      1312
+    ],
+    "saved-khatma": [
+      "saved",
+      640,
+      1312
+    ],
+    "saved-mushafs": [
+      "saved",
+      640,
+      1312
+    ],
+    "saved-notes": [
+      "saved",
+      640,
+      1312
+    ],
+    "search-result": [
+      "search",
+      640,
+      1312
+    ],
+    "search-type": [
+      "search",
+      640,
+      1312
+    ],
+    "settings-kahf": [
+      "settings",
+      640,
+      1312
+    ],
+    "settings-offline": [
+      "settings",
+      640,
+      1312
+    ],
+    "tafsir-source": [
+      "reader",
+      640,
+      1312
+    ]
+  }
 }

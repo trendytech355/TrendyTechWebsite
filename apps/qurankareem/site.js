@@ -57,14 +57,14 @@
       const href = (path) => tutorialRoot + (path ? path + '/' : '') + '?lang=' + language;
       const card = ([path, [title, description]]) => `<a class="card" href="${href(path)}"><h3>${esc(title)}</h3>${paragraph(description)}</a>`;
       const entries = Object.entries(tutorial.entries);
-      const screenshots = window.qkTutorials.screenshots?.[tutorialPath] || [];
-      const figures = screenshots.map(({file, label}) => {
-        const caption = label === "app-home" ? tutorial.home : tutorial.entries[label]?.[0] || tutorialTitle;
-        return `<figure class="tutorial-shot"><img src="${tutorialRoot}images/${file}" alt="${esc(caption)}" loading="lazy"><figcaption>${esc(caption)}</figcaption></figure>`;
-      }).join('');
+      // Screenshots: one list of images per step (or one list for a tip without steps), shown right under its text.
+      const shots = window.qkTutorials.screenshots?.[tutorialPath] || [];
+      const shotInfo = window.qkTutorials.shots || {};
+      const shotAlt = (file, step) => (step ? tutorial.shotStep.replace('{n}', step) : tutorial.shotTip).replace('{screen}', tutorial.screens?.[shotInfo[file]?.[0]] || tutorialTitle);
+      const figures = (files, step) => files?.length ? `<div class="tutorial-shots">${files.map(file => `<figure class="tutorial-shot"><img src="${tutorialRoot}images/${file}.jpg" alt="${esc(shotAlt(file, step))}" width="${shotInfo[file]?.[1] || 640}" height="${shotInfo[file]?.[2] || 1312}" loading="lazy"></figure>`).join('')}</div>` : '';
       const body = entry
-        ? `<article class="panel">${paragraph(entry[1])}${entry[2].length ? '<ol>' + entry[2].map(item => '<li>' + esc(item) + '</li>').join('') + '</ol>' : ''}${figures}<p>${tutorialLink()}</p></article>`
-        : `${figures}<h2>${esc(tutorial.guides)}</h2><div class="cards">${entries.filter(([path]) => !path.startsWith('tips/')).map(card).join('')}</div><h2>${esc(tutorial.tips)}</h2><div class="cards">${entries.filter(([path]) => path.startsWith('tips/')).map(card).join('')}</div><p>${link('aiGuide', guideNavLabels[language] || guideNavLabels.en)}</p>`;
+        ? `<article class="panel">${paragraph(entry[1])}${entry[2].length ? '<ol class="tutorial-steps">' + entry[2].map((item, index) => '<li>' + esc(item) + figures(shots[index], index + 1) + '</li>').join('') + '</ol>' : figures(shots[0], 0)}<p>${tutorialLink()}</p></article>`
+        : `<h2>${esc(tutorial.guides)}</h2><div class="cards">${entries.filter(([path]) => !path.startsWith('tips/')).map(card).join('')}</div><h2>${esc(tutorial.tips)}</h2><div class="cards">${entries.filter(([path]) => path.startsWith('tips/')).map(card).join('')}</div><p>${link('aiGuide', guideNavLabels[language] || guideNavLabels.en)}</p>`;
       content = `<header class="hero"><h1>${esc(tutorialTitle)}</h1></header>${body}`;
     } else if (page === 'terms') {
       content = `<header class="hero"><h1>${esc(legal.termsTitle)}</h1><p class="notice">${esc(t.translationNote)}</p></header><article class="panel">${legal.termsText.map(paragraph).join('')}<p>${sourceLink('https://www.apple.com/legal/internet-services/itunes/dev/stdeula/', 'Apple — Standard EULA')}</p><p>${link('privacy', t.privacy)}</p></article>`;
