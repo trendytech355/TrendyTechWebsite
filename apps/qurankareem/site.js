@@ -58,10 +58,11 @@
       const card = ([path, [title, description]]) => `<a class="card" href="${href(path)}"><h3>${esc(title)}</h3>${paragraph(description)}</a>`;
       const entries = Object.entries(tutorial.entries);
       // Screenshots: one list of images per step (or one list for a tip without steps), shown right under its text.
+      // A language with its own captures names their folder in shotFolder (Arabic: images/ar/, same file names); the others use images/.
       const shots = window.qkTutorials.screenshots?.[tutorialPath] || [];
       const shotInfo = window.qkTutorials.shots || {};
       const shotAlt = (file, step) => (step ? tutorial.shotStep.replace('{n}', step) : tutorial.shotTip).replace('{screen}', tutorial.screens?.[shotInfo[file]?.[0]] || tutorialTitle);
-      const figures = (files, step) => files?.length ? `<div class="tutorial-shots">${files.map(file => `<figure class="tutorial-shot"><img src="${tutorialRoot}images/${file}.jpg" alt="${esc(shotAlt(file, step))}" width="${shotInfo[file]?.[1] || 640}" height="${shotInfo[file]?.[2] || 1312}" loading="lazy"></figure>`).join('')}</div>` : '';
+      const figures = (files, step) => files?.length ? `<div class="tutorial-shots">${files.map(file => `<figure class="tutorial-shot"><img src="${tutorialRoot}images/${tutorial.shotFolder || ''}${file}.jpg" alt="${esc(shotAlt(file, step))}" width="${shotInfo[file]?.[1] || 640}" height="${shotInfo[file]?.[2] || 1312}" loading="lazy"></figure>`).join('')}</div>` : '';
       const body = entry
         ? `<article class="panel">${paragraph(entry[1])}${entry[2].length ? '<ol class="tutorial-steps">' + entry[2].map((item, index) => '<li>' + esc(item) + figures(shots[index], index + 1) + '</li>').join('') + '</ol>' : figures(shots[0], 0)}<p>${tutorialLink()}</p></article>`
         : `<h2>${esc(tutorial.guides)}</h2><div class="cards">${entries.filter(([path]) => !path.startsWith('tips/')).map(card).join('')}</div><h2>${esc(tutorial.tips)}</h2><div class="cards">${entries.filter(([path]) => path.startsWith('tips/')).map(card).join('')}</div><p>${link('aiGuide', guideNavLabels[language] || guideNavLabels.en)}</p>`;

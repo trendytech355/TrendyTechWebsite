@@ -273,7 +273,8 @@
       "contents": "الفهرس"
     },
     "shotStep": "لقطة شاشة: {screen}. موضع الخطوة {n} مميَّز.",
-    "shotTip": "لقطة شاشة: {screen}. موضع هذا الإرشاد مميَّز."
+    "shotTip": "لقطة شاشة: {screen}. موضع هذا الإرشاد مميَّز.",
+    "shotFolder": "ar/"
   },
   "en": {
     "title": "User guide",
