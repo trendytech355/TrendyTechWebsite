@@ -1,0 +1,3396 @@
+{
+  "ar": {
+    "title": "إرشادات الاستخدام",
+    "guides": "أهم الخصائص",
+    "tips": "إرشادات",
+    "entries": {
+      "play-recitation": [
+        "تشغيل التلاوة",
+        "حدّد آية، افتح قائمة التلاوة، اختر القارئ ثم شغّل التلاوة.",
+        [
+          "اضغط على أي آية في الصفحة لتحديدها.",
+          "اضغط على زر التلاوة في الشريط لفتح قائمة التلاوة.",
+          "اضغط على اسم القارئ لاختيار قارئ آخر، أو اضغط «التالي» للإبقاء عليه.",
+          "اختر «تلاوة الآية مرة واحدة» لسماع الآية المحددة فقط، أو «متابعة التلاوة» لتستمر التلاوة بعدها."
+        ]
+      ],
+      "mushaf-edition": [
+        "تغيير نوع مصحف التلاوة",
+        "اختر بين مصحف المدينة ومصحف قطر.",
+        [
+          "اضغط على زر المظهر في الشريط لفتح قائمة المظهر.",
+          "اختر «مصحف المدينة» أو «مصحف قطر». قد يحتاج مصحف قطر إلى تنزيل في المرة الأولى."
+        ]
+      ],
+      "reading-modes": [
+        "تغيير المصحف ونمط القراءة بدون الرجوع إلى الصفحة الرئيسية",
+        "تصفّح أنماط العرض تبويبًا تبويبًا، ثم اختر ما يناسبك.",
+        [
+          "اضغط على زر أنماط العرض في الشريط.",
+          "اضغط على تبويب «تجويد» لترى ما فيه.",
+          "اضغط على تبويب «تفسير وقصص» لترى ما فيه.",
+          "اضغط على تبويب «ترجمة» لترى ما فيه.",
+          "اضغط على تبويب «تلاوة» لترى ما فيه.",
+          "اضغط على أي نمط لفتحه، أو أغلق القائمة للبقاء على النمط الحالي."
+        ]
+      ],
+      "search-words": [
+        "البحث في كلمات القرآن",
+        "اكتب كلمة وانتقل إلى موضعها في المصحف.",
+        [
+          "اضغط على زر البحث في الشريط.",
+          "اكتب حرفين على الأقل من كلمة قرآنية بالعربية، مثل «الرحمن».",
+          "اضغط على أي نتيجة للانتقال إلى موضعها في المصحف."
+        ]
+      ],
+      "page-colors": [
+        "تغيير لون النص وخلفية صفحات المصحف",
+        "خصّص الألوان ثم ارجع إلى الوضع الافتراضي، وتعرّف على الخط العريض والمصحف الملون.",
+        [
+          "اضغط على زر المظهر في الشريط لفتح قائمة المظهر.",
+          "اضغط «مظهر المصحف».",
+          "اضغط «تخصيص».",
+          "اختر لونًا، وستراه على صفحة المصحف مباشرة.",
+          "للرجوع إلى الألوان الأصلية: اضغط سهم الرجوع ثم «العرض الافتراضي». أو اضغط «التالي» للإبقاء على لونك.",
+          "اضغط سهم الرجوع حتى تصل إلى قائمة المظهر.",
+          "من هنا تشغّل «خط عريض» أو توقفه. جرّبه إن شئت، ثم اضغط «التالي».",
+          "من هنا تشغّل «المصحف الملون» أو توقفه. جرّبه إن شئت، ثم اضغط «التالي»."
+        ]
+      ],
+      "khatma-plan": [
+        "خطة الختمة",
+        "أين تجد خطة الختمة، وكيف تنشئها، وما معنى كل خيار فيها.",
+        [
+          "اضغط على زر المحفوظات في الشريط.",
+          "اضغط «Khatma». تجدها أيضًا في الصفحة الرئيسية.",
+          "اضغط «إنشاء خطة» لتفتح خيارات الخطة. لديك خطة هنا. اضغط زر التعديل (القلم) لترى خياراتها. لن يتغير شيء إلا إذا حفظت.",
+          "صفحة البداية: الصفحة التي تبدأ منها ختمتك.",
+          "الهدف: اختر تاريخ الانتهاء فيحسب التطبيق وردك اليومي، أو اختر عدد الصفحات اليومي فيحسب تاريخ الانتهاء.",
+          "أيام القراءة: ألغِ اختيار الأيام التي لا تقرأ فيها، فيتوزع الورد على بقية الأيام.",
+          "حفظ التقدم. بزر «حفظ التقدم»: يُحفظ فقط عندما تضغط الزر. تلقائياً عند الإغلاق: يُحفظ تقدّمك حتى الصفحة السابقة للصفحة المفتوحة، لتتابع منها عند العودة. وإذا كانت الصفحة الأخيرة مفتوحة، تُحسب الختمة مكتملة.",
+          "التذكير: فعّله واختر وقتًا لينبّهك التطبيق بوردك اليومي.",
+          "اضغط «حفظ» لحفظ الخطة، أو «إلغاء» للخروج دون تغيير."
+        ]
+      ],
+      "saved-items": [
+        "المحفوظات",
+        "حدّد آية، افتح المحفوظات، وتعرّف على كل خيار فيها.",
+        [
+          "اضغط على أي آية في الصفحة لتحديدها.",
+          "اضغط على زر المحفوظات في الشريط.",
+          "«العلامات المرجعية»: احفظ موضع الآية المحددة لترجع إليه لاحقًا، وتصفّح علاماتك المحفوظة.",
+          "«المفضلة»: أضف الآية المحددة إلى آياتك المفضلة، واقرأها متى شئت.",
+          "«الملاحظات»: اكتب ملاحظة على الآية المحددة، وارجع إلى ملاحظاتك.",
+          "«Khatma»: أنشئ خطة لختم القرآن وتابع تقدمك فيها.",
+          "«مصاحفي»: أكثر من مصحف، لكل واحد صفحته وعلاماته وملاحظاته."
+        ]
+      ],
+      "offline-use": [
+        "تلاوة وقراءة بدون إنترنت",
+        "كيف تصل إلى قائمة المحتوى دون اتصال، وكيف تنزّل المصاحف والتلاوات.",
+        [
+          "اضغط على زر الإعدادات في الشريط.",
+          "اضغط «التنزيل والمحتوى دون اتصال».",
+          "القراءة جاهزة دائمًا: مصحف المدينة محفوظ داخل التطبيق ويعمل بدون إنترنت دون أي تنزيل.",
+          "«خط التجويد العريض»: تنزيل اختياري، يلزم فقط إذا أردت الخط العريض في مصحف التجويد.",
+          "«مصحف قطر»: نزّله من هنا مرة واحدة، ثم يعمل بدون إنترنت.",
+          "«تلاوات دون اتصال»: اختر القارئ، ثم نزّل القرآن كاملًا أو الجزء الحالي فقط لتسمعه بدون إنترنت."
+        ]
+      ],
+      "tips/tips-page": [
+        "إرشادات الاستخدام",
+        "هنا تجد إرشادات تعرّفك بميزات التطبيق، ويمكنك فتحها في أي وقت من هذا الزر أو من الإعدادات.",
+        []
+      ],
+      "tips/khatma": [
+        "خطة الختمة",
+        "ضع خطة لختم القرآن في المدة التي تناسبك، وتابع تقدمك يوماً بيوم.",
+        []
+      ],
+      "tips/new-mushaf": [
+        "مصحف جديد",
+        "أنشئ مصحفاً آخر بإعداداته وعلاماته الخاصة، مثلاً مصحف للحفظ وآخر للمراجعة.",
+        []
+      ],
+      "tips/learn": [
+        "تعلّم",
+        "تعلّم أحكام التجويد وتدرّب على التلاوة مع القارئ.",
+        []
+      ],
+      "tips/tafsir": [
+        "التفسير والقصص",
+        "اقرأ التفسير بجانب الآيات، أو تصفّح قصص القرآن الكريم.",
+        []
+      ],
+      "tips/translation": [
+        "الترجمة",
+        "اقرأ ترجمة معاني القرآن بلغتك، أو النطق بالحروف اللاتينية.",
+        []
+      ],
+      "tips/qibla": [
+        "اتجاه القبلة",
+        "اعرف اتجاه القبلة من أي مكان باستخدام بوصلة هاتفك.",
+        []
+      ],
+      "tips/auto-scroll": [
+        "التمرير التلقائي",
+        "اضغط هنا ليتحرك المصحف تلقائياً بالسرعة التي تناسب قراءتك.",
+        []
+      ],
+      "tips/ayah-options": [
+        "خيارات الآية",
+        "اضغط مطولاً على أي آية لتستمع إليها، أو تقرأ تفسيرها وترجمتها، أو تشاركها.",
+        []
+      ],
+      "tips/ayah-card": [
+        "بطاقة الآية",
+        "اصنع بطاقة جميلة لأي آية وشاركها مع أصدقائك: اضغط مطولاً على الآية ثم اختر بطاقة الآية.",
+        []
+      ],
+      "tips/full-screen": [
+        "ملء الشاشة",
+        "انقر مرتين على الصفحة للدخول إلى ملء الشاشة أو الخروج منه.",
+        []
+      ],
+      "tips/lock-menus": [
+        "تثبيت القوائم",
+        "اضغط على القفل لإبقاء القوائم ظاهرة أثناء القراءة.",
+        []
+      ],
+      "tips/zoom": [
+        "التكبير والتصغير",
+        "باعِد بين إصبعين لتكبير خط المصحف، وقرّبهما لتصغيره.",
+        []
+      ],
+      "tips/index": [
+        "الفهرس",
+        "افتح الفهرس للانتقال إلى أي سورة أو جزء أو صفحة، أو للتبديل بين مصاحفك.",
+        []
+      ],
+      "tips/search": [
+        "البحث",
+        "ابحث عن أي كلمة في القرآن وانتقل إلى موضعها مباشرة.",
+        []
+      ],
+      "tips/bookmarks": [
+        "العلامات المرجعية",
+        "أضف علامات مرجعية بألوان مختلفة لكل غرض: للحفظ أو المراجعة أو التدبّر.",
+        []
+      ],
+      "tips/reciter": [
+        "القارئ",
+        "اختر القارئ الذي تحب الاستماع إليه من قائمة القرّاء.",
+        []
+      ],
+      "tips/repeat-ayah": [
+        "تكرار الآية",
+        "كرّر الآية عدة مرات لتساعدك على الحفظ.",
+        []
+      ],
+      "tips/background-listening": [
+        "التلاوة في الخلفية",
+        "تستمر التلاوة حتى بعد إغلاق الشاشة، فاستمع إليها أينما كنت.",
+        []
+      ],
+      "tips/tafsir-source": [
+        "مصدر التفسير",
+        "اختر أحد أوضاع التفسير من قائمة أنماط العرض، ثم اضغط على اسم التفسير أعلى النص لتختار تفسيراً آخر من بين عدة تفاسير معتمدة.",
+        []
+      ],
+      "tips/ai-discussion": [
+        "المناقشة بالذكاء الاصطناعي",
+        "ناقش تفسير أي آية مع الذكاء الاصطناعي: اضغط مطولاً على الآية واختر المناقشة.",
+        []
+      ],
+      "tips/offline": [
+        "التحميل دون إنترنت",
+        "حمّل التلاوات والتفاسير والترجمات لتستخدمها دون اتصال بالإنترنت.",
+        []
+      ],
+      "tips/appearance": [
+        "قائمة المظهر",
+        "من قائمة المظهر يمكنك تفعيل الوضع الليلي، واختيار المصحف الملوّن، وتغيير لون الخط أو الخلفية، وتغيير ألوان التطبيق.",
+        []
+      ],
+      "tips/spread": [
+        "صفحتان متجاورتان",
+        "اختر «مصحف صفحتين» من أنماط العرض لترى صفحتين متجاورتين كالمصحف الورقي. يعمل والجهاز رأسي أو أفقي، والوضع الأفقي أنسب له.",
+        []
+      ],
+      "tips/tajweed-mushaf": [
+        "مصحف التجويد",
+        "جرّب مصحف التجويد الملوّن لترى أحكام التلاوة أثناء القراءة.",
+        []
+      ],
+      "tips/bold-font": [
+        "الخط العريض",
+        "اجعل خط المصحف عريضاً لقراءة أوضح. يعمل مع صفحات المصحف فقط.",
+        []
+      ],
+      "tips/qatar-mushaf": [
+        "مصحف قطر",
+        "حمّل مصحف قطر واختره من قائمة المظهر.",
+        []
+      ],
+      "tips/kahf-reminder": [
+        "تذكير سورة الكهف",
+        "فعّل تذكير يوم الجمعة لقراءة سورة الكهف في الوقت الذي تختاره.",
+        []
+      ],
+      "tips/auto-open": [
+        "فتح المصحف تلقائيًا",
+        "يمكنك تفعيل هذا الخيار إذا أردت تخطي الصفحة الرئيسية في التشغيل القادم للتطبيق والدخول مباشرة إلى المصحف.",
+        []
+      ],
+      "tips/read-together": [
+        "نقرأ معاً",
+        "جرّب خاصية مشاركة تقدمك في المصحف مع أصدقائك، أو إنشاء مجموعة لحلقات التلاوة والحفظ.",
+        []
+      ],
+      "reader-gestures": [
+        "القراءة",
+        "",
+        [
+          "اضغط مطولاً على أي آية لتستمع إليها، أو تقرأ تفسيرها وترجمتها، أو تشاركها.",
+          "باعِد بين إصبعين لتكبير خط المصحف، وقرّبهما لتصغيره.",
+          "اختر «مصحف صفحتين» من أنماط العرض لترى صفحتين متجاورتين كالمصحف الورقي. يعمل والجهاز رأسي أو أفقي، والوضع الأفقي أنسب له."
+        ]
+      ]
+    },
+    "home": "الصفحة الرئيسية"
+  },
+  "en": {
+    "title": "User guide",
+    "guides": "Key features",
+    "tips": "Tips",
+    "entries": {
+      "play-recitation": [
+        "Play a recitation",
+        "Select an ayah, open the recitation menu, pick a reciter, then play.",
+        [
+          "Tap any ayah on the page to select it.",
+          "Tap the recitation button in the bar to open the recitation menu.",
+          "Tap the reciter’s name to pick another one, or tap “Next” to keep this one.",
+          "Choose “Play ayah” to hear only the selected ayah, or “Continue recitation” to keep going after it."
+        ]
+      ],
+      "mushaf-edition": [
+        "Change the Mushaf edition",
+        "Choose between the Madinah Mushaf and the Qatar Mushaf.",
+        [
+          "Tap the appearance button in the bar to open the Appearance menu.",
+          "Choose “Madinah Mushaf” or “Qatar Mushaf”. The Qatar Mushaf may need a download the first time."
+        ]
+      ],
+      "reading-modes": [
+        "Change the Mushaf and reading mode without going back to the home page",
+        "Go through the reading modes tab by tab, then choose what suits you.",
+        [
+          "Tap the reading modes button in the bar.",
+          "Tap the “Tajweed” tab to see what is in it.",
+          "Tap the “Tafsir & stories” tab to see what is in it.",
+          "Tap the “Translation” tab to see what is in it.",
+          "Tap the “Recitation” tab to see what is in it.",
+          "Tap any mode to open it, or close the menu to stay as you are."
+        ]
+      ],
+      "search-words": [
+        "Search the words of the Quran",
+        "Type a word and go to where it is in the Mushaf.",
+        [
+          "Tap the search button in the bar.",
+          "Type at least two letters of a Quranic word in Arabic, such as “الرحمن”.",
+          "Tap any result to go to its place in the Mushaf."
+        ]
+      ],
+      "page-colors": [
+        "Change the Mushaf’s text and background colours",
+        "Customise the colours, go back to the default, and meet the bold font and the coloured Mushaf.",
+        [
+          "Tap the appearance button in the bar to open the Appearance menu.",
+          "Tap “Mushaf appearance”.",
+          "Tap “Customize or Change text color”.",
+          "Choose a colour; the Mushaf page shows it straight away.",
+          "To go back to the original colours: tap the back arrow, then “Default view”. Or tap “Next” to keep your colour.",
+          "Tap the back arrow until you reach the Appearance menu.",
+          "“Bold text” is turned on or off here. Try it if you like, then tap “Next”.",
+          "“Colored Mushaf” is turned on or off here. Try it if you like, then tap “Next”."
+        ]
+      ],
+      "khatma-plan": [
+        "Khatma plan",
+        "Where the Khatma plan is, how to create one, and what each option means.",
+        [
+          "Tap the saved items button in the bar.",
+          "Tap “Khatma”. It is also on the home page.",
+          "Tap “Create plan” to open the plan’s options. You already have a plan here. Tap the edit button (the pencil) to see its options. Nothing changes unless you save.",
+          "Start page: the page your khatma begins from.",
+          "Goal: choose a finish date and the app works out your daily pages, or choose the daily pages and it works out the finish date.",
+          "Reading days: untick the days you do not read, and the pages are spread over the others.",
+          "Saving progress. With the “Save progress” button: saved only when you press the button. Automatically when closing: your progress is saved up to the page before the open one, so you continue from the open page when you come back. If the last page is open, the khatma counts as complete.",
+          "Reminder: turn it on and choose a time, and the app reminds you of your daily pages.",
+          "Tap “Save” to save the plan, or “Cancel” to leave without changes."
+        ]
+      ],
+      "saved-items": [
+        "Saved items",
+        "Select an ayah, open the saved items, and see what each option is for.",
+        [
+          "Tap any ayah on the page to select it.",
+          "Tap the saved items button in the bar.",
+          "“Bookmarks”: keep the selected ayah’s place to come back to later, and browse your bookmarks.",
+          "“Favorites”: add the selected ayah to your favourite ayahs, and read them any time.",
+          "“Notes”: write a note on the selected ayah, and go back to your notes.",
+          "“Khatma”: make a plan to complete the Quran and follow your progress.",
+          "“My Mushafs”: more than one Mushaf, each with its own page, bookmarks and notes."
+        ]
+      ],
+      "offline-use": [
+        "Listen and read without internet",
+        "How to reach the offline content page, and how to download the Mushafs and recitations.",
+        [
+          "Tap the settings button in the bar.",
+          "Tap “Downloads and offline content”.",
+          "Reading is always ready: the Madinah Mushaf is inside the app and works without internet, with nothing to download.",
+          "“Bold Tajweed text”: an optional download, needed only if you want bold text in the Tajweed Mushaf.",
+          "“Qatar Mushaf”: download it here once, and it then works without internet.",
+          "“Offline recitations”: choose the reciter, then download the whole Quran or only the current juz to listen without internet."
+        ]
+      ],
+      "tips/tips-page": [
+        "User guide",
+        "Here you'll find tips about the app's features. Open them any time from this button or from Settings.",
+        []
+      ],
+      "tips/khatma": [
+        "Khatma plan",
+        "Make a plan to complete the Quran in the time that suits you, and follow your progress day by day.",
+        []
+      ],
+      "tips/new-mushaf": [
+        "A new Mushaf",
+        "Create another Mushaf with its own settings and bookmarks, such as one for memorising and one for revision.",
+        []
+      ],
+      "tips/learn": [
+        "Learn",
+        "Learn the rules of Tajweed and practise your recitation along with the reciter.",
+        []
+      ],
+      "tips/tafsir": [
+        "Tafsir and stories",
+        "Read the tafsir alongside the ayahs, or browse the stories of the Quran.",
+        []
+      ],
+      "tips/translation": [
+        "Translation",
+        "Read the translation of the meanings in your language, or the transliteration.",
+        []
+      ],
+      "tips/qibla": [
+        "Qibla",
+        "Find the Qibla direction from anywhere with your phone's compass.",
+        []
+      ],
+      "tips/auto-scroll": [
+        "Auto scroll",
+        "Tap here and the Mushaf scrolls by itself at a speed that suits your reading.",
+        []
+      ],
+      "tips/ayah-options": [
+        "Ayah options",
+        "Press and hold any ayah to hear it, read its tafsir and translation, or share it.",
+        []
+      ],
+      "tips/ayah-card": [
+        "Ayah card",
+        "Make a beautiful card from any ayah and share it with your friends: press and hold the ayah, then choose Ayah card.",
+        []
+      ],
+      "tips/full-screen": [
+        "Full screen",
+        "Double-tap the page to enter or leave full screen.",
+        []
+      ],
+      "tips/lock-menus": [
+        "Lock menus",
+        "Tap the lock to keep the menus on screen while you read.",
+        []
+      ],
+      "tips/zoom": [
+        "Zoom",
+        "Spread two fingers to enlarge the Mushaf text, and pinch to make it smaller.",
+        []
+      ],
+      "tips/index": [
+        "Index",
+        "Open the index to jump to any surah, juz or page, or to switch between your Mushafs.",
+        []
+      ],
+      "tips/search": [
+        "Search",
+        "Search for any word in the Quran and go straight to where it appears.",
+        []
+      ],
+      "tips/bookmarks": [
+        "Bookmarks",
+        "Add bookmarks in different colours for different purposes: memorising, revision or reflection.",
+        []
+      ],
+      "tips/reciter": [
+        "Reciter",
+        "Choose the reciter you love to listen to from the list of reciters.",
+        []
+      ],
+      "tips/repeat-ayah": [
+        "Repeat an ayah",
+        "Repeat an ayah several times to help you memorise it.",
+        []
+      ],
+      "tips/background-listening": [
+        "Background listening",
+        "The recitation keeps playing with the screen off, so you can listen wherever you are.",
+        []
+      ],
+      "tips/tafsir-source": [
+        "Tafsir source",
+        "Choose a tafsir view from the Reading modes menu, then tap the tafsir's name above the text to pick another one from several trusted sources.",
+        []
+      ],
+      "tips/ai-discussion": [
+        "AI discussion",
+        "Discuss the tafsir of any ayah with AI: press and hold the ayah and choose Discuss.",
+        []
+      ],
+      "tips/offline": [
+        "Offline downloads",
+        "Download recitations, tafsir and translations to use them without an internet connection.",
+        []
+      ],
+      "tips/appearance": [
+        "Appearance menu",
+        "In the Appearance menu you can turn on dark mode, choose the coloured Mushaf, change the text or background colour, and change the app's theme.",
+        []
+      ],
+      "tips/spread": [
+        "Two pages side by side",
+        "Choose “Two-page Mushaf” in Reading modes to see two pages side by side, like a printed Mushaf. It works with your device upright or sideways; sideways suits it best.",
+        []
+      ],
+      "tips/tajweed-mushaf": [
+        "Tajweed Mushaf",
+        "Try the colour-coded Tajweed Mushaf to see the recitation rules as you read.",
+        []
+      ],
+      "tips/bold-font": [
+        "Bold font",
+        "Switch to a bold Mushaf font for clearer reading. It works with the Mushaf pages only.",
+        []
+      ],
+      "tips/qatar-mushaf": [
+        "Qatar Mushaf",
+        "Download the Qatar Mushaf and choose it from the Appearance menu.",
+        []
+      ],
+      "tips/kahf-reminder": [
+        "Al-Kahf reminder",
+        "Turn on the Friday reminder to read Surah Al-Kahf at a time you choose.",
+        []
+      ],
+      "tips/auto-open": [
+        "Open Mushaf automatically",
+        "Tick this option if you want to skip the home page the next time you open the app and go straight to the Mushaf.",
+        []
+      ],
+      "tips/read-together": [
+        "Read together",
+        "Try sharing your Mushaf progress with your friends, or create a group for recitation and memorisation circles.",
+        []
+      ],
+      "reader-gestures": [
+        "Reading",
+        "",
+        [
+          "Press and hold any ayah to hear it, read its tafsir and translation, or share it.",
+          "Spread two fingers to enlarge the Mushaf text, and pinch to make it smaller.",
+          "Choose “Two-page Mushaf” in Reading modes to see two pages side by side, like a printed Mushaf. It works with your device upright or sideways; sideways suits it best."
+        ]
+      ]
+    },
+    "home": "Home page"
+  },
+  "ur": {
+    "title": "استعمال کی رہنمائی",
+    "guides": "اہم خصوصیات",
+    "tips": "مشورے",
+    "entries": {
+      "play-recitation": [
+        "تلاوت چلانا",
+        "آیت منتخب کریں، تلاوت کا مینو کھولیں، قاری چنیں، پھر چلائیں۔",
+        [
+          "صفحے پر کسی بھی آیت پر ٹیپ کر کے اسے منتخب کریں۔",
+          "تلاوت کا مینو کھولنے کے لیے بار میں تلاوت کے بٹن پر ٹیپ کریں۔",
+          "دوسرا قاری چننے کے لیے قاری کے نام پر ٹیپ کریں، یا اسی کو رکھنے کے لیے «اگلا» دبائیں۔",
+          "صرف منتخب آیت سننے کے لیے «Play ayah» چنیں، یا اس کے بعد تلاوت جاری رکھنے کے لیے «تلاوت آگے جاری رکھیں»۔"
+        ]
+      ],
+      "mushaf-edition": [
+        "مصحف کی قسم بدلنا",
+        "مدینہ مصحف اور قطر مصحف میں سے انتخاب کریں۔",
+        [
+          "ظاہری شکل کا مینو کھولنے کے لیے بار میں ظاہری شکل کے بٹن پر ٹیپ کریں۔",
+          "«مدینہ مصحف» یا «قطر مصحف» چنیں۔ قطر مصحف کو پہلی بار ڈاؤن لوڈ کی ضرورت ہو سکتی ہے۔"
+        ]
+      ],
+      "reading-modes": [
+        "ہوم صفحے پر واپس گئے بغیر مصحف اور مطالعے کا انداز بدلنا",
+        "مطالعے کے انداز ایک ایک ٹیب کر کے دیکھیں، پھر اپنی پسند کا چنیں۔",
+        [
+          "بار میں مطالعے کے انداز کے بٹن پر ٹیپ کریں۔",
+          "«تجوید» ٹیب پر ٹیپ کر کے دیکھیں کہ اس میں کیا ہے۔",
+          "«تفسیر اور قصے» ٹیب پر ٹیپ کر کے دیکھیں کہ اس میں کیا ہے۔",
+          "«ترجمہ» ٹیب پر ٹیپ کر کے دیکھیں کہ اس میں کیا ہے۔",
+          "«تلاوت» ٹیب پر ٹیپ کر کے دیکھیں کہ اس میں کیا ہے۔",
+          "کسی بھی انداز پر ٹیپ کر کے اسے کھولیں، یا موجودہ انداز پر رہنے کے لیے مینو بند کریں۔"
+        ]
+      ],
+      "search-words": [
+        "قرآن کے الفاظ میں تلاش",
+        "ایک لفظ لکھیں اور مصحف میں اس کی جگہ پر جائیں۔",
+        [
+          "بار میں تلاش کے بٹن پر ٹیپ کریں۔",
+          "کسی قرآنی لفظ کے کم از کم دو حروف عربی میں لکھیں، جیسے «الرحمن»۔",
+          "مصحف میں اس کی جگہ پر جانے کے لیے کسی بھی نتیجے پر ٹیپ کریں۔"
+        ]
+      ],
+      "page-colors": [
+        "مصحف کے خط اور پس منظر کا رنگ بدلنا",
+        "رنگ اپنی پسند کے کریں، پھر طے شدہ حالت پر واپس آئیں، اور موٹے خط اور رنگین مصحف کو جانیں۔",
+        [
+          "ظاہری شکل کا مینو کھولنے کے لیے بار میں ظاہری شکل کے بٹن پر ٹیپ کریں۔",
+          "«Mushaf appearance» پر ٹیپ کریں۔",
+          "«Customize or Change text color» پر ٹیپ کریں۔",
+          "کوئی رنگ چنیں؛ مصحف کا صفحہ اسے فوراً دکھائے گا۔",
+          "اصل رنگوں پر واپس جانے کے لیے: واپسی کے تیر پر، پھر «Default view» پر ٹیپ کریں۔ یا اپنا رنگ رکھنے کے لیے «اگلا» دبائیں۔",
+          "واپسی کے تیر پر ٹیپ کرتے رہیں یہاں تک کہ ظاہری شکل کے مینو تک پہنچ جائیں۔",
+          "«موٹا متن» یہاں سے چالو یا بند ہوتا ہے۔ چاہیں تو آزمائیں، پھر «اگلا» دبائیں۔",
+          "«Colored Mushaf» یہاں سے چالو یا بند ہوتا ہے۔ چاہیں تو آزمائیں، پھر «اگلا» دبائیں۔"
+        ]
+      ],
+      "khatma-plan": [
+        "ختم کا منصوبہ",
+        "ختم کا منصوبہ کہاں ہے، کیسے بنتا ہے، اور ہر اختیار کا کیا مطلب ہے۔",
+        [
+          "بار میں محفوظات کے بٹن پر ٹیپ کریں۔",
+          "«Khatma» پر ٹیپ کریں۔ یہ ہوم صفحے پر بھی ہے۔",
+          "منصوبے کے اختیارات کھولنے کے لیے «منصوبہ بنائیں» پر ٹیپ کریں۔ یہاں آپ کا منصوبہ پہلے سے موجود ہے۔ اس کے اختیارات دیکھنے کے لیے ترمیم کے بٹن (قلم) پر ٹیپ کریں۔ محفوظ کیے بغیر کچھ نہیں بدلے گا۔",
+          "آغاز کا صفحہ: وہ صفحہ جہاں سے آپ کا ختم شروع ہوتا ہے۔",
+          "ہدف: اختتام کی تاریخ چنیں تو ایپ روزانہ کے صفحات نکالے گی، یا روزانہ کے صفحات چنیں تو وہ اختتام کی تاریخ نکالے گی۔",
+          "مطالعے کے دن: جن دنوں آپ نہیں پڑھتے انہیں ہٹا دیں، صفحات باقی دنوں پر تقسیم ہو جائیں گے۔",
+          "پیش رفت محفوظ کرنا۔ «پیش رفت محفوظ کریں» بٹن سے: صرف بٹن دبانے پر محفوظ ہوتی ہے۔ بند کرتے وقت خودکار: آپ کی پیش رفت کھلے صفحے سے پہلے والے صفحے تک محفوظ ہوتی ہے، تاکہ واپسی پر وہیں سے جاری رکھیں۔ اگر آخری صفحہ کھلا ہو تو ختم مکمل شمار ہوتا ہے۔",
+          "یاد دہانی: اسے چالو کریں اور وقت چنیں، ایپ آپ کو روزانہ کے صفحات یاد دلائے گی۔",
+          "منصوبہ محفوظ کرنے کے لیے «محفوظ» پر ٹیپ کریں، یا بغیر تبدیلی نکلنے کے لیے «Cancel» پر۔"
+        ]
+      ],
+      "saved-items": [
+        "محفوظات",
+        "آیت منتخب کریں، محفوظات کھولیں، اور ہر اختیار کو جانیں۔",
+        [
+          "صفحے پر کسی بھی آیت پر ٹیپ کر کے اسے منتخب کریں۔",
+          "بار میں محفوظات کے بٹن پر ٹیپ کریں۔",
+          "«Bookmarks»: منتخب آیت کی جگہ محفوظ کریں تاکہ بعد میں واپس آ سکیں، اور اپنے نشانات دیکھیں۔",
+          "«Favorites»: منتخب آیت کو اپنی پسندیدہ آیات میں شامل کریں، اور جب چاہیں پڑھیں۔",
+          "«Notes»: منتخب آیت پر نوٹ لکھیں، اور اپنے نوٹس دوبارہ دیکھیں۔",
+          "«Khatma»: قرآن ختم کرنے کا منصوبہ بنائیں اور اپنی پیش رفت دیکھیں۔",
+          "«My Mushafs»: ایک سے زیادہ مصحف، ہر ایک کا اپنا صفحہ، نشانات اور نوٹس۔"
+        ]
+      ],
+      "offline-use": [
+        "انٹرنیٹ کے بغیر تلاوت اور مطالعہ",
+        "آف لائن مواد کے صفحے تک کیسے پہنچیں، اور مصاحف اور تلاوتیں کیسے ڈاؤن لوڈ کریں۔",
+        [
+          "بار میں ترتیبات کے بٹن پر ٹیپ کریں۔",
+          "«Downloads and offline content» پر ٹیپ کریں۔",
+          "مطالعہ ہمیشہ تیار ہے: مدینہ مصحف ایپ کے اندر موجود ہے اور کچھ ڈاؤن لوڈ کیے بغیر انٹرنیٹ کے بغیر چلتا ہے۔",
+          "«تجوید کا موٹا متن»: اختیاری ڈاؤن لوڈ، صرف تب درکار ہے جب آپ تجوید مصحف میں موٹا خط چاہیں۔",
+          "«قطر مصحف»: اسے یہاں سے ایک بار ڈاؤن لوڈ کریں، پھر یہ انٹرنیٹ کے بغیر چلتا ہے۔",
+          "«Offline recitations»: قاری چنیں، پھر انٹرنیٹ کے بغیر سننے کے لیے پورا قرآن یا صرف موجودہ پارہ ڈاؤن لوڈ کریں۔"
+        ]
+      ],
+      "tips/tips-page": [
+        "استعمال کی رہنمائی",
+        "یہاں ایپ کی سہولیات کے بارے میں مشورے ملیں گے۔ انہیں کسی بھی وقت اس بٹن سے یا ترتیبات سے کھولیں۔",
+        []
+      ],
+      "tips/khatma": [
+        "ختم کا منصوبہ",
+        "اپنی سہولت کی مدت میں قرآن ختم کرنے کا منصوبہ بنائیں اور روزانہ اپنی پیش رفت دیکھیں۔",
+        []
+      ],
+      "tips/new-mushaf": [
+        "نیا مصحف",
+        "اپنی الگ ترتیبات اور بک مارکس کے ساتھ ایک اور مصحف بنائیں، مثلاً ایک حفظ کے لیے اور ایک دہرائی کے لیے۔",
+        []
+      ],
+      "tips/learn": [
+        "سیکھیں",
+        "تجوید کے قواعد سیکھیں اور قاری کے ساتھ تلاوت کی مشق کریں۔",
+        []
+      ],
+      "tips/tafsir": [
+        "تفسیر اور قصص",
+        "آیات کے ساتھ تفسیر پڑھیں، یا قرآن کے قصص دیکھیں۔",
+        []
+      ],
+      "tips/translation": [
+        "ترجمہ",
+        "قرآن کے معانی کا ترجمہ اپنی زبان میں پڑھیں، یا لاطینی حروف میں تلفظ۔",
+        []
+      ],
+      "tips/qibla": [
+        "قبلہ رخ",
+        "اپنے فون کے قطب نما سے کہیں سے بھی قبلہ کی سمت معلوم کریں۔",
+        []
+      ],
+      "tips/auto-scroll": [
+        "خودکار اسکرول",
+        "یہاں ٹیپ کریں تو مصحف آپ کی پڑھنے کی رفتار کے مطابق خود سرکتا رہے گا۔",
+        []
+      ],
+      "tips/ayah-options": [
+        "آیت کے اختیارات",
+        "کسی بھی آیت کو دبائے رکھیں تاکہ اسے سنیں، اس کی تفسیر اور ترجمہ پڑھیں، یا اسے شیئر کریں۔",
+        []
+      ],
+      "tips/ayah-card": [
+        "آیت کارڈ",
+        "کسی بھی آیت کا خوبصورت کارڈ بنائیں اور دوستوں کے ساتھ شیئر کریں: آیت کو دبائے رکھیں، پھر آیت کارڈ منتخب کریں۔",
+        []
+      ],
+      "tips/full-screen": [
+        "پوری اسکرین",
+        "پوری اسکرین میں جانے یا اس سے نکلنے کے لیے صفحے پر دو بار ٹیپ کریں۔",
+        []
+      ],
+      "tips/lock-menus": [
+        "مینو برقرار رکھیں",
+        "پڑھتے ہوئے مینو اسکرین پر رکھنے کے لیے تالے پر ٹیپ کریں۔",
+        []
+      ],
+      "tips/zoom": [
+        "زوم",
+        "مصحف کا متن بڑا کرنے کے لیے دو انگلیاں پھیلائیں، اور چھوٹا کرنے کے لیے انہیں قریب لائیں۔",
+        []
+      ],
+      "tips/index": [
+        "فہرست",
+        "کسی بھی سورت، پارے یا صفحے پر جانے کے لیے، یا اپنے مصاحف کے درمیان بدلنے کے لیے فہرست کھولیں۔",
+        []
+      ],
+      "tips/search": [
+        "تلاش",
+        "قرآن میں کوئی بھی لفظ تلاش کریں اور سیدھا اس کی جگہ پر جائیں۔",
+        []
+      ],
+      "tips/bookmarks": [
+        "بک مارکس",
+        "ہر مقصد کے لیے الگ رنگ کے بک مارکس لگائیں: حفظ، دہرائی یا تدبر کے لیے۔",
+        []
+      ],
+      "tips/reciter": [
+        "قاری",
+        "قاریوں کی فہرست سے وہ قاری منتخب کریں جسے سننا آپ کو پسند ہے۔",
+        []
+      ],
+      "tips/repeat-ayah": [
+        "آیت دہرائیں",
+        "حفظ میں مدد کے لیے آیت کو کئی بار دہرائیں۔",
+        []
+      ],
+      "tips/background-listening": [
+        "پس منظر میں تلاوت",
+        "اسکرین بند ہونے پر بھی تلاوت جاری رہتی ہے، اس لیے جہاں بھی ہوں سنیں۔",
+        []
+      ],
+      "tips/tafsir-source": [
+        "تفسیر کا ماخذ",
+        "مطالعہ کے انداز کے مینو سے تفسیر کا کوئی انداز منتخب کریں، پھر متن کے اوپر تفسیر کے نام پر ٹیپ کر کے کئی معتبر تفاسیر میں سے دوسری منتخب کریں۔",
+        []
+      ],
+      "tips/ai-discussion": [
+        "اے آئی کے ساتھ گفتگو",
+        "کسی بھی آیت کی تفسیر پر اے آئی سے گفتگو کریں: آیت کو دبائے رکھیں اور گفتگو منتخب کریں۔",
+        []
+      ],
+      "tips/offline": [
+        "آف لائن ڈاؤن لوڈ",
+        "تلاوتیں، تفاسیر اور تراجم ڈاؤن لوڈ کریں تاکہ انٹرنیٹ کے بغیر استعمال کر سکیں۔",
+        []
+      ],
+      "tips/appearance": [
+        "ظاہری شکل کا مینو",
+        "ظاہری شکل کے مینو میں آپ ڈارک موڈ آن کر سکتے ہیں، رنگین مصحف منتخب کر سکتے ہیں، متن یا پس منظر کا رنگ بدل سکتے ہیں، اور ایپ کا تھیم بدل سکتے ہیں۔",
+        []
+      ],
+      "tips/spread": [
+        "دو صفحے ساتھ ساتھ",
+        "مطالعہ کے انداز میں «دو صفحہ مصحف» منتخب کریں تاکہ چھپے ہوئے مصحف کی طرح دو صفحے ساتھ ساتھ دیکھیں۔ یہ آلہ عمودی ہو یا افقی، دونوں میں چلتا ہے؛ افقی حالت اس کے لیے بہتر ہے۔",
+        []
+      ],
+      "tips/tajweed-mushaf": [
+        "تجوید مصحف",
+        "رنگوں والا تجوید مصحف آزمائیں تاکہ پڑھتے ہوئے تلاوت کے قواعد دیکھ سکیں۔",
+        []
+      ],
+      "tips/bold-font": [
+        "موٹا خط",
+        "واضح پڑھنے کے لیے مصحف کا خط موٹا کریں۔ یہ صرف مصحف کے صفحات کے ساتھ کام کرتا ہے۔",
+        []
+      ],
+      "tips/qatar-mushaf": [
+        "قطر مصحف",
+        "قطر مصحف ڈاؤن لوڈ کریں اور ظاہری شکل کے مینو سے اسے منتخب کریں۔",
+        []
+      ],
+      "tips/kahf-reminder": [
+        "سورۃ الکہف کی یاد دہانی",
+        "سورۃ الکہف پڑھنے کے لیے جمعہ کی یاد دہانی اپنی پسند کے وقت پر آن کریں۔",
+        []
+      ],
+      "tips/auto-open": [
+        "مصحف خودکار کھولیں",
+        "اگر آپ چاہتے ہیں کہ اگلی بار ایپ کھولنے پر ہوم صفحہ چھوڑ کر سیدھا مصحف کھلے تو یہ اختیار منتخب کریں۔",
+        []
+      ],
+      "tips/read-together": [
+        "مل کر پڑھیں",
+        "اپنے مصحف کی پیش رفت دوستوں کے ساتھ شیئر کرنے کی سہولت آزمائیں، یا تلاوت اور حفظ کے حلقوں کے لیے گروپ بنائیں۔",
+        []
+      ],
+      "reader-gestures": [
+        "پڑھنا",
+        "",
+        [
+          "کسی بھی آیت کو دبائے رکھیں تاکہ اسے سنیں، اس کی تفسیر اور ترجمہ پڑھیں، یا اسے شیئر کریں۔",
+          "مصحف کا متن بڑا کرنے کے لیے دو انگلیاں پھیلائیں، اور چھوٹا کرنے کے لیے انہیں قریب لائیں۔",
+          "مطالعہ کے انداز میں «دو صفحہ مصحف» منتخب کریں تاکہ چھپے ہوئے مصحف کی طرح دو صفحے ساتھ ساتھ دیکھیں۔ یہ آلہ عمودی ہو یا افقی، دونوں میں چلتا ہے؛ افقی حالت اس کے لیے بہتر ہے۔"
+        ]
+      ]
+    },
+    "home": "ہوم صفحہ"
+  },
+  "tr": {
+    "title": "Kullanım kılavuzu",
+    "guides": "Öne çıkan özellikler",
+    "tips": "İpuçları",
+    "entries": {
+      "play-recitation": [
+        "Tilaveti başlatma",
+        "Bir ayet seçin, tilavet menüsünü açın, kâri seçin ve başlatın.",
+        [
+          "Seçmek için sayfadaki herhangi bir ayete dokunun.",
+          "Tilavet menüsünü açmak için çubuktaki tilavet düğmesine dokunun.",
+          "Başka bir kâri seçmek için kârinin adına dokunun veya bunu korumak için “İleri”ye dokunun.",
+          "Yalnızca seçili ayeti dinlemek için “Play ayah”, ardından devam etmesi için “Tilavete sonraki ayetlerle devam et” seçin."
+        ]
+      ],
+      "mushaf-edition": [
+        "Mushaf türünü değiştirme",
+        "Medine Mushafı ile Katar Mushafı arasında seçim yapın.",
+        [
+          "Görünüm menüsünü açmak için çubuktaki görünüm düğmesine dokunun.",
+          "“Medine Mushafı” veya “Katar Mushafı” seçin. Katar Mushafı ilk seferde indirme gerektirebilir."
+        ]
+      ],
+      "reading-modes": [
+        "Ana sayfaya dönmeden Mushafı ve okuma modunu değiştirme",
+        "Okuma modlarını sekme sekme gezin, sonra size uyanı seçin.",
+        [
+          "Çubuktaki okuma modları düğmesine dokunun.",
+          "İçindekileri görmek için “Tecvid” sekmesine dokunun.",
+          "İçindekileri görmek için “Tefsir ve kıssalar” sekmesine dokunun.",
+          "İçindekileri görmek için “Çeviri” sekmesine dokunun.",
+          "İçindekileri görmek için “Tilavet” sekmesine dokunun.",
+          "Açmak için bir moda dokunun veya mevcut modda kalmak için menüyü kapatın."
+        ]
+      ],
+      "search-words": [
+        "Kur’an kelimelerinde arama",
+        "Bir kelime yazın ve Mushaftaki yerine gidin.",
+        [
+          "Çubuktaki arama düğmesine dokunun.",
+          "Kur’an’daki bir kelimenin en az iki harfini Arapça yazın, örneğin “الرحمن”.",
+          "Mushaftaki yerine gitmek için herhangi bir sonuca dokunun."
+        ]
+      ],
+      "page-colors": [
+        "Mushafın yazı ve arka plan rengini değiştirme",
+        "Renkleri özelleştirin, varsayılana dönün; kalın yazıyı ve renkli Mushafı tanıyın.",
+        [
+          "Görünüm menüsünü açmak için çubuktaki görünüm düğmesine dokunun.",
+          "“Mushaf appearance” öğesine dokunun.",
+          "“Customize or Change text color” öğesine dokunun.",
+          "Bir renk seçin; Mushaf sayfasında hemen görünür.",
+          "Özgün renklere dönmek için: geri okuna, sonra “Default view” öğesine dokunun. Renginizi korumak için “İleri”ye dokunun.",
+          "Görünüm menüsüne ulaşana kadar geri okuna dokunun.",
+          "“Kalın yazı” buradan açılıp kapatılır. İsterseniz deneyin, sonra “İleri”ye dokunun.",
+          "“Colored Mushaf” buradan açılıp kapatılır. İsterseniz deneyin, sonra “İleri”ye dokunun."
+        ]
+      ],
+      "khatma-plan": [
+        "Hatim planı",
+        "Hatim planı nerede, nasıl oluşturulur ve her seçenek ne anlama gelir.",
+        [
+          "Çubuktaki kaydedilenler düğmesine dokunun.",
+          "“Khatma” öğesine dokunun. Ana sayfada da bulunur.",
+          "Plan seçeneklerini açmak için “Plan oluştur” öğesine dokunun. Burada zaten bir planınız var. Seçeneklerini görmek için düzenle düğmesine (kalem) dokunun. Kaydetmedikçe hiçbir şey değişmez.",
+          "Başlangıç sayfası: hatminizin başladığı sayfa.",
+          "Hedef: bir bitiş tarihi seçin, uygulama günlük sayfanızı hesaplar; ya da günlük sayfa sayısını seçin, bitiş tarihini hesaplar.",
+          "Okuma günleri: okumadığınız günlerin işaretini kaldırın; sayfalar diğer günlere dağıtılır.",
+          "İlerlemeyi kaydetme. “İlerlemeyi kaydet” düğmesiyle: yalnızca düğmeye bastığınızda kaydedilir. Kapatırken otomatik: ilerlemeniz açık sayfadan önceki sayfaya kadar kaydedilir; döndüğünüzde açık sayfadan devam edersiniz. Son sayfa açıksa hatim tamamlanmış sayılır.",
+          "Hatırlatıcı: açın ve bir saat seçin; uygulama günlük sayfalarınızı hatırlatır.",
+          "Planı kaydetmek için “Kaydet” öğesine, değişiklik yapmadan çıkmak için “Cancel” öğesine dokunun."
+        ]
+      ],
+      "saved-items": [
+        "Kaydedilenler",
+        "Bir ayet seçin, kaydedilenleri açın ve her seçeneğin ne işe yaradığını görün.",
+        [
+          "Seçmek için sayfadaki herhangi bir ayete dokunun.",
+          "Çubuktaki kaydedilenler düğmesine dokunun.",
+          "“Bookmarks”: seçili ayetin yerini sonra dönmek için kaydedin ve yer imlerinize göz atın.",
+          "“Favorites”: seçili ayeti favori ayetlerinize ekleyin ve istediğiniz zaman okuyun.",
+          "“Notes”: seçili ayete not yazın ve notlarınıza dönün.",
+          "“Khatma”: Kur’an’ı hatmetmek için plan yapın ve ilerlemenizi izleyin.",
+          "“My Mushafs”: birden fazla mushaf; her birinin kendi sayfası, yer imleri ve notları vardır."
+        ]
+      ],
+      "offline-use": [
+        "İnternetsiz dinleme ve okuma",
+        "Çevrimdışı içerik sayfasına nasıl gidilir, mushaflar ve tilavetler nasıl indirilir.",
+        [
+          "Çubuktaki ayarlar düğmesine dokunun.",
+          "“Downloads and offline content” öğesine dokunun.",
+          "Okuma her zaman hazır: Medine Mushafı uygulamanın içindedir ve hiçbir şey indirmeden internetsiz çalışır.",
+          "“Kalın tecvid yazısı”: isteğe bağlı bir indirme; yalnızca Tecvid Mushafında kalın yazı isterseniz gerekir.",
+          "“Katar Mushafı”: buradan bir kez indirin; sonra internetsiz çalışır.",
+          "“Offline recitations”: kâriyi seçin, sonra internetsiz dinlemek için Kur’an’ın tamamını ya da yalnızca geçerli cüzü indirin."
+        ]
+      ],
+      "tips/tips-page": [
+        "Kullanım kılavuzu",
+        "Burada uygulamanın özellikleriyle ilgili ipuçları bulursunuz. Bunları istediğiniz zaman bu düğmeden veya Ayarlar’dan açabilirsiniz.",
+        []
+      ],
+      "tips/khatma": [
+        "Hatim planı",
+        "Kur’an’ı size uygun sürede bitirmek için bir plan yapın ve ilerlemenizi gün gün takip edin.",
+        []
+      ],
+      "tips/new-mushaf": [
+        "Yeni Mushaf",
+        "Kendi ayarları ve yer imleri olan başka bir Mushaf oluşturun; örneğin biri ezber, biri tekrar için.",
+        []
+      ],
+      "tips/learn": [
+        "Öğren",
+        "Tecvid kurallarını öğrenin ve kâriyle birlikte okuma alıştırması yapın.",
+        []
+      ],
+      "tips/tafsir": [
+        "Tefsir ve kıssalar",
+        "Tefsiri ayetlerin yanında okuyun veya Kur’an kıssalarına göz atın.",
+        []
+      ],
+      "tips/translation": [
+        "Meal",
+        "Kur’an’ın anlamlarının mealini kendi dilinizde ya da Latin harfleriyle okunuşunu okuyun.",
+        []
+      ],
+      "tips/qibla": [
+        "Kıble",
+        "Telefonunuzun pusulasıyla her yerden kıble yönünü bulun.",
+        []
+      ],
+      "tips/auto-scroll": [
+        "Otomatik kaydırma",
+        "Buraya dokunun, Mushaf okuma hızınıza uygun bir hızla kendiliğinden kaysın.",
+        []
+      ],
+      "tips/ayah-options": [
+        "Ayet seçenekleri",
+        "Dinlemek, tefsirini ve mealini okumak ya da paylaşmak için herhangi bir ayete basılı tutun.",
+        []
+      ],
+      "tips/ayah-card": [
+        "Ayet kartı",
+        "Herhangi bir ayetten güzel bir kart hazırlayıp arkadaşlarınızla paylaşın: ayete basılı tutun, ardından Ayet kartı’nı seçin.",
+        []
+      ],
+      "tips/full-screen": [
+        "Tam ekran",
+        "Tam ekrana girmek veya çıkmak için sayfaya iki kez dokunun.",
+        []
+      ],
+      "tips/lock-menus": [
+        "Menüleri sabitle",
+        "Okurken menülerin ekranda kalması için kilide dokunun.",
+        []
+      ],
+      "tips/zoom": [
+        "Yakınlaştırma",
+        "Mushaf yazısını büyütmek için iki parmağınızı açın, küçültmek için yaklaştırın.",
+        []
+      ],
+      "tips/index": [
+        "Fihrist",
+        "Herhangi bir sureye, cüze veya sayfaya geçmek ya da Mushaflarınız arasında geçiş yapmak için fihristi açın.",
+        []
+      ],
+      "tips/search": [
+        "Arama",
+        "Kur’an’da herhangi bir kelimeyi arayın ve doğrudan geçtiği yere gidin.",
+        []
+      ],
+      "tips/bookmarks": [
+        "Yer imleri",
+        "Her amaç için farklı renkte yer imleri ekleyin: ezber, tekrar veya tefekkür.",
+        []
+      ],
+      "tips/reciter": [
+        "Kâri",
+        "Kâriler listesinden dinlemeyi sevdiğiniz kâriyi seçin.",
+        []
+      ],
+      "tips/repeat-ayah": [
+        "Ayet tekrarı",
+        "Ezberlemenize yardımcı olması için bir ayeti birkaç kez tekrarlayın.",
+        []
+      ],
+      "tips/background-listening": [
+        "Arka planda dinleme",
+        "Ekran kapalıyken de okuma devam eder; nerede olursanız olun dinleyebilirsiniz.",
+        []
+      ],
+      "tips/tafsir-source": [
+        "Tefsir kaynağı",
+        "Okuma modları menüsünden bir tefsir görünümü seçin, ardından metnin üstündeki tefsir adına dokunarak güvenilir birkaç tefsirden başkasını seçin.",
+        []
+      ],
+      "tips/ai-discussion": [
+        "Yapay zekâ ile sohbet",
+        "Herhangi bir ayetin tefsirini yapay zekâyla konuşun: ayete basılı tutun ve Sohbet’i seçin.",
+        []
+      ],
+      "tips/offline": [
+        "Çevrimdışı indirmeler",
+        "Okumaları, tefsirleri ve mealleri indirip internet bağlantısı olmadan kullanın.",
+        []
+      ],
+      "tips/appearance": [
+        "Görünüm menüsü",
+        "Görünüm menüsünde karanlık modu açabilir, renkli Mushafı seçebilir, yazı veya arka plan rengini ve uygulamanın temasını değiştirebilirsiniz.",
+        []
+      ],
+      "tips/spread": [
+        "Yan yana iki sayfa",
+        "Basılı bir Mushaf gibi iki sayfayı yan yana görmek için Okuma modlarından “İki sayfalık Mushaf”ı seçin. Cihaz dikey de yatay da olabilir; en iyisi yatay kullanmaktır.",
+        []
+      ],
+      "tips/tajweed-mushaf": [
+        "Tecvidli Mushaf",
+        "Okurken tilavet kurallarını görmek için renk kodlu Tecvidli Mushafı deneyin.",
+        []
+      ],
+      "tips/bold-font": [
+        "Kalın yazı",
+        "Daha net okumak için Mushaf yazısını kalın yapın. Yalnızca Mushaf sayfalarında çalışır.",
+        []
+      ],
+      "tips/qatar-mushaf": [
+        "Katar Mushafı",
+        "Katar Mushafı’nı indirin ve Görünüm menüsünden seçin.",
+        []
+      ],
+      "tips/kahf-reminder": [
+        "Kehf hatırlatıcısı",
+        "Kehf Suresi’ni okumak için Cuma hatırlatıcısını seçtiğiniz saatte açın.",
+        []
+      ],
+      "tips/auto-open": [
+        "Mushafı otomatik aç",
+        "Uygulamayı bir sonraki açışınızda ana sayfayı atlayıp doğrudan Mushafa gitmek isterseniz bu seçeneği işaretleyin.",
+        []
+      ],
+      "tips/read-together": [
+        "Birlikte okuyalım",
+        "Mushaf ilerlemenizi arkadaşlarınızla paylaşmayı ya da tilavet ve hıfz halkaları için bir grup kurmayı deneyin.",
+        []
+      ],
+      "reader-gestures": [
+        "Okuma",
+        "",
+        [
+          "Dinlemek, tefsirini ve mealini okumak ya da paylaşmak için herhangi bir ayete basılı tutun.",
+          "Mushaf yazısını büyütmek için iki parmağınızı açın, küçültmek için yaklaştırın.",
+          "Basılı bir Mushaf gibi iki sayfayı yan yana görmek için Okuma modlarından “İki sayfalık Mushaf”ı seçin. Cihaz dikey de yatay da olabilir; en iyisi yatay kullanmaktır."
+        ]
+      ]
+    },
+    "home": "Ana sayfa"
+  },
+  "fr": {
+    "title": "Guide d’utilisation",
+    "guides": "Fonctions essentielles",
+    "tips": "Astuces",
+    "entries": {
+      "play-recitation": [
+        "Lancer la récitation",
+        "Sélectionnez un verset, ouvrez le menu de récitation, choisissez un récitateur, puis lancez.",
+        [
+          "Touchez un verset de la page pour le sélectionner.",
+          "Touchez le bouton de récitation dans la barre pour ouvrir son menu.",
+          "Touchez le nom du récitateur pour en choisir un autre, ou « Suivant » pour le garder.",
+          "Choisissez « Play ayah » pour n’écouter que le verset sélectionné, ou « Continuer la récitation » pour continuer ensuite."
+        ]
+      ],
+      "mushaf-edition": [
+        "Changer d’édition du mushaf",
+        "Choisissez entre le mushaf de Médine et le mushaf du Qatar.",
+        [
+          "Touchez le bouton d’apparence dans la barre pour ouvrir le menu Apparence.",
+          "Choisissez « Moushaf de Médine » ou « Moushaf du Qatar ». Le mushaf du Qatar peut demander un téléchargement la première fois."
+        ]
+      ],
+      "reading-modes": [
+        "Changer de mushaf et de mode de lecture sans revenir à l’accueil",
+        "Parcourez les modes de lecture onglet par onglet, puis choisissez.",
+        [
+          "Touchez le bouton des modes de lecture dans la barre.",
+          "Touchez l’onglet « Tajwid » pour voir son contenu.",
+          "Touchez l’onglet « Tafsir et récits » pour voir son contenu.",
+          "Touchez l’onglet « Traduction » pour voir son contenu.",
+          "Touchez l’onglet « Récitation » pour voir son contenu.",
+          "Touchez un mode pour l’ouvrir, ou fermez le menu pour garder le mode actuel."
+        ]
+      ],
+      "search-words": [
+        "Rechercher dans les mots du Coran",
+        "Saisissez un mot et allez à son emplacement dans le mushaf.",
+        [
+          "Touchez le bouton de recherche dans la barre.",
+          "Saisissez en arabe au moins deux lettres d’un mot du Coran, par exemple « الرحمن ».",
+          "Touchez un résultat pour aller à son emplacement dans le mushaf."
+        ]
+      ],
+      "page-colors": [
+        "Changer les couleurs du texte et du fond du mushaf",
+        "Personnalisez les couleurs, revenez au réglage par défaut, et découvrez la police en gras et le mushaf en couleurs.",
+        [
+          "Touchez le bouton d’apparence dans la barre pour ouvrir le menu Apparence.",
+          "Touchez « Mushaf appearance ».",
+          "Touchez « Customize or Change text color ».",
+          "Choisissez une couleur ; la page du mushaf l’affiche aussitôt.",
+          "Pour revenir aux couleurs d’origine : touchez la flèche de retour, puis « Default view ». Ou « Suivant » pour garder votre couleur.",
+          "Touchez la flèche de retour jusqu’au menu Apparence.",
+          "« Texte en gras » s’active ou se désactive ici. Essayez si vous voulez, puis touchez « Suivant ».",
+          "« Colored Mushaf » s’active ou se désactive ici. Essayez si vous voulez, puis touchez « Suivant »."
+        ]
+      ],
+      "khatma-plan": [
+        "Plan de khatma",
+        "Où se trouve le plan de khatma, comment en créer un et ce que signifie chaque option.",
+        [
+          "Touchez le bouton des éléments enregistrés dans la barre.",
+          "Touchez « Khatma ». Il se trouve aussi sur la page d’accueil.",
+          "Touchez « Créer un plan » pour ouvrir les options du plan. Vous avez déjà un plan ici. Touchez le bouton de modification (le crayon) pour voir ses options. Rien ne change sans enregistrement.",
+          "Page de départ : la page où commence votre khatma.",
+          "Objectif : choisissez une date de fin et l’application calcule vos pages par jour, ou choisissez les pages par jour et elle calcule la date de fin.",
+          "Jours de lecture : décochez les jours où vous ne lisez pas, les pages sont réparties sur les autres.",
+          "Enregistrement de la progression. Avec le bouton « Enregistrer la progression » : enregistrée seulement quand vous appuyez sur le bouton. Automatiquement à la fermeture : votre progression est enregistrée jusqu’à la page précédant la page ouverte, pour reprendre à celle-ci à votre retour. Si la dernière page est ouverte, la khatma compte comme terminée.",
+          "Rappel : activez-le et choisissez une heure, l’application vous rappelle vos pages du jour.",
+          "Touchez « Enregistrer » pour enregistrer le plan, ou « Cancel » pour sortir sans rien changer."
+        ]
+      ],
+      "saved-items": [
+        "Éléments enregistrés",
+        "Sélectionnez un verset, ouvrez les éléments enregistrés et découvrez chaque option.",
+        [
+          "Touchez un verset de la page pour le sélectionner.",
+          "Touchez le bouton des éléments enregistrés dans la barre.",
+          "« Bookmarks » : gardez la place du verset sélectionné pour y revenir, et parcourez vos signets.",
+          "« Favorites » : ajoutez le verset sélectionné à vos versets favoris et relisez-les quand vous voulez.",
+          "« Notes » : écrivez une note sur le verset sélectionné et retrouvez vos notes.",
+          "« Khatma » : créez un plan pour terminer le Coran et suivez votre progression.",
+          "« My Mushafs » : plusieurs mushafs, chacun avec sa page, ses signets et ses notes."
+        ]
+      ],
+      "offline-use": [
+        "Écouter et lire sans internet",
+        "Comment ouvrir la page du contenu hors ligne et télécharger les mushafs et les récitations.",
+        [
+          "Touchez le bouton des réglages dans la barre.",
+          "Touchez « Downloads and offline content ».",
+          "La lecture est toujours prête : le mushaf de Médine est dans l’application et fonctionne sans internet, sans rien télécharger.",
+          "« Texte Tajwid en gras » : téléchargement facultatif, utile seulement si vous voulez le texte gras dans le mushaf Tajwid.",
+          "« Moushaf du Qatar » : téléchargez-le ici une fois, il fonctionne ensuite sans internet.",
+          "« Offline recitations » : choisissez le récitateur, puis téléchargez tout le Coran ou seulement le juz en cours pour l’écouter sans internet."
+        ]
+      ],
+      "tips/tips-page": [
+        "Guide d’utilisation",
+        "Vous trouverez ici des astuces sur les fonctions de l’application. Ouvrez-les à tout moment avec ce bouton ou depuis les Réglages.",
+        []
+      ],
+      "tips/khatma": [
+        "Plan de khatma",
+        "Planifiez la lecture complète du Coran dans le délai qui vous convient, et suivez votre progression jour après jour.",
+        []
+      ],
+      "tips/new-mushaf": [
+        "Un nouveau mushaf",
+        "Créez un autre mushaf avec ses propres réglages et signets, par exemple un pour la mémorisation et un pour la révision.",
+        []
+      ],
+      "tips/learn": [
+        "Apprendre",
+        "Apprenez les règles du tajwid et entraînez-vous à réciter avec le récitateur.",
+        []
+      ],
+      "tips/tafsir": [
+        "Tafsir et récits",
+        "Lisez le tafsir à côté des versets, ou parcourez les récits du Coran.",
+        []
+      ],
+      "tips/translation": [
+        "Traduction",
+        "Lisez la traduction des sens dans votre langue, ou la translittération.",
+        []
+      ],
+      "tips/qibla": [
+        "Qibla",
+        "Trouvez la direction de la qibla où que vous soyez grâce à la boussole de votre téléphone.",
+        []
+      ],
+      "tips/auto-scroll": [
+        "Défilement automatique",
+        "Touchez ici et le mushaf défile tout seul, à une vitesse adaptée à votre lecture.",
+        []
+      ],
+      "tips/ayah-options": [
+        "Options du verset",
+        "Appuyez longuement sur un verset pour l’écouter, lire son tafsir et sa traduction, ou le partager.",
+        []
+      ],
+      "tips/ayah-card": [
+        "Carte du verset",
+        "Créez une belle carte à partir d’un verset et partagez-la avec vos amis : appuyez longuement sur le verset, puis choisissez Carte du verset.",
+        []
+      ],
+      "tips/full-screen": [
+        "Plein écran",
+        "Touchez deux fois la page pour passer en plein écran ou en sortir.",
+        []
+      ],
+      "tips/lock-menus": [
+        "Verrouiller les menus",
+        "Touchez le cadenas pour garder les menus à l’écran pendant la lecture.",
+        []
+      ],
+      "tips/zoom": [
+        "Zoom",
+        "Écartez deux doigts pour agrandir le texte du mushaf, et rapprochez-les pour le réduire.",
+        []
+      ],
+      "tips/index": [
+        "Index",
+        "Ouvrez l’index pour aller à n’importe quelle sourate, juz ou page, ou pour passer d’un de vos mushafs à l’autre.",
+        []
+      ],
+      "tips/search": [
+        "Recherche",
+        "Cherchez n’importe quel mot dans le Coran et allez directement là où il apparaît.",
+        []
+      ],
+      "tips/bookmarks": [
+        "Signets",
+        "Ajoutez des signets de différentes couleurs selon le but : mémorisation, révision ou méditation.",
+        []
+      ],
+      "tips/reciter": [
+        "Récitateur",
+        "Choisissez dans la liste le récitateur que vous aimez écouter.",
+        []
+      ],
+      "tips/repeat-ayah": [
+        "Répéter un verset",
+        "Répétez un verset plusieurs fois pour vous aider à le mémoriser.",
+        []
+      ],
+      "tips/background-listening": [
+        "Écoute en arrière-plan",
+        "La récitation continue même écran éteint : écoutez-la où que vous soyez.",
+        []
+      ],
+      "tips/tafsir-source": [
+        "Source du tafsir",
+        "Choisissez une vue tafsir dans le menu Modes de lecture, puis touchez le nom du tafsir au-dessus du texte pour en choisir un autre parmi plusieurs sources fiables.",
+        []
+      ],
+      "tips/ai-discussion": [
+        "Discussion avec l’IA",
+        "Discutez du tafsir d’un verset avec l’IA : appuyez longuement sur le verset et choisissez Discuter.",
+        []
+      ],
+      "tips/offline": [
+        "Téléchargements hors ligne",
+        "Téléchargez récitations, tafsirs et traductions pour les utiliser sans connexion Internet.",
+        []
+      ],
+      "tips/appearance": [
+        "Menu Apparence",
+        "Dans le menu Apparence, vous pouvez activer le mode sombre, choisir le mushaf coloré, changer la couleur du texte ou du fond, et le thème de l’application.",
+        []
+      ],
+      "tips/spread": [
+        "Deux pages côte à côte",
+        "Choisissez « Mushaf deux pages » dans Modes de lecture pour voir deux pages côte à côte, comme un mushaf imprimé. Il fonctionne en portrait comme en paysage ; le paysage lui convient le mieux.",
+        []
+      ],
+      "tips/tajweed-mushaf": [
+        "Mushaf tajwid",
+        "Essayez le mushaf tajwid en couleurs pour voir les règles de récitation pendant la lecture.",
+        []
+      ],
+      "tips/bold-font": [
+        "Police en gras",
+        "Passez à une police de mushaf en gras pour une lecture plus nette. Cela ne s’applique qu’aux pages du mushaf.",
+        []
+      ],
+      "tips/qatar-mushaf": [
+        "Mushaf du Qatar",
+        "Téléchargez le mushaf du Qatar et choisissez-le dans le menu Apparence.",
+        []
+      ],
+      "tips/kahf-reminder": [
+        "Rappel d’Al-Kahf",
+        "Activez le rappel du vendredi pour lire la sourate Al-Kahf à l’heure de votre choix.",
+        []
+      ],
+      "tips/auto-open": [
+        "Ouvrir le mushaf automatiquement",
+        "Cochez cette option si vous voulez passer l’accueil à la prochaine ouverture de l’application et aller directement au mushaf.",
+        []
+      ],
+      "tips/read-together": [
+        "Lire ensemble",
+        "Essayez de partager votre progression dans le mushaf avec vos amis, ou créez un groupe pour des cercles de récitation et de mémorisation.",
+        []
+      ],
+      "reader-gestures": [
+        "Lecture",
+        "",
+        [
+          "Appuyez longuement sur un verset pour l’écouter, lire son tafsir et sa traduction, ou le partager.",
+          "Écartez deux doigts pour agrandir le texte du mushaf, et rapprochez-les pour le réduire.",
+          "Choisissez « Mushaf deux pages » dans Modes de lecture pour voir deux pages côte à côte, comme un mushaf imprimé. Il fonctionne en portrait comme en paysage ; le paysage lui convient le mieux."
+        ]
+      ]
+    },
+    "home": "Page d’accueil"
+  },
+  "es": {
+    "title": "Guía de uso",
+    "guides": "Funciones principales",
+    "tips": "Consejos",
+    "entries": {
+      "play-recitation": [
+        "Reproducir la recitación",
+        "Selecciona una aleya, abre el menú de recitación, elige un recitador y reproduce.",
+        [
+          "Toca cualquier aleya de la página para seleccionarla.",
+          "Toca el botón de recitación de la barra para abrir su menú.",
+          "Toca el nombre del recitador para elegir otro, o «Siguiente» para mantenerlo.",
+          "Elige «Play ayah» para oír solo la aleya seleccionada, o «Continuar la recitación» para seguir después."
+        ]
+      ],
+      "mushaf-edition": [
+        "Cambiar la edición del mushaf",
+        "Elige entre el mushaf de Medina y el mushaf de Catar.",
+        [
+          "Toca el botón de apariencia de la barra para abrir el menú Apariencia.",
+          "Elige «Mushaf de Medina» o «Mushaf de Catar». El mushaf de Catar puede necesitar una descarga la primera vez."
+        ]
+      ],
+      "reading-modes": [
+        "Cambiar el mushaf y el modo de lectura sin volver al inicio",
+        "Recorre los modos de lectura pestaña a pestaña y elige el tuyo.",
+        [
+          "Toca el botón de modos de lectura de la barra.",
+          "Toca la pestaña «Tajwid» para ver su contenido.",
+          "Toca la pestaña «Tafsir e historias» para ver su contenido.",
+          "Toca la pestaña «Traducción» para ver su contenido.",
+          "Toca la pestaña «Recitación» para ver su contenido.",
+          "Toca un modo para abrirlo, o cierra el menú para seguir como estás."
+        ]
+      ],
+      "search-words": [
+        "Buscar en las palabras del Corán",
+        "Escribe una palabra y ve a su lugar en el mushaf.",
+        [
+          "Toca el botón de búsqueda de la barra.",
+          "Escribe en árabe al menos dos letras de una palabra del Corán, por ejemplo «الرحمن».",
+          "Toca cualquier resultado para ir a su lugar en el mushaf."
+        ]
+      ],
+      "page-colors": [
+        "Cambiar los colores del texto y del fondo del mushaf",
+        "Personaliza los colores, vuelve al modo predeterminado y conoce la letra en negrita y el mushaf en color.",
+        [
+          "Toca el botón de apariencia de la barra para abrir el menú Apariencia.",
+          "Toca «Mushaf appearance».",
+          "Toca «Customize or Change text color».",
+          "Elige un color; la página del mushaf lo muestra al instante.",
+          "Para volver a los colores originales: toca la flecha atrás y luego «Default view». O «Siguiente» para mantener tu color.",
+          "Toca la flecha atrás hasta llegar al menú Apariencia.",
+          "«Texto en negrita» se activa o desactiva aquí. Pruébalo si quieres y toca «Siguiente».",
+          "«Colored Mushaf» se activa o desactiva aquí. Pruébalo si quieres y toca «Siguiente»."
+        ]
+      ],
+      "khatma-plan": [
+        "Plan de jatma",
+        "Dónde está el plan de jatma, cómo crearlo y qué significa cada opción.",
+        [
+          "Toca el botón de guardados de la barra.",
+          "Toca «Khatma». También está en la página de inicio.",
+          "Toca «Crear plan» para abrir las opciones del plan. Ya tienes un plan aquí. Toca el botón de edición (el lápiz) para ver sus opciones. Nada cambia si no guardas.",
+          "Página de inicio: la página desde la que empieza tu jatma.",
+          "Objetivo: elige una fecha de fin y la app calcula tus páginas diarias, o elige las páginas diarias y calcula la fecha de fin.",
+          "Días de lectura: desmarca los días en que no lees y las páginas se reparten entre los demás.",
+          "Guardar el progreso. Con el botón «Guardar progreso»: se guarda solo cuando pulsas el botón. Automáticamente al cerrar: tu progreso se guarda hasta la página anterior a la abierta, para continuar desde ella al volver. Si está abierta la última página, la jatma cuenta como completada.",
+          "Recordatorio: actívalo y elige una hora, y la app te recuerda tus páginas diarias.",
+          "Toca «Guardar» para guardar el plan, o «Cancel» para salir sin cambios."
+        ]
+      ],
+      "saved-items": [
+        "Guardados",
+        "Selecciona una aleya, abre los guardados y descubre para qué sirve cada opción.",
+        [
+          "Toca cualquier aleya de la página para seleccionarla.",
+          "Toca el botón de guardados de la barra.",
+          "«Bookmarks»: guarda el lugar de la aleya seleccionada para volver después y consulta tus marcadores.",
+          "«Favorites»: añade la aleya seleccionada a tus aleyas favoritas y léelas cuando quieras.",
+          "«Notes»: escribe una nota sobre la aleya seleccionada y vuelve a tus notas.",
+          "«Khatma»: crea un plan para completar el Corán y sigue tu progreso.",
+          "«My Mushafs»: más de un mushaf, cada uno con su página, sus marcadores y sus notas."
+        ]
+      ],
+      "offline-use": [
+        "Escuchar y leer sin internet",
+        "Cómo llegar a la página de contenido sin conexión y descargar los mushaf y las recitaciones.",
+        [
+          "Toca el botón de ajustes de la barra.",
+          "Toca «Downloads and offline content».",
+          "La lectura siempre está lista: el mushaf de Medina está dentro de la app y funciona sin internet, sin descargar nada.",
+          "«Texto de Tajwid en negrita»: descarga opcional, necesaria solo si quieres texto en negrita en el mushaf de tajwid.",
+          "«Mushaf de Catar»: descárgalo aquí una vez y después funciona sin internet.",
+          "«Offline recitations»: elige el recitador y descarga todo el Corán o solo el yuz actual para escucharlo sin internet."
+        ]
+      ],
+      "tips/tips-page": [
+        "Guía de uso",
+        "Aquí encontrarás consejos sobre las funciones de la aplicación. Ábrelos cuando quieras desde este botón o desde Ajustes.",
+        []
+      ],
+      "tips/khatma": [
+        "Plan de jatm",
+        "Haz un plan para completar el Corán en el tiempo que te convenga y sigue tu progreso día a día.",
+        []
+      ],
+      "tips/new-mushaf": [
+        "Un nuevo mushaf",
+        "Crea otro mushaf con sus propios ajustes y marcadores, por ejemplo uno para memorizar y otro para repasar.",
+        []
+      ],
+      "tips/learn": [
+        "Aprender",
+        "Aprende las reglas del tajwid y practica tu recitación junto al recitador.",
+        []
+      ],
+      "tips/tafsir": [
+        "Tafsir e historias",
+        "Lee el tafsir junto a las aleyas o explora las historias del Corán.",
+        []
+      ],
+      "tips/translation": [
+        "Traducción",
+        "Lee la traducción de los significados en tu idioma, o la transliteración.",
+        []
+      ],
+      "tips/qibla": [
+        "Alquibla",
+        "Encuentra la dirección de la alquibla desde cualquier lugar con la brújula de tu teléfono.",
+        []
+      ],
+      "tips/auto-scroll": [
+        "Desplazamiento automático",
+        "Toca aquí y el mushaf se desplaza solo, a la velocidad que va con tu lectura.",
+        []
+      ],
+      "tips/ayah-options": [
+        "Opciones de la aleya",
+        "Mantén pulsada cualquier aleya para escucharla, leer su tafsir y su traducción, o compartirla.",
+        []
+      ],
+      "tips/ayah-card": [
+        "Tarjeta de aleya",
+        "Crea una tarjeta bonita con cualquier aleya y compártela con tus amigos: mantén pulsada la aleya y elige Tarjeta de aleya.",
+        []
+      ],
+      "tips/full-screen": [
+        "Pantalla completa",
+        "Toca dos veces la página para entrar o salir de la pantalla completa.",
+        []
+      ],
+      "tips/lock-menus": [
+        "Fijar los menús",
+        "Toca el candado para mantener los menús en pantalla mientras lees.",
+        []
+      ],
+      "tips/zoom": [
+        "Zoom",
+        "Separa dos dedos para agrandar el texto del mushaf y júntalos para reducirlo.",
+        []
+      ],
+      "tips/index": [
+        "Índice",
+        "Abre el índice para ir a cualquier sura, yuz o página, o para cambiar entre tus mushafs.",
+        []
+      ],
+      "tips/search": [
+        "Búsqueda",
+        "Busca cualquier palabra en el Corán y ve directamente a donde aparece.",
+        []
+      ],
+      "tips/bookmarks": [
+        "Marcadores",
+        "Añade marcadores de distintos colores para cada fin: memorizar, repasar o reflexionar.",
+        []
+      ],
+      "tips/reciter": [
+        "Recitador",
+        "Elige de la lista el recitador que te gusta escuchar.",
+        []
+      ],
+      "tips/repeat-ayah": [
+        "Repetir una aleya",
+        "Repite una aleya varias veces para ayudarte a memorizarla.",
+        []
+      ],
+      "tips/background-listening": [
+        "Escucha en segundo plano",
+        "La recitación sigue sonando con la pantalla apagada, así que puedes escucharla donde estés.",
+        []
+      ],
+      "tips/tafsir-source": [
+        "Fuente del tafsir",
+        "Elige una vista de tafsir en el menú Modos de lectura y toca el nombre del tafsir encima del texto para elegir otro entre varias fuentes de confianza.",
+        []
+      ],
+      "tips/ai-discussion": [
+        "Conversación con IA",
+        "Comenta el tafsir de cualquier aleya con IA: mantén pulsada la aleya y elige Conversar.",
+        []
+      ],
+      "tips/offline": [
+        "Descargas sin conexión",
+        "Descarga recitaciones, tafsires y traducciones para usarlos sin conexión a Internet.",
+        []
+      ],
+      "tips/appearance": [
+        "Menú Apariencia",
+        "En el menú Apariencia puedes activar el modo oscuro, elegir el mushaf en color, cambiar el color del texto o del fondo y el tema de la aplicación.",
+        []
+      ],
+      "tips/spread": [
+        "Dos páginas lado a lado",
+        "Elige «Mushaf de dos páginas» en Modos de lectura para ver dos páginas lado a lado, como un mushaf impreso. Funciona con el dispositivo en vertical u horizontal; en horizontal se ve mejor.",
+        []
+      ],
+      "tips/tajweed-mushaf": [
+        "Mushaf de tajwid",
+        "Prueba el mushaf de tajwid en colores para ver las reglas de recitación mientras lees.",
+        []
+      ],
+      "tips/bold-font": [
+        "Letra en negrita",
+        "Usa una letra de mushaf en negrita para leer con más claridad. Solo funciona con las páginas del mushaf.",
+        []
+      ],
+      "tips/qatar-mushaf": [
+        "Mushaf de Catar",
+        "Descarga el mushaf de Catar y elígelo en el menú Apariencia.",
+        []
+      ],
+      "tips/kahf-reminder": [
+        "Recordatorio de Al-Kahf",
+        "Activa el recordatorio del viernes para leer la sura Al-Kahf a la hora que elijas.",
+        []
+      ],
+      "tips/auto-open": [
+        "Abrir el mushaf automáticamente",
+        "Marca esta opción si quieres saltar la página de inicio la próxima vez que abras la aplicación e ir directamente al mushaf.",
+        []
+      ],
+      "tips/read-together": [
+        "Leer juntos",
+        "Prueba a compartir tu progreso en el mushaf con tus amigos o crea un grupo para círculos de recitación y memorización.",
+        []
+      ],
+      "reader-gestures": [
+        "Lectura",
+        "",
+        [
+          "Mantén pulsada cualquier aleya para escucharla, leer su tafsir y su traducción, o compartirla.",
+          "Separa dos dedos para agrandar el texto del mushaf y júntalos para reducirlo.",
+          "Elige «Mushaf de dos páginas» en Modos de lectura para ver dos páginas lado a lado, como un mushaf impreso. Funciona con el dispositivo en vertical u horizontal; en horizontal se ve mejor."
+        ]
+      ]
+    },
+    "home": "Página de inicio"
+  },
+  "hi": {
+    "title": "उपयोग गाइड",
+    "guides": "मुख्य सुविधाएँ",
+    "tips": "सुझाव",
+    "entries": {
+      "play-recitation": [
+        "तिलावत चलाना",
+        "आयत चुनें, तिलावत मेनू खोलें, क़ारी चुनें, फिर चलाएँ।",
+        [
+          "पेज पर किसी भी आयत पर टैप करके उसे चुनें।",
+          "तिलावत मेनू खोलने के लिए बार में तिलावत बटन पर टैप करें।",
+          "दूसरा क़ारी चुनने के लिए क़ारी के नाम पर टैप करें, या इसे ही रखने के लिए «आगे» दबाएँ।",
+          "सिर्फ़ चुनी हुई आयत सुनने के लिए «Play ayah» चुनें, या उसके बाद जारी रखने के लिए «तिलावत आगे जारी रखें»।"
+        ]
+      ],
+      "mushaf-edition": [
+        "मुसहफ़ का संस्करण बदलना",
+        "मदीना मुसहफ़ और क़तर मुसहफ़ में से चुनें।",
+        [
+          "रूप मेनू खोलने के लिए बार में रूप बटन पर टैप करें।",
+          "«मदीना मुसहफ़» या «क़तर मुसहफ़» चुनें। क़तर मुसहफ़ को पहली बार डाउनलोड की ज़रूरत हो सकती है।"
+        ]
+      ],
+      "reading-modes": [
+        "होम पेज पर लौटे बिना मुसहफ़ और पढ़ने का मोड बदलना",
+        "पढ़ने के मोड एक-एक टैब करके देखें, फिर अपनी पसंद चुनें।",
+        [
+          "बार में पढ़ने के मोड वाले बटन पर टैप करें।",
+          "«तजवीद» टैब पर टैप करके देखें कि उसमें क्या है।",
+          "«तफ़सीर और कथाएँ» टैब पर टैप करके देखें कि उसमें क्या है।",
+          "«अनुवाद» टैब पर टैप करके देखें कि उसमें क्या है।",
+          "«तिलावत» टैब पर टैप करके देखें कि उसमें क्या है।",
+          "किसी भी मोड पर टैप करके उसे खोलें, या मौजूदा मोड में रहने के लिए मेनू बंद करें।"
+        ]
+      ],
+      "search-words": [
+        "क़ुरआन के शब्दों में खोज",
+        "एक शब्द लिखें और मुसहफ़ में उसकी जगह पर जाएँ।",
+        [
+          "बार में खोज बटन पर टैप करें।",
+          "क़ुरआन के किसी शब्द के कम से कम दो अक्षर अरबी में लिखें, जैसे «الرحمن»।",
+          "मुसहफ़ में उसकी जगह पर जाने के लिए किसी भी नतीजे पर टैप करें।"
+        ]
+      ],
+      "page-colors": [
+        "मुसहफ़ के अक्षरों और पृष्ठभूमि का रंग बदलना",
+        "रंग अपनी पसंद के करें, फिर डिफ़ॉल्ट पर लौटें, और मोटे फ़ॉन्ट व रंगीन मुसहफ़ को जानें।",
+        [
+          "रूप मेनू खोलने के लिए बार में रूप बटन पर टैप करें।",
+          "«Mushaf appearance» पर टैप करें।",
+          "«Customize or Change text color» पर टैप करें।",
+          "कोई रंग चुनें; मुसहफ़ का पेज उसे तुरंत दिखाएगा।",
+          "मूल रंगों पर लौटने के लिए: वापसी के तीर पर, फिर «Default view» पर टैप करें। या अपना रंग रखने के लिए «आगे» दबाएँ।",
+          "रूप मेनू तक पहुँचने तक वापसी के तीर पर टैप करें।",
+          "«मोटा पाठ» यहीं से चालू या बंद होता है। चाहें तो आज़माएँ, फिर «आगे» दबाएँ।",
+          "«Colored Mushaf» यहीं से चालू या बंद होता है। चाहें तो आज़माएँ, फिर «आगे» दबाएँ।"
+        ]
+      ],
+      "khatma-plan": [
+        "ख़त्म की योजना",
+        "ख़त्म की योजना कहाँ है, कैसे बनती है और हर विकल्प का क्या मतलब है।",
+        [
+          "बार में सहेजी गई चीज़ों के बटन पर टैप करें।",
+          "«Khatma» पर टैप करें। यह होम पेज पर भी है।",
+          "योजना के विकल्प खोलने के लिए «योजना बनाएँ» पर टैप करें। यहाँ आपकी योजना पहले से है। उसके विकल्प देखने के लिए संपादन बटन (पेंसिल) पर टैप करें। सहेजे बिना कुछ नहीं बदलेगा।",
+          "शुरुआती पेज: वह पेज जहाँ से आपका ख़त्म शुरू होता है।",
+          "लक्ष्य: समाप्ति की तारीख़ चुनें तो ऐप रोज़ के पेज निकालेगा, या रोज़ के पेज चुनें तो वह समाप्ति की तारीख़ निकालेगा।",
+          "पढ़ने के दिन: जिन दिनों आप नहीं पढ़ते उन्हें हटा दें, पेज बाक़ी दिनों में बँट जाएँगे।",
+          "प्रगति सहेजना। «प्रगति सहेजें» बटन से: केवल बटन दबाने पर सहेजी जाती है। बंद करते समय अपने-आप: आपकी प्रगति खुले पेज से पहले वाले पेज तक सहेजी जाती है, ताकि लौटने पर वहीं से जारी रखें। अगर आख़िरी पेज खुला हो तो ख़त्म पूरा माना जाता है।",
+          "रिमाइंडर: इसे चालू करें और समय चुनें, ऐप आपको रोज़ के पेज याद दिलाएगा।",
+          "योजना सहेजने के लिए «सहेजें» पर टैप करें, या बिना बदलाव निकलने के लिए «Cancel» पर।"
+        ]
+      ],
+      "saved-items": [
+        "सहेजी गई चीज़ें",
+        "आयत चुनें, सहेजी गई चीज़ें खोलें और हर विकल्प को जानें।",
+        [
+          "पेज पर किसी भी आयत पर टैप करके उसे चुनें।",
+          "बार में सहेजी गई चीज़ों के बटन पर टैप करें।",
+          "«Bookmarks»: चुनी हुई आयत की जगह बाद में लौटने के लिए सहेजें, और अपने बुकमार्क देखें।",
+          "«Favorites»: चुनी हुई आयत को अपनी पसंदीदा आयतों में जोड़ें, और जब चाहें पढ़ें।",
+          "«Notes»: चुनी हुई आयत पर नोट लिखें, और अपने नोट दोबारा देखें।",
+          "«Khatma»: क़ुरआन पूरा करने की योजना बनाएँ और अपनी प्रगति देखें।",
+          "«My Mushafs»: एक से ज़्यादा मुसहफ़, हर एक का अपना पेज, बुकमार्क और नोट।"
+        ]
+      ],
+      "offline-use": [
+        "बिना इंटरनेट तिलावत और पढ़ना",
+        "ऑफ़लाइन सामग्री के पेज तक कैसे पहुँचें, और मुसहफ़ व तिलावतें कैसे डाउनलोड करें।",
+        [
+          "बार में सेटिंग्स के बटन पर टैप करें।",
+          "«Downloads and offline content» पर टैप करें।",
+          "पढ़ना हमेशा तैयार है: मदीना मुसहफ़ ऐप के अंदर है और बिना कुछ डाउनलोड किए बिना इंटरनेट चलता है।",
+          "«मोटा तजवीद पाठ»: वैकल्पिक डाउनलोड, केवल तब चाहिए जब आप तजवीद मुसहफ़ में मोटा पाठ चाहें।",
+          "«क़तर मुसहफ़»: इसे यहाँ से एक बार डाउनलोड करें, फिर यह बिना इंटरनेट चलता है।",
+          "«Offline recitations»: क़ारी चुनें, फिर बिना इंटरनेट सुनने के लिए पूरा क़ुरआन या केवल मौजूदा पारा डाउनलोड करें।"
+        ]
+      ],
+      "tips/tips-page": [
+        "उपयोग गाइड",
+        "यहाँ ऐप की सुविधाओं के बारे में सुझाव मिलेंगे। इन्हें कभी भी इस बटन से या सेटिंग्स से खोलें।",
+        []
+      ],
+      "tips/khatma": [
+        "ख़त्म योजना",
+        "अपनी सुविधा की अवधि में क़ुरआन ख़त्म करने की योजना बनाएँ और रोज़ अपनी प्रगति देखें।",
+        []
+      ],
+      "tips/new-mushaf": [
+        "नया मुसहफ़",
+        "अपनी अलग सेटिंग्स और बुकमार्क के साथ एक और मुसहफ़ बनाएँ, जैसे एक हिफ़्ज़ के लिए और एक दोहराने के लिए।",
+        []
+      ],
+      "tips/learn": [
+        "सीखें",
+        "तजवीद के नियम सीखें और क़ारी के साथ तिलावत का अभ्यास करें।",
+        []
+      ],
+      "tips/tafsir": [
+        "तफ़सीर और क़िस्से",
+        "आयतों के साथ तफ़सीर पढ़ें, या क़ुरआन के क़िस्से देखें।",
+        []
+      ],
+      "tips/translation": [
+        "अनुवाद",
+        "अपनी भाषा में अर्थों का अनुवाद पढ़ें, या लैटिन अक्षरों में उच्चारण।",
+        []
+      ],
+      "tips/qibla": [
+        "क़िबला",
+        "अपने फ़ोन के कम्पास से कहीं से भी क़िबला की दिशा जानें।",
+        []
+      ],
+      "tips/auto-scroll": [
+        "स्वतः स्क्रॉल",
+        "यहाँ टैप करें, और मुसहफ़ आपकी पढ़ने की गति से अपने आप चलता रहेगा।",
+        []
+      ],
+      "tips/ayah-options": [
+        "आयत के विकल्प",
+        "किसी भी आयत को दबाकर रखें ताकि उसे सुनें, उसकी तफ़सीर और अनुवाद पढ़ें, या उसे साझा करें।",
+        []
+      ],
+      "tips/ayah-card": [
+        "आयत कार्ड",
+        "किसी भी आयत से सुंदर कार्ड बनाएँ और दोस्तों के साथ साझा करें: आयत को दबाकर रखें, फिर आयत कार्ड चुनें।",
+        []
+      ],
+      "tips/full-screen": [
+        "पूर्ण स्क्रीन",
+        "पूर्ण स्क्रीन में जाने या उससे बाहर आने के लिए पेज पर दो बार टैप करें।",
+        []
+      ],
+      "tips/lock-menus": [
+        "मेनू स्थिर करें",
+        "पढ़ते समय मेनू स्क्रीन पर रखने के लिए ताले पर टैप करें।",
+        []
+      ],
+      "tips/zoom": [
+        "ज़ूम",
+        "मुसहफ़ का पाठ बड़ा करने के लिए दो उँगलियाँ फैलाएँ, और छोटा करने के लिए पास लाएँ।",
+        []
+      ],
+      "tips/index": [
+        "सूची",
+        "किसी भी सूरह, पारे या पेज पर जाने के लिए, या अपने मुसहफ़ों के बीच बदलने के लिए सूची खोलें।",
+        []
+      ],
+      "tips/search": [
+        "खोज",
+        "क़ुरआन में कोई भी शब्द खोजें और सीधे उसकी जगह पर जाएँ।",
+        []
+      ],
+      "tips/bookmarks": [
+        "बुकमार्क",
+        "हर मक़सद के लिए अलग रंग के बुकमार्क लगाएँ: हिफ़्ज़, दोहराना या तदब्बुर।",
+        []
+      ],
+      "tips/reciter": [
+        "क़ारी",
+        "क़ारियों की सूची से वह क़ारी चुनें जिसे सुनना आपको पसंद है।",
+        []
+      ],
+      "tips/repeat-ayah": [
+        "आयत दोहराएँ",
+        "याद करने में मदद के लिए आयत को कई बार दोहराएँ।",
+        []
+      ],
+      "tips/background-listening": [
+        "बैकग्राउंड में तिलावत",
+        "स्क्रीन बंद होने पर भी तिलावत चलती रहती है, जहाँ भी हों सुनें।",
+        []
+      ],
+      "tips/tafsir-source": [
+        "तफ़सीर का स्रोत",
+        "पठन मोड मेनू से तफ़सीर वाला कोई दृश्य चुनें, फिर पाठ के ऊपर तफ़सीर के नाम पर टैप करके कई भरोसेमंद तफ़सीरों में से दूसरी चुनें।",
+        []
+      ],
+      "tips/ai-discussion": [
+        "एआई के साथ चर्चा",
+        "किसी भी आयत की तफ़सीर पर एआई से चर्चा करें: आयत को दबाकर रखें और चर्चा चुनें।",
+        []
+      ],
+      "tips/offline": [
+        "ऑफ़लाइन डाउनलोड",
+        "तिलावतें, तफ़सीरें और अनुवाद डाउनलोड करें ताकि इंटरनेट के बिना इस्तेमाल कर सकें।",
+        []
+      ],
+      "tips/appearance": [
+        "रूप मेनू",
+        "रूप मेनू में आप डार्क मोड चालू कर सकते हैं, रंगीन मुसहफ़ चुन सकते हैं, पाठ या पृष्ठभूमि का रंग और ऐप की थीम बदल सकते हैं।",
+        []
+      ],
+      "tips/spread": [
+        "दो पेज साथ-साथ",
+        "छपे मुसहफ़ की तरह दो पेज साथ-साथ देखने के लिए पठन मोड में “दो-पृष्ठ मुस्हफ़” चुनें। यह डिवाइस खड़ा हो या आड़ा, दोनों में चलता है; आड़ा रखना सबसे अच्छा है।",
+        []
+      ],
+      "tips/tajweed-mushaf": [
+        "तजवीद मुसहफ़",
+        "पढ़ते समय तिलावत के नियम देखने के लिए रंगीन तजवीद मुसहफ़ आज़माएँ।",
+        []
+      ],
+      "tips/bold-font": [
+        "मोटा फ़ॉन्ट",
+        "साफ़ पढ़ने के लिए मुसहफ़ का फ़ॉन्ट मोटा करें। यह सिर्फ़ मुसहफ़ के पेजों पर काम करता है।",
+        []
+      ],
+      "tips/qatar-mushaf": [
+        "क़तर मुसहफ़",
+        "क़तर मुसहफ़ डाउनलोड करें और रूप मेनू से उसे चुनें।",
+        []
+      ],
+      "tips/kahf-reminder": [
+        "सूरह कहफ़ की याद",
+        "सूरह कहफ़ पढ़ने के लिए जुमे की याद अपनी पसंद के समय पर चालू करें।",
+        []
+      ],
+      "tips/auto-open": [
+        "मुसहफ़ अपने आप खोलें",
+        "अगर आप चाहते हैं कि अगली बार ऐप खोलने पर होम पेज छोड़कर सीधे मुसहफ़ खुले, तो यह विकल्प चुनें।",
+        []
+      ],
+      "tips/read-together": [
+        "साथ पढ़ें",
+        "अपनी मुसहफ़ की प्रगति दोस्तों के साथ साझा करके देखें, या तिलावत और हिफ़्ज़ के हल्क़ों के लिए एक समूह बनाएँ।",
+        []
+      ],
+      "reader-gestures": [
+        "पढ़ना",
+        "",
+        [
+          "किसी भी आयत को दबाकर रखें ताकि उसे सुनें, उसकी तफ़सीर और अनुवाद पढ़ें, या उसे साझा करें।",
+          "मुसहफ़ का पाठ बड़ा करने के लिए दो उँगलियाँ फैलाएँ, और छोटा करने के लिए पास लाएँ।",
+          "छपे मुसहफ़ की तरह दो पेज साथ-साथ देखने के लिए पठन मोड में “दो-पृष्ठ मुस्हफ़” चुनें। यह डिवाइस खड़ा हो या आड़ा, दोनों में चलता है; आड़ा रखना सबसे अच्छा है।"
+        ]
+      ]
+    },
+    "home": "होम पेज"
+  },
+  "id": {
+    "title": "Panduan penggunaan",
+    "guides": "Fitur utama",
+    "tips": "Tips",
+    "entries": {
+      "play-recitation": [
+        "Memutar tilawah",
+        "Pilih ayat, buka menu tilawah, pilih qari, lalu putar.",
+        [
+          "Ketuk ayat mana pun di halaman untuk memilihnya.",
+          "Ketuk tombol tilawah di bilah untuk membuka menunya.",
+          "Ketuk nama qari untuk memilih yang lain, atau ketuk “Lanjut” untuk tetap memakainya.",
+          "Pilih “Play ayah” untuk mendengar ayat terpilih saja, atau “Teruskan tilawah” agar berlanjut setelahnya."
+        ]
+      ],
+      "mushaf-edition": [
+        "Mengganti edisi mushaf",
+        "Pilih antara Mushaf Madinah dan Mushaf Qatar.",
+        [
+          "Ketuk tombol tampilan di bilah untuk membuka menu Tampilan.",
+          "Pilih “Mushaf Madinah” atau “Mushaf Qatar”. Mushaf Qatar mungkin perlu diunduh pada kali pertama."
+        ]
+      ],
+      "reading-modes": [
+        "Mengganti mushaf dan mode baca tanpa kembali ke beranda",
+        "Telusuri mode baca tab demi tab, lalu pilih yang cocok.",
+        [
+          "Ketuk tombol mode baca di bilah.",
+          "Ketuk tab “Tajwid” untuk melihat isinya.",
+          "Ketuk tab “Tafsir dan kisah” untuk melihat isinya.",
+          "Ketuk tab “Terjemahan” untuk melihat isinya.",
+          "Ketuk tab “Tilawah” untuk melihat isinya.",
+          "Ketuk mode mana pun untuk membukanya, atau tutup menu untuk tetap di mode sekarang."
+        ]
+      ],
+      "search-words": [
+        "Mencari kata dalam Al-Qur’an",
+        "Ketik sebuah kata dan buka letaknya di mushaf.",
+        [
+          "Ketuk tombol cari di bilah.",
+          "Ketik sedikitnya dua huruf dari sebuah kata Al-Qur’an dalam bahasa Arab, misalnya “الرحمن”.",
+          "Ketuk hasil mana pun untuk menuju letaknya di mushaf."
+        ]
+      ],
+      "page-colors": [
+        "Mengganti warna teks dan latar mushaf",
+        "Sesuaikan warna, kembali ke bawaan, dan kenali huruf tebal serta mushaf berwarna.",
+        [
+          "Ketuk tombol tampilan di bilah untuk membuka menu Tampilan.",
+          "Ketuk “Mushaf appearance”.",
+          "Ketuk “Customize or Change text color”.",
+          "Pilih warna; halaman mushaf langsung menampilkannya.",
+          "Untuk kembali ke warna asli: ketuk panah kembali, lalu “Default view”. Atau ketuk “Lanjut” untuk mempertahankan warna Anda.",
+          "Ketuk panah kembali sampai tiba di menu Tampilan.",
+          "“Teks tebal” dinyalakan atau dimatikan di sini. Coba jika mau, lalu ketuk “Lanjut”.",
+          "“Colored Mushaf” dinyalakan atau dimatikan di sini. Coba jika mau, lalu ketuk “Lanjut”."
+        ]
+      ],
+      "khatma-plan": [
+        "Rencana khatam",
+        "Di mana rencana khatam, cara membuatnya, dan arti setiap pilihan.",
+        [
+          "Ketuk tombol Tersimpan di bilah.",
+          "Ketuk “Khatma”. Ini juga ada di halaman beranda.",
+          "Ketuk “Buat rencana” untuk membuka pilihan rencana. Anda sudah punya rencana di sini. Ketuk tombol edit (pensil) untuk melihat pilihannya. Tidak ada yang berubah kecuali Anda menyimpan.",
+          "Halaman awal: halaman tempat khatam Anda dimulai.",
+          "Target: pilih tanggal selesai dan aplikasi menghitung halaman harian Anda, atau pilih halaman harian dan aplikasi menghitung tanggal selesai.",
+          "Hari membaca: hapus centang hari saat Anda tidak membaca, dan halaman dibagi ke hari lainnya.",
+          "Menyimpan kemajuan. Dengan tombol “Simpan kemajuan”: disimpan hanya saat Anda menekan tombol. Otomatis saat ditutup: kemajuan Anda disimpan sampai halaman sebelum halaman yang terbuka, agar Anda melanjutkan dari halaman itu saat kembali. Jika halaman terakhir terbuka, khatam dihitung selesai.",
+          "Pengingat: aktifkan dan pilih waktu, lalu aplikasi mengingatkan halaman harian Anda.",
+          "Ketuk “Simpan” untuk menyimpan rencana, atau “Cancel” untuk keluar tanpa perubahan."
+        ]
+      ],
+      "saved-items": [
+        "Tersimpan",
+        "Pilih ayat, buka Tersimpan, dan kenali setiap pilihannya.",
+        [
+          "Ketuk ayat mana pun di halaman untuk memilihnya.",
+          "Ketuk tombol Tersimpan di bilah.",
+          "“Bookmarks”: simpan posisi ayat terpilih untuk kembali nanti, dan lihat penanda Anda.",
+          "“Favorites”: tambahkan ayat terpilih ke ayat favorit Anda, dan baca kapan saja.",
+          "“Notes”: tulis catatan pada ayat terpilih, dan lihat kembali catatan Anda.",
+          "“Khatma”: buat rencana mengkhatamkan Al-Qur’an dan pantau kemajuan Anda.",
+          "“My Mushafs”: lebih dari satu mushaf, masing-masing dengan halaman, penanda, dan catatannya sendiri."
+        ]
+      ],
+      "offline-use": [
+        "Mendengar dan membaca tanpa internet",
+        "Cara membuka halaman konten offline, serta mengunduh mushaf dan tilawah.",
+        [
+          "Ketuk tombol pengaturan di bilah.",
+          "Ketuk “Downloads and offline content”.",
+          "Membaca selalu siap: Mushaf Madinah ada di dalam aplikasi dan berfungsi tanpa internet, tanpa perlu mengunduh.",
+          "“Teks tajwid tebal”: unduhan opsional, hanya diperlukan jika Anda ingin teks tebal di Mushaf Tajwid.",
+          "“Mushaf Qatar”: unduh di sini sekali, lalu berfungsi tanpa internet.",
+          "“Offline recitations”: pilih qari, lalu unduh seluruh Al-Qur’an atau hanya juz saat ini untuk didengar tanpa internet."
+        ]
+      ],
+      "tips/tips-page": [
+        "Panduan penggunaan",
+        "Di sini ada tips tentang fitur-fitur aplikasi. Buka kapan saja dari tombol ini atau dari Pengaturan.",
+        []
+      ],
+      "tips/khatma": [
+        "Rencana khatam",
+        "Buat rencana mengkhatamkan Al-Qur’an dalam waktu yang sesuai untuk Anda, dan pantau kemajuan Anda hari demi hari.",
+        []
+      ],
+      "tips/new-mushaf": [
+        "Mushaf baru",
+        "Buat mushaf lain dengan pengaturan dan penanda sendiri, misalnya satu untuk hafalan dan satu untuk murajaah.",
+        []
+      ],
+      "tips/learn": [
+        "Belajar",
+        "Pelajari hukum tajwid dan berlatih membaca bersama qari.",
+        []
+      ],
+      "tips/tafsir": [
+        "Tafsir dan kisah",
+        "Baca tafsir di samping ayat, atau jelajahi kisah-kisah Al-Qur’an.",
+        []
+      ],
+      "tips/translation": [
+        "Terjemahan",
+        "Baca terjemahan makna dalam bahasa Anda, atau transliterasinya.",
+        []
+      ],
+      "tips/qibla": [
+        "Arah kiblat",
+        "Temukan arah kiblat dari mana saja dengan kompas ponsel Anda.",
+        []
+      ],
+      "tips/auto-scroll": [
+        "Gulir otomatis",
+        "Ketuk di sini, dan mushaf bergulir sendiri dengan kecepatan yang sesuai dengan bacaan Anda.",
+        []
+      ],
+      "tips/ayah-options": [
+        "Opsi ayat",
+        "Tekan lama ayat mana pun untuk mendengarnya, membaca tafsir dan terjemahannya, atau membagikannya.",
+        []
+      ],
+      "tips/ayah-card": [
+        "Kartu ayat",
+        "Buat kartu indah dari ayat mana pun dan bagikan kepada teman: tekan lama ayatnya, lalu pilih Kartu ayat.",
+        []
+      ],
+      "tips/full-screen": [
+        "Layar penuh",
+        "Ketuk dua kali halaman untuk masuk atau keluar dari layar penuh.",
+        []
+      ],
+      "tips/lock-menus": [
+        "Kunci menu",
+        "Ketuk gembok agar menu tetap tampil saat Anda membaca.",
+        []
+      ],
+      "tips/zoom": [
+        "Perbesar",
+        "Renggangkan dua jari untuk memperbesar teks mushaf, dan rapatkan untuk memperkecilnya.",
+        []
+      ],
+      "tips/index": [
+        "Daftar isi",
+        "Buka daftar isi untuk menuju surah, juz, atau halaman mana pun, atau untuk beralih antar-mushaf Anda.",
+        []
+      ],
+      "tips/search": [
+        "Pencarian",
+        "Cari kata apa pun dalam Al-Qur’an dan langsung menuju letaknya.",
+        []
+      ],
+      "tips/bookmarks": [
+        "Penanda",
+        "Tambahkan penanda dengan warna berbeda untuk tiap tujuan: hafalan, murajaah, atau tadabur.",
+        []
+      ],
+      "tips/reciter": [
+        "Qari",
+        "Pilih qari yang Anda sukai dari daftar qari.",
+        []
+      ],
+      "tips/repeat-ayah": [
+        "Ulangi ayat",
+        "Ulangi satu ayat beberapa kali untuk membantu Anda menghafalnya.",
+        []
+      ],
+      "tips/background-listening": [
+        "Mendengar di latar belakang",
+        "Bacaan tetap berjalan saat layar mati, jadi Anda bisa mendengarnya di mana saja.",
+        []
+      ],
+      "tips/tafsir-source": [
+        "Sumber tafsir",
+        "Pilih tampilan tafsir dari menu Mode membaca, lalu ketuk nama tafsir di atas teks untuk memilih tafsir lain dari beberapa sumber tepercaya.",
+        []
+      ],
+      "tips/ai-discussion": [
+        "Diskusi dengan AI",
+        "Diskusikan tafsir ayat mana pun dengan AI: tekan lama ayatnya lalu pilih Diskusi.",
+        []
+      ],
+      "tips/offline": [
+        "Unduhan offline",
+        "Unduh bacaan, tafsir, dan terjemahan untuk digunakan tanpa koneksi internet.",
+        []
+      ],
+      "tips/appearance": [
+        "Menu tampilan",
+        "Di menu Tampilan Anda dapat menyalakan mode gelap, memilih mushaf berwarna, mengganti warna teks atau latar, dan tema aplikasi.",
+        []
+      ],
+      "tips/spread": [
+        "Dua halaman berdampingan",
+        "Pilih “Mushaf dua halaman” di Mode membaca untuk melihat dua halaman berdampingan, seperti mushaf cetak. Bisa dipakai dengan perangkat tegak atau mendatar; posisi mendatar paling cocok.",
+        []
+      ],
+      "tips/tajweed-mushaf": [
+        "Mushaf tajwid",
+        "Coba mushaf tajwid berwarna untuk melihat hukum bacaan sambil membaca.",
+        []
+      ],
+      "tips/bold-font": [
+        "Huruf tebal",
+        "Gunakan huruf mushaf tebal agar bacaan lebih jelas. Hanya berlaku pada halaman mushaf.",
+        []
+      ],
+      "tips/qatar-mushaf": [
+        "Mushaf Qatar",
+        "Unduh Mushaf Qatar dan pilih dari menu Tampilan.",
+        []
+      ],
+      "tips/kahf-reminder": [
+        "Pengingat Al-Kahfi",
+        "Aktifkan pengingat Jumat untuk membaca Surah Al-Kahfi pada waktu pilihan Anda.",
+        []
+      ],
+      "tips/auto-open": [
+        "Buka mushaf otomatis",
+        "Centang opsi ini jika ingin melewati beranda saat aplikasi dibuka berikutnya dan langsung masuk ke mushaf.",
+        []
+      ],
+      "tips/read-together": [
+        "Baca bersama",
+        "Coba bagikan kemajuan membaca mushaf Anda dengan teman, atau buat grup untuk halaqah tilawah dan hafalan.",
+        []
+      ],
+      "reader-gestures": [
+        "Membaca",
+        "",
+        [
+          "Tekan lama ayat mana pun untuk mendengarnya, membaca tafsir dan terjemahannya, atau membagikannya.",
+          "Renggangkan dua jari untuk memperbesar teks mushaf, dan rapatkan untuk memperkecilnya.",
+          "Pilih “Mushaf dua halaman” di Mode membaca untuk melihat dua halaman berdampingan, seperti mushaf cetak. Bisa dipakai dengan perangkat tegak atau mendatar; posisi mendatar paling cocok."
+        ]
+      ]
+    },
+    "home": "Beranda"
+  },
+  "fa": {
+    "title": "راهنمای استفاده",
+    "guides": "مهم‌ترین قابلیت‌ها",
+    "tips": "نکته‌ها",
+    "entries": {
+      "play-recitation": [
+        "پخش تلاوت",
+        "آیه‌ای را انتخاب کنید، منوی تلاوت را باز کنید، قاری را برگزینید و پخش کنید.",
+        [
+          "روی هر آیه در صفحه بزنید تا انتخاب شود.",
+          "برای باز کردن منوی تلاوت، دکمهٔ تلاوت را در نوار بزنید.",
+          "برای انتخاب قاری دیگر روی نام قاری بزنید، یا برای نگه داشتن همین، «بعدی» را بزنید.",
+          "برای شنیدن فقط آیهٔ انتخاب‌شده «Play ayah» را برگزینید، یا «ادامهٔ تلاوت آیات بعدی» را تا پس از آن ادامه یابد."
+        ]
+      ],
+      "mushaf-edition": [
+        "تغییر نوع مصحف",
+        "میان مصحف مدینه و مصحف قطر انتخاب کنید.",
+        [
+          "برای باز کردن منوی ظاهر، دکمهٔ ظاهر را در نوار بزنید.",
+          "«مصحف مدینه» یا «مصحف قطر» را انتخاب کنید. مصحف قطر ممکن است بار اول به دانلود نیاز داشته باشد."
+        ]
+      ],
+      "reading-modes": [
+        "تغییر مصحف و حالت خواندن بدون بازگشت به صفحهٔ اصلی",
+        "حالت‌های خواندن را زبانه‌به‌زبانه ببینید و سپس انتخاب کنید.",
+        [
+          "دکمهٔ حالت‌های خواندن را در نوار بزنید.",
+          "روی زبانهٔ «تجوید» بزنید تا محتوایش را ببینید.",
+          "روی زبانهٔ «تفسیر و داستان‌ها» بزنید تا محتوایش را ببینید.",
+          "روی زبانهٔ «ترجمه» بزنید تا محتوایش را ببینید.",
+          "روی زبانهٔ «تلاوت» بزنید تا محتوایش را ببینید.",
+          "روی هر حالت بزنید تا باز شود، یا منو را ببندید تا در حالت فعلی بمانید."
+        ]
+      ],
+      "search-words": [
+        "جست‌وجو در واژه‌های قرآن",
+        "واژه‌ای بنویسید و به جای آن در مصحف بروید.",
+        [
+          "دکمهٔ جست‌وجو را در نوار بزنید.",
+          "دست‌کم دو حرف از یک واژهٔ قرآنی را به عربی بنویسید، مانند «الرحمن».",
+          "روی هر نتیجه بزنید تا به جای آن در مصحف بروید."
+        ]
+      ],
+      "page-colors": [
+        "تغییر رنگ خط و پس‌زمینهٔ مصحف",
+        "رنگ‌ها را سفارشی کنید، به حالت پیش‌فرض برگردید و با قلم پررنگ و مصحف رنگی آشنا شوید.",
+        [
+          "برای باز کردن منوی ظاهر، دکمهٔ ظاهر را در نوار بزنید.",
+          "روی «Mushaf appearance» بزنید.",
+          "روی «Customize or Change text color» بزنید.",
+          "رنگی انتخاب کنید؛ صفحهٔ مصحف بی‌درنگ آن را نشان می‌دهد.",
+          "برای بازگشت به رنگ‌های اصلی: پیکان بازگشت و سپس «Default view» را بزنید. یا برای نگه داشتن رنگ خود «بعدی» را بزنید.",
+          "پیکان بازگشت را بزنید تا به منوی ظاهر برسید.",
+          "«متن پررنگ» از اینجا روشن یا خاموش می‌شود. اگر خواستید امتحان کنید، سپس «بعدی» را بزنید.",
+          "«Colored Mushaf» از اینجا روشن یا خاموش می‌شود. اگر خواستید امتحان کنید، سپس «بعدی» را بزنید."
+        ]
+      ],
+      "khatma-plan": [
+        "برنامهٔ ختم",
+        "برنامهٔ ختم کجاست، چگونه ساخته می‌شود و هر گزینه چه معنایی دارد.",
+        [
+          "روی دکمهٔ ذخیره‌شده‌ها در نوار بزنید.",
+          "روی «Khatma» بزنید. در صفحهٔ اصلی هم هست.",
+          "برای باز کردن گزینه‌های برنامه روی «ایجاد برنامه» بزنید. اینجا از قبل برنامه دارید. برای دیدن گزینه‌هایش روی دکمهٔ ویرایش (مداد) بزنید. تا ذخیره نکنید چیزی تغییر نمی‌کند.",
+          "صفحهٔ شروع: صفحه‌ای که ختم شما از آن آغاز می‌شود.",
+          "هدف: تاریخ پایان را انتخاب کنید تا برنامه صفحه‌های روزانه را حساب کند، یا صفحه‌های روزانه را انتخاب کنید تا تاریخ پایان را حساب کند.",
+          "روزهای خواندن: روزهایی را که نمی‌خوانید بردارید تا صفحه‌ها میان روزهای دیگر تقسیم شود.",
+          "ذخیرهٔ پیشرفت. با دکمه «ذخیره پیشرفت»: فقط وقتی دکمه را بزنید ذخیره می‌شود. خودکار هنگام بستن: پیشرفت شما تا صفحهٔ پیش از صفحهٔ باز ذخیره می‌شود تا هنگام بازگشت از همان‌جا ادامه دهید. اگر صفحهٔ آخر باز باشد، ختم کامل به شمار می‌آید.",
+          "یادآور: آن را روشن کنید و زمانی انتخاب کنید تا برنامه صفحه‌های روزانه را یادآوری کند.",
+          "برای ذخیرهٔ برنامه روی «ذخیره» بزنید، یا برای خروج بدون تغییر روی «Cancel»."
+        ]
+      ],
+      "saved-items": [
+        "ذخیره‌شده‌ها",
+        "آیه‌ای را انتخاب کنید، ذخیره‌شده‌ها را باز کنید و با هر گزینه آشنا شوید.",
+        [
+          "روی هر آیه در صفحه بزنید تا انتخاب شود.",
+          "روی دکمهٔ ذخیره‌شده‌ها در نوار بزنید.",
+          "«Bookmarks»: جای آیهٔ انتخاب‌شده را برای بازگشت بعدی نگه دارید و نشانک‌هایتان را ببینید.",
+          "«Favorites»: آیهٔ انتخاب‌شده را به آیه‌های دلخواهتان اضافه کنید و هر وقت خواستید بخوانید.",
+          "«Notes»: روی آیهٔ انتخاب‌شده یادداشت بنویسید و به یادداشت‌هایتان برگردید.",
+          "«Khatma»: برای ختم قرآن برنامه بسازید و پیشرفتتان را دنبال کنید.",
+          "«My Mushafs»: بیش از یک مصحف، هر کدام با صفحه، نشانک‌ها و یادداشت‌های خودش."
+        ]
+      ],
+      "offline-use": [
+        "تلاوت و خواندن بدون اینترنت",
+        "چگونه به صفحهٔ محتوای آفلاین بروید و مصحف‌ها و تلاوت‌ها را دانلود کنید.",
+        [
+          "روی دکمهٔ تنظیمات در نوار بزنید.",
+          "روی «Downloads and offline content» بزنید.",
+          "خواندن همیشه آماده است: مصحف مدینه درون برنامه است و بدون دانلود، بدون اینترنت کار می‌کند.",
+          "«متن تجوید پررنگ»: دانلود اختیاری؛ فقط اگر در مصحف تجوید متن پررنگ بخواهید لازم است.",
+          "«مصحف قطر»: یک بار از اینجا دانلودش کنید؛ بعد بدون اینترنت کار می‌کند.",
+          "«Offline recitations»: قاری را انتخاب کنید، سپس کل قرآن یا فقط جزء فعلی را برای شنیدن بدون اینترنت دانلود کنید."
+        ]
+      ],
+      "tips/tips-page": [
+        "راهنمای استفاده",
+        "اینجا نکته‌هایی دربارهٔ قابلیت‌های برنامه پیدا می‌کنید. هر وقت خواستید از این دکمه یا از تنظیمات بازشان کنید.",
+        []
+      ],
+      "tips/khatma": [
+        "برنامهٔ ختم",
+        "برای ختم قرآن در مدتی که برایتان مناسب است برنامه بریزید و پیشرفتتان را روزبه‌روز دنبال کنید.",
+        []
+      ],
+      "tips/new-mushaf": [
+        "مصحف جدید",
+        "مصحف دیگری با تنظیمات و نشانه‌های مخصوص خودش بسازید؛ مثلاً یکی برای حفظ و یکی برای مرور.",
+        []
+      ],
+      "tips/learn": [
+        "یادگیری",
+        "قواعد تجوید را یاد بگیرید و همراه قاری تلاوت را تمرین کنید.",
+        []
+      ],
+      "tips/tafsir": [
+        "تفسیر و قصص",
+        "تفسیر را کنار آیات بخوانید یا قصه‌های قرآن را مرور کنید.",
+        []
+      ],
+      "tips/translation": [
+        "ترجمه",
+        "ترجمهٔ معانی قرآن را به زبان خودتان یا آوانگاری لاتین آن را بخوانید.",
+        []
+      ],
+      "tips/qibla": [
+        "جهت قبله",
+        "با قطب‌نمای گوشی، از هر جا جهت قبله را پیدا کنید.",
+        []
+      ],
+      "tips/auto-scroll": [
+        "پیمایش خودکار",
+        "اینجا بزنید تا مصحف با سرعتی که مناسب خواندن شماست خودکار حرکت کند.",
+        []
+      ],
+      "tips/ayah-options": [
+        "گزینه‌های آیه",
+        "روی هر آیه انگشت را نگه دارید تا آن را بشنوید، تفسیر و ترجمه‌اش را بخوانید یا آن را هم‌رسانی کنید.",
+        []
+      ],
+      "tips/ayah-card": [
+        "کارت آیه",
+        "از هر آیه کارتی زیبا بسازید و با دوستانتان هم‌رسانی کنید: روی آیه انگشت را نگه دارید و کارت آیه را انتخاب کنید.",
+        []
+      ],
+      "tips/full-screen": [
+        "تمام‌صفحه",
+        "برای رفتن به حالت تمام‌صفحه یا خروج از آن، دو بار روی صفحه بزنید.",
+        []
+      ],
+      "tips/lock-menus": [
+        "ثابت کردن منوها",
+        "روی قفل بزنید تا منوها هنگام خواندن روی صفحه بمانند.",
+        []
+      ],
+      "tips/zoom": [
+        "بزرگ‌نمایی",
+        "برای بزرگ کردن متن مصحف دو انگشت را از هم باز کنید و برای کوچک کردنش به هم نزدیک کنید.",
+        []
+      ],
+      "tips/index": [
+        "فهرست",
+        "فهرست را باز کنید تا به هر سوره، جزء یا صفحه بروید یا میان مصحف‌هایتان جابه‌جا شوید.",
+        []
+      ],
+      "tips/search": [
+        "جست‌وجو",
+        "هر واژه‌ای را در قرآن جست‌وجو کنید و مستقیم به جای آن بروید.",
+        []
+      ],
+      "tips/bookmarks": [
+        "نشانه‌ها",
+        "برای هر هدف نشانه‌ای با رنگ متفاوت بگذارید: حفظ، مرور یا تدبر.",
+        []
+      ],
+      "tips/reciter": [
+        "قاری",
+        "قاری مورد علاقه‌تان را از فهرست قاریان انتخاب کنید.",
+        []
+      ],
+      "tips/repeat-ayah": [
+        "تکرار آیه",
+        "برای کمک به حفظ، آیه را چند بار تکرار کنید.",
+        []
+      ],
+      "tips/background-listening": [
+        "پخش در پس‌زمینه",
+        "تلاوت حتی با خاموش شدن صفحه ادامه پیدا می‌کند؛ هر جا هستید گوش دهید.",
+        []
+      ],
+      "tips/tafsir-source": [
+        "منبع تفسیر",
+        "از منوی حالت‌های مطالعه یکی از نماهای تفسیر را انتخاب کنید، سپس روی نام تفسیر بالای متن بزنید تا تفسیر دیگری را از میان چند تفسیر معتبر برگزینید.",
+        []
+      ],
+      "tips/ai-discussion": [
+        "گفت‌وگو با هوش مصنوعی",
+        "دربارهٔ تفسیر هر آیه با هوش مصنوعی گفت‌وگو کنید: روی آیه انگشت را نگه دارید و گفت‌وگو را انتخاب کنید.",
+        []
+      ],
+      "tips/offline": [
+        "دانلود برای استفادهٔ آفلاین",
+        "تلاوت‌ها، تفسیرها و ترجمه‌ها را دانلود کنید تا بدون اینترنت از آن‌ها استفاده کنید.",
+        []
+      ],
+      "tips/appearance": [
+        "منوی ظاهر",
+        "در منوی ظاهر می‌توانید حالت تیره را روشن کنید، مصحف رنگی را برگزینید، رنگ متن یا پس‌زمینه و پوستهٔ برنامه را تغییر دهید.",
+        []
+      ],
+      "tips/spread": [
+        "دو صفحهٔ کنار هم",
+        "در حالت‌های مطالعه «مصحف دوصفحه‌ای» را برگزینید تا مانند مصحف چاپی دو صفحه را کنار هم ببینید. با دستگاه عمودی یا افقی کار می‌کند و حالت افقی برایش مناسب‌تر است.",
+        []
+      ],
+      "tips/tajweed-mushaf": [
+        "مصحف تجوید",
+        "مصحف تجوید رنگی را امتحان کنید تا هنگام خواندن قواعد تلاوت را ببینید.",
+        []
+      ],
+      "tips/bold-font": [
+        "قلم پررنگ",
+        "برای خواندن واضح‌تر، قلم مصحف را پررنگ کنید. این گزینه فقط روی صفحه‌های مصحف کار می‌کند.",
+        []
+      ],
+      "tips/qatar-mushaf": [
+        "مصحف قطر",
+        "مصحف قطر را دانلود کنید و از منوی ظاهر انتخابش کنید.",
+        []
+      ],
+      "tips/kahf-reminder": [
+        "یادآور سورهٔ کهف",
+        "یادآور جمعه را روشن کنید تا سورهٔ کهف را در زمانی که انتخاب می‌کنید بخوانید.",
+        []
+      ],
+      "tips/auto-open": [
+        "باز کردن خودکار مصحف",
+        "اگر می‌خواهید دفعهٔ بعد که برنامه را باز می‌کنید صفحهٔ اصلی رد شود و مستقیم وارد مصحف شوید، این گزینه را انتخاب کنید.",
+        []
+      ],
+      "tips/read-together": [
+        "با هم بخوانیم",
+        "قابلیت اشتراک پیشرفت خود در مصحف با دوستانتان را امتحان کنید، یا برای حلقه‌های تلاوت و حفظ گروهی بسازید.",
+        []
+      ],
+      "reader-gestures": [
+        "خواندن",
+        "",
+        [
+          "روی هر آیه انگشت را نگه دارید تا آن را بشنوید، تفسیر و ترجمه‌اش را بخوانید یا آن را هم‌رسانی کنید.",
+          "برای بزرگ کردن متن مصحف دو انگشت را از هم باز کنید و برای کوچک کردنش به هم نزدیک کنید.",
+          "در حالت‌های مطالعه «مصحف دوصفحه‌ای» را برگزینید تا مانند مصحف چاپی دو صفحه را کنار هم ببینید. با دستگاه عمودی یا افقی کار می‌کند و حالت افقی برایش مناسب‌تر است."
+        ]
+      ]
+    },
+    "home": "صفحهٔ اصلی"
+  },
+  "fil": {
+    "title": "Gabay sa paggamit",
+    "guides": "Mga pangunahing feature",
+    "tips": "Mga tip",
+    "entries": {
+      "play-recitation": [
+        "I-play ang pagbigkas",
+        "Pumili ng ayah, buksan ang menu ng pagbigkas, pumili ng qari, saka i-play.",
+        [
+          "I-tap ang alinmang ayah sa pahina para piliin ito.",
+          "I-tap ang button ng pagbigkas sa bar para buksan ang menu nito.",
+          "I-tap ang pangalan ng qari para pumili ng iba, o i-tap ang “Susunod” para manatili rito.",
+          "Piliin ang “Play ayah” para marinig lang ang napiling ayah, o “Ituloy ang pagbigkas” para magpatuloy pagkatapos nito."
+        ]
+      ],
+      "mushaf-edition": [
+        "Palitan ang edisyon ng Mushaf",
+        "Pumili sa pagitan ng Madinah Mushaf at Qatar Mushaf.",
+        [
+          "I-tap ang button ng itsura sa bar para buksan ang menu ng Itsura.",
+          "Piliin ang “Mushaf ng Madinah” o “Mushaf ng Qatar”. Maaaring kailanganin ng Qatar Mushaf ang download sa unang pagkakataon."
+        ]
+      ],
+      "reading-modes": [
+        "Palitan ang Mushaf at reading mode nang hindi bumabalik sa home page",
+        "Tingnan ang mga reading mode tab kada tab, saka pumili.",
+        [
+          "I-tap ang button ng mga reading mode sa bar.",
+          "I-tap ang tab na “Tajweed” para makita ang laman nito.",
+          "I-tap ang tab na “Tafsir at mga kuwento” para makita ang laman nito.",
+          "I-tap ang tab na “Salin” para makita ang laman nito.",
+          "I-tap ang tab na “Pagbigkas” para makita ang laman nito.",
+          "I-tap ang alinmang mode para buksan ito, o isara ang menu para manatili sa kasalukuyan."
+        ]
+      ],
+      "search-words": [
+        "Maghanap sa mga salita ng Quran",
+        "Mag-type ng salita at pumunta sa kinalalagyan nito sa Mushaf.",
+        [
+          "I-tap ang button ng paghahanap sa bar.",
+          "Mag-type ng hindi bababa sa dalawang titik ng isang salita sa Quran sa Arabic, gaya ng “الرحمن”.",
+          "I-tap ang alinmang resulta para pumunta sa kinalalagyan nito sa Mushaf."
+        ]
+      ],
+      "page-colors": [
+        "Palitan ang kulay ng teksto at background ng Mushaf",
+        "I-customize ang mga kulay, bumalik sa default, at kilalanin ang makapal na font at ang may kulay na Mushaf.",
+        [
+          "I-tap ang button ng itsura sa bar para buksan ang menu ng Itsura.",
+          "I-tap ang “Mushaf appearance”.",
+          "I-tap ang “Customize or Change text color”.",
+          "Pumili ng kulay; agad itong makikita sa pahina ng Mushaf.",
+          "Para bumalik sa orihinal na mga kulay: i-tap ang back arrow, saka “Default view”. O i-tap ang “Susunod” para panatilihin ang kulay mo.",
+          "I-tap ang back arrow hanggang marating ang menu ng Itsura.",
+          "Dito ino-on o ino-off ang “Makapal na teksto”. Subukan kung gusto mo, saka i-tap ang “Susunod”.",
+          "Dito ino-on o ino-off ang “Colored Mushaf”. Subukan kung gusto mo, saka i-tap ang “Susunod”."
+        ]
+      ],
+      "khatma-plan": [
+        "Plano ng khatma",
+        "Nasaan ang plano ng khatma, paano ito gawin, at ano ang ibig sabihin ng bawat opsyon.",
+        [
+          "I-tap ang button ng mga naka-save sa bar.",
+          "I-tap ang “Khatma”. Nasa home page din ito.",
+          "I-tap ang “Gumawa ng plano” para buksan ang mga opsyon ng plano. May plano ka na rito. I-tap ang edit button (lapis) para makita ang mga opsyon nito. Walang magbabago hangga’t hindi mo sine-save.",
+          "Panimulang pahina: ang pahinang pagsisimulan ng iyong khatma.",
+          "Layunin: pumili ng petsa ng pagtatapos at kukuwentahin ng app ang mga pahina mo bawat araw, o pumili ng mga pahina bawat araw at kukuwentahin nito ang petsa ng pagtatapos.",
+          "Mga araw ng pagbasa: alisin ang tsek sa mga araw na hindi ka nagbabasa, at hahatiin ang mga pahina sa ibang araw.",
+          "Pag-save ng progreso. Gamit ang button na “I-save ang progreso”: nase-save lang kapag pinindot mo ang button. Awtomatiko kapag isinara: nase-save ang progreso mo hanggang sa pahinang bago ang bukas na pahina, para doon ka magpatuloy pagbalik mo. Kung ang huling pahina ang bukas, ibibilang na tapos ang khatma.",
+          "Paalala: i-on ito at pumili ng oras, at ipapaalala ng app ang mga pahina mo bawat araw.",
+          "I-tap ang “I-save” para i-save ang plano, o “Cancel” para umalis nang walang binabago."
+        ]
+      ],
+      "saved-items": [
+        "Mga naka-save",
+        "Pumili ng ayah, buksan ang mga naka-save, at alamin ang bawat opsyon.",
+        [
+          "I-tap ang alinmang ayah sa pahina para piliin ito.",
+          "I-tap ang button ng mga naka-save sa bar.",
+          "“Bookmarks”: i-save ang kinalalagyan ng napiling ayah para mabalikan, at tingnan ang mga bookmark mo.",
+          "“Favorites”: idagdag ang napiling ayah sa mga paborito mong ayah, at basahin kahit kailan.",
+          "“Notes”: sumulat ng tala sa napiling ayah, at balikan ang mga tala mo.",
+          "“Khatma”: gumawa ng plano para matapos ang Quran at subaybayan ang progreso mo.",
+          "“My Mushafs”: higit sa isang Mushaf, bawat isa ay may sariling pahina, bookmark at tala."
+        ]
+      ],
+      "offline-use": [
+        "Makinig at magbasa nang walang internet",
+        "Paano pumunta sa pahina ng offline na nilalaman, at paano i-download ang mga Mushaf at pagbigkas.",
+        [
+          "I-tap ang button ng mga setting sa bar.",
+          "I-tap ang “Downloads and offline content”.",
+          "Laging handa ang pagbasa: nasa loob ng app ang Madinah Mushaf at gumagana nang walang internet, walang kailangang i-download.",
+          "“Makapal na tekstong Tajweed”: opsyonal na download, kailangan lang kung gusto mo ng makapal na teksto sa Tajweed Mushaf.",
+          "“Mushaf ng Qatar”: i-download ito rito nang isang beses, at gagana na ito nang walang internet.",
+          "“Offline recitations”: piliin ang tagabigkas, pagkatapos ay i-download ang buong Quran o ang kasalukuyang juz lang para mapakinggan nang walang internet."
+        ]
+      ],
+      "tips/tips-page": [
+        "Gabay sa paggamit",
+        "Narito ang mga tip tungkol sa mga feature ng app. Buksan ang mga ito anumang oras mula sa button na ito o sa Settings.",
+        []
+      ],
+      "tips/khatma": [
+        "Plano ng khatm",
+        "Gumawa ng plano para tapusin ang Quran sa panahong babagay sa iyo, at subaybayan ang iyong progreso araw-araw.",
+        []
+      ],
+      "tips/new-mushaf": [
+        "Bagong Mushaf",
+        "Gumawa ng isa pang Mushaf na may sariling settings at bookmark, gaya ng isa para sa pagsasaulo at isa para sa pagrepaso.",
+        []
+      ],
+      "tips/learn": [
+        "Matuto",
+        "Pag-aralan ang mga tuntunin ng Tajweed at magsanay sa pagbigkas kasabay ng qari.",
+        []
+      ],
+      "tips/tafsir": [
+        "Tafsir at mga kuwento",
+        "Basahin ang tafsir kasabay ng mga ayah, o tingnan ang mga kuwento ng Quran.",
+        []
+      ],
+      "tips/translation": [
+        "Salin",
+        "Basahin ang salin ng mga kahulugan sa iyong wika, o ang transliterasyon.",
+        []
+      ],
+      "tips/qibla": [
+        "Qibla",
+        "Hanapin ang direksiyon ng Qibla saanman gamit ang compass ng iyong telepono.",
+        []
+      ],
+      "tips/auto-scroll": [
+        "Awtomatikong pag-scroll",
+        "I-tap dito at kusang mag-i-scroll ang Mushaf sa bilis na babagay sa iyong pagbasa.",
+        []
+      ],
+      "tips/ayah-options": [
+        "Mga opsiyon ng ayah",
+        "Pindutin nang matagal ang anumang ayah para pakinggan ito, basahin ang tafsir at salin nito, o ibahagi ito.",
+        []
+      ],
+      "tips/ayah-card": [
+        "Ayah card",
+        "Gumawa ng magandang card mula sa anumang ayah at ibahagi sa mga kaibigan: pindutin nang matagal ang ayah, saka piliin ang Ayah card.",
+        []
+      ],
+      "tips/full-screen": [
+        "Full screen",
+        "I-double-tap ang pahina para pumasok o lumabas sa full screen.",
+        []
+      ],
+      "tips/lock-menus": [
+        "I-lock ang mga menu",
+        "I-tap ang lock para manatili ang mga menu sa screen habang nagbabasa ka.",
+        []
+      ],
+      "tips/zoom": [
+        "Zoom",
+        "Ibuka ang dalawang daliri para palakihin ang teksto ng Mushaf, at pagdikitin para paliitin ito.",
+        []
+      ],
+      "tips/index": [
+        "Index",
+        "Buksan ang index para pumunta sa anumang surah, juz o pahina, o para lumipat sa iyong mga Mushaf.",
+        []
+      ],
+      "tips/search": [
+        "Paghahanap",
+        "Hanapin ang anumang salita sa Quran at dumiretso sa kinaroroonan nito.",
+        []
+      ],
+      "tips/bookmarks": [
+        "Mga bookmark",
+        "Magdagdag ng mga bookmark na iba-iba ang kulay para sa bawat layunin: pagsasaulo, pagrepaso o pagninilay.",
+        []
+      ],
+      "tips/reciter": [
+        "Qari",
+        "Piliin mula sa listahan ang qari na gusto mong pakinggan.",
+        []
+      ],
+      "tips/repeat-ayah": [
+        "Ulitin ang ayah",
+        "Ulitin ang isang ayah nang ilang beses para matulungan kang isaulo ito.",
+        []
+      ],
+      "tips/background-listening": [
+        "Pakikinig sa background",
+        "Patuloy ang pagbigkas kahit nakapatay ang screen, kaya makikinig ka saanman.",
+        []
+      ],
+      "tips/tafsir-source": [
+        "Pinagmulan ng tafsir",
+        "Pumili ng view na may tafsir sa menu ng Mga mode sa pagbabasa, saka i-tap ang pangalan ng tafsir sa itaas ng teksto para pumili ng iba mula sa ilang mapagkakatiwalaang pinagmulan.",
+        []
+      ],
+      "tips/ai-discussion": [
+        "Talakayan sa AI",
+        "Talakayin ang tafsir ng anumang ayah sa AI: pindutin nang matagal ang ayah at piliin ang Talakayin.",
+        []
+      ],
+      "tips/offline": [
+        "Mga offline download",
+        "I-download ang mga pagbigkas, tafsir at salin para magamit nang walang internet.",
+        []
+      ],
+      "tips/appearance": [
+        "Menu ng itsura",
+        "Sa menu ng Itsura, puwede mong buksan ang dark mode, piliin ang makulay na Mushaf, palitan ang kulay ng teksto o background, at ang tema ng app.",
+        []
+      ],
+      "tips/spread": [
+        "Dalawang pahina na magkatabi",
+        "Piliin ang “Dalawang-pahinang Mushaf” sa Mga mode sa pagbabasa para makita ang dalawang pahina na magkatabi, gaya ng nakalimbag na Mushaf. Gumagana ito nang patayo o pahiga ang device; pinakamainam kung pahiga.",
+        []
+      ],
+      "tips/tajweed-mushaf": [
+        "Tajweed Mushaf",
+        "Subukan ang makulay na Tajweed Mushaf para makita ang mga tuntunin ng pagbigkas habang nagbabasa.",
+        []
+      ],
+      "tips/bold-font": [
+        "Makapal na font",
+        "Gumamit ng makapal na font ng Mushaf para mas malinaw ang pagbasa. Gumagana lang ito sa mga pahina ng Mushaf.",
+        []
+      ],
+      "tips/qatar-mushaf": [
+        "Qatar Mushaf",
+        "I-download ang Qatar Mushaf at piliin ito sa menu ng Itsura.",
+        []
+      ],
+      "tips/kahf-reminder": [
+        "Paalala sa Al-Kahf",
+        "Buksan ang paalala tuwing Biyernes para basahin ang Surah Al-Kahf sa oras na pipiliin mo.",
+        []
+      ],
+      "tips/auto-open": [
+        "Awtomatikong buksan ang Mushaf",
+        "Lagyan ng tsek ang opsyong ito kung gusto mong laktawan ang home page sa susunod na pagbukas ng app at dumiretso sa Mushaf.",
+        []
+      ],
+      "tips/read-together": [
+        "Magbasa nang sama-sama",
+        "Subukang ibahagi ang iyong progreso sa Mushaf sa iyong mga kaibigan, o gumawa ng grupo para sa mga halaqah ng pagbigkas at pagsasaulo.",
+        []
+      ],
+      "reader-gestures": [
+        "Pagbasa",
+        "",
+        [
+          "Pindutin nang matagal ang anumang ayah para pakinggan ito, basahin ang tafsir at salin nito, o ibahagi ito.",
+          "Ibuka ang dalawang daliri para palakihin ang teksto ng Mushaf, at pagdikitin para paliitin ito.",
+          "Piliin ang “Dalawang-pahinang Mushaf” sa Mga mode sa pagbabasa para makita ang dalawang pahina na magkatabi, gaya ng nakalimbag na Mushaf. Gumagana ito nang patayo o pahiga ang device; pinakamainam kung pahiga."
+        ]
+      ]
+    },
+    "home": "Home page"
+  },
+  "it": {
+    "title": "Guida all’uso",
+    "guides": "Funzioni principali",
+    "tips": "Suggerimenti",
+    "entries": {
+      "play-recitation": [
+        "Avviare la recitazione",
+        "Seleziona un versetto, apri il menu della recitazione, scegli un recitatore e avvia.",
+        [
+          "Tocca un versetto della pagina per selezionarlo.",
+          "Tocca il pulsante della recitazione nella barra per aprirne il menu.",
+          "Tocca il nome del recitatore per sceglierne un altro, oppure «Avanti» per tenerlo.",
+          "Scegli «Play ayah» per ascoltare solo il versetto selezionato, oppure «Continua la recitazione» per proseguire."
+        ]
+      ],
+      "mushaf-edition": [
+        "Cambiare edizione del mushaf",
+        "Scegli tra il mushaf di Medina e il mushaf del Qatar.",
+        [
+          "Tocca il pulsante dell’aspetto nella barra per aprire il menu Aspetto.",
+          "Scegli «Mushaf di Medina» o «Mushaf del Qatar». Il mushaf del Qatar può richiedere un download la prima volta."
+        ]
+      ],
+      "reading-modes": [
+        "Cambiare mushaf e modalità di lettura senza tornare alla pagina iniziale",
+        "Scorri le modalità di lettura scheda per scheda, poi scegli.",
+        [
+          "Tocca il pulsante delle modalità di lettura nella barra.",
+          "Tocca la scheda «Tajwid» per vederne il contenuto.",
+          "Tocca la scheda «Tafsir e racconti» per vederne il contenuto.",
+          "Tocca la scheda «Traduzione» per vederne il contenuto.",
+          "Tocca la scheda «Recitazione» per vederne il contenuto.",
+          "Tocca una modalità per aprirla, oppure chiudi il menu per restare in quella attuale."
+        ]
+      ],
+      "search-words": [
+        "Cercare nelle parole del Corano",
+        "Scrivi una parola e vai al suo punto nel mushaf.",
+        [
+          "Tocca il pulsante di ricerca nella barra.",
+          "Scrivi in arabo almeno due lettere di una parola del Corano, ad esempio «الرحمن».",
+          "Tocca un risultato per andare al suo punto nel mushaf."
+        ]
+      ],
+      "page-colors": [
+        "Cambiare i colori del testo e dello sfondo del mushaf",
+        "Personalizza i colori, torna al predefinito e scopri il grassetto e il mushaf a colori.",
+        [
+          "Tocca il pulsante dell’aspetto nella barra per aprire il menu Aspetto.",
+          "Tocca «Mushaf appearance».",
+          "Tocca «Customize or Change text color».",
+          "Scegli un colore: la pagina del mushaf lo mostra subito.",
+          "Per tornare ai colori originali: tocca la freccia indietro, poi «Default view». Oppure «Avanti» per tenere il tuo colore.",
+          "Tocca la freccia indietro fino al menu Aspetto.",
+          "«Testo in grassetto» si attiva o disattiva qui. Provalo se vuoi, poi tocca «Avanti».",
+          "«Colored Mushaf» si attiva o disattiva qui. Provalo se vuoi, poi tocca «Avanti»."
+        ]
+      ],
+      "khatma-plan": [
+        "Piano di khatma",
+        "Dove si trova il piano di khatma, come crearlo e cosa significa ogni opzione.",
+        [
+          "Tocca il pulsante degli elementi salvati nella barra.",
+          "Tocca «Khatma». Si trova anche nella pagina iniziale.",
+          "Tocca «Crea piano» per aprire le opzioni del piano. Qui hai già un piano. Tocca il pulsante di modifica (la matita) per vederne le opzioni. Non cambia nulla se non salvi.",
+          "Pagina iniziale: la pagina da cui parte la tua khatma.",
+          "Obiettivo: scegli una data di fine e l’app calcola le pagine al giorno, oppure scegli le pagine al giorno e calcola la data di fine.",
+          "Giorni di lettura: deseleziona i giorni in cui non leggi e le pagine si distribuiscono sugli altri.",
+          "Salvataggio dei progressi. Con il pulsante «Salva progressi»: salvati solo quando premi il pulsante. Automaticamente alla chiusura: i progressi vengono salvati fino alla pagina che precede quella aperta, così al ritorno riprendi da lì. Se è aperta l’ultima pagina, la khatma risulta completata.",
+          "Promemoria: attivalo e scegli un orario, e l’app ti ricorda le pagine del giorno.",
+          "Tocca «Salva» per salvare il piano, oppure «Cancel» per uscire senza modifiche."
+        ]
+      ],
+      "saved-items": [
+        "Elementi salvati",
+        "Seleziona un versetto, apri gli elementi salvati e scopri ogni opzione.",
+        [
+          "Tocca un versetto della pagina per selezionarlo.",
+          "Tocca il pulsante degli elementi salvati nella barra.",
+          "«Bookmarks»: conserva la posizione del versetto selezionato per tornarci, e sfoglia i tuoi segnalibri.",
+          "«Favorites»: aggiungi il versetto selezionato ai tuoi versetti preferiti e rileggili quando vuoi.",
+          "«Notes»: scrivi una nota sul versetto selezionato e ritrova le tue note.",
+          "«Khatma»: crea un piano per completare il Corano e segui i tuoi progressi.",
+          "«My Mushafs»: più di un mushaf, ognuno con la sua pagina, i suoi segnalibri e le sue note."
+        ]
+      ],
+      "offline-use": [
+        "Ascoltare e leggere senza internet",
+        "Come aprire la pagina dei contenuti offline e scaricare i mushaf e le recitazioni.",
+        [
+          "Tocca il pulsante delle impostazioni nella barra.",
+          "Tocca «Downloads and offline content».",
+          "La lettura è sempre pronta: il mushaf di Medina è dentro l’app e funziona senza internet, senza scaricare nulla.",
+          "«Testo Tajwid in grassetto»: download facoltativo, serve solo se vuoi il testo in grassetto nel mushaf Tajwid.",
+          "«Mushaf del Qatar»: scaricalo qui una volta, poi funziona senza internet.",
+          "«Offline recitations»: scegli il recitatore, poi scarica tutto il Corano o solo il juz corrente per ascoltarlo senza internet."
+        ]
+      ],
+      "tips/tips-page": [
+        "Guida all’uso",
+        "Qui trovi suggerimenti sulle funzioni dell’app. Aprili quando vuoi da questo pulsante o dalle Impostazioni.",
+        []
+      ],
+      "tips/khatma": [
+        "Piano di khatma",
+        "Pianifica di completare il Corano nei tempi che preferisci e segui i tuoi progressi giorno per giorno.",
+        []
+      ],
+      "tips/new-mushaf": [
+        "Un nuovo mushaf",
+        "Crea un altro mushaf con impostazioni e segnalibri propri, ad esempio uno per memorizzare e uno per ripassare.",
+        []
+      ],
+      "tips/learn": [
+        "Impara",
+        "Impara le regole del tajwid ed esercitati nella recitazione insieme al recitatore.",
+        []
+      ],
+      "tips/tafsir": [
+        "Tafsir e storie",
+        "Leggi il tafsir accanto ai versetti o sfoglia le storie del Corano.",
+        []
+      ],
+      "tips/translation": [
+        "Traduzione",
+        "Leggi la traduzione dei significati nella tua lingua, o la traslitterazione.",
+        []
+      ],
+      "tips/qibla": [
+        "Qibla",
+        "Trova la direzione della qibla ovunque con la bussola del telefono.",
+        []
+      ],
+      "tips/auto-scroll": [
+        "Scorrimento automatico",
+        "Tocca qui e il mushaf scorre da solo, alla velocità adatta alla tua lettura.",
+        []
+      ],
+      "tips/ayah-options": [
+        "Opzioni del versetto",
+        "Tieni premuto un versetto per ascoltarlo, leggerne il tafsir e la traduzione, o condividerlo.",
+        []
+      ],
+      "tips/ayah-card": [
+        "Scheda del versetto",
+        "Crea una bella scheda da qualsiasi versetto e condividila con gli amici: tieni premuto il versetto e scegli Scheda del versetto.",
+        []
+      ],
+      "tips/full-screen": [
+        "Schermo intero",
+        "Tocca due volte la pagina per entrare o uscire dallo schermo intero.",
+        []
+      ],
+      "tips/lock-menus": [
+        "Blocca i menu",
+        "Tocca il lucchetto per tenere i menu sullo schermo mentre leggi.",
+        []
+      ],
+      "tips/zoom": [
+        "Zoom",
+        "Allarga due dita per ingrandire il testo del mushaf e avvicinale per rimpicciolirlo.",
+        []
+      ],
+      "tips/index": [
+        "Indice",
+        "Apri l’indice per andare a qualsiasi sura, juz o pagina, o per passare da un tuo mushaf all’altro.",
+        []
+      ],
+      "tips/search": [
+        "Ricerca",
+        "Cerca qualsiasi parola nel Corano e vai direttamente dove compare.",
+        []
+      ],
+      "tips/bookmarks": [
+        "Segnalibri",
+        "Aggiungi segnalibri di colori diversi per scopi diversi: memorizzazione, ripasso o riflessione.",
+        []
+      ],
+      "tips/reciter": [
+        "Recitatore",
+        "Scegli dall’elenco il recitatore che ami ascoltare.",
+        []
+      ],
+      "tips/repeat-ayah": [
+        "Ripeti un versetto",
+        "Ripeti un versetto più volte per aiutarti a memorizzarlo.",
+        []
+      ],
+      "tips/background-listening": [
+        "Ascolto in background",
+        "La recitazione continua anche a schermo spento: ascoltala ovunque tu sia.",
+        []
+      ],
+      "tips/tafsir-source": [
+        "Fonte del tafsir",
+        "Scegli una vista con tafsir dal menu Modalità di lettura, poi tocca il nome del tafsir sopra il testo per sceglierne un altro tra diverse fonti affidabili.",
+        []
+      ],
+      "tips/ai-discussion": [
+        "Discussione con l’IA",
+        "Discuti il tafsir di qualsiasi versetto con l’IA: tieni premuto il versetto e scegli Discuti.",
+        []
+      ],
+      "tips/offline": [
+        "Download offline",
+        "Scarica recitazioni, tafsir e traduzioni per usarli senza connessione a Internet.",
+        []
+      ],
+      "tips/appearance": [
+        "Menu Aspetto",
+        "Nel menu Aspetto puoi attivare la modalità scura, scegliere il mushaf colorato, cambiare il colore del testo o dello sfondo e il tema dell’app.",
+        []
+      ],
+      "tips/spread": [
+        "Due pagine affiancate",
+        "Scegli «Mushaf a due pagine» in Modalità di lettura per vedere due pagine affiancate, come in un mushaf stampato. Funziona con il dispositivo in verticale o in orizzontale; in orizzontale rende meglio.",
+        []
+      ],
+      "tips/tajweed-mushaf": [
+        "Mushaf con tajwid",
+        "Prova il mushaf con tajwid a colori per vedere le regole di recitazione mentre leggi.",
+        []
+      ],
+      "tips/bold-font": [
+        "Carattere grassetto",
+        "Passa a un carattere del mushaf in grassetto per una lettura più chiara. Funziona solo con le pagine del mushaf.",
+        []
+      ],
+      "tips/qatar-mushaf": [
+        "Mushaf del Qatar",
+        "Scarica il mushaf del Qatar e sceglilo dal menu Aspetto.",
+        []
+      ],
+      "tips/kahf-reminder": [
+        "Promemoria di Al-Kahf",
+        "Attiva il promemoria del venerdì per leggere la sura Al-Kahf all’ora che scegli.",
+        []
+      ],
+      "tips/auto-open": [
+        "Apri il mushaf automaticamente",
+        "Seleziona questa opzione se vuoi saltare la pagina iniziale alla prossima apertura dell’app e andare direttamente al mushaf.",
+        []
+      ],
+      "tips/read-together": [
+        "Leggere insieme",
+        "Prova a condividere i tuoi progressi nel mushaf con i tuoi amici, o crea un gruppo per cerchi di recitazione e memorizzazione.",
+        []
+      ],
+      "reader-gestures": [
+        "Lettura",
+        "",
+        [
+          "Tieni premuto un versetto per ascoltarlo, leggerne il tafsir e la traduzione, o condividerlo.",
+          "Allarga due dita per ingrandire il testo del mushaf e avvicinale per rimpicciolirlo.",
+          "Scegli «Mushaf a due pagine» in Modalità di lettura per vedere due pagine affiancate, come in un mushaf stampato. Funziona con il dispositivo in verticale o in orizzontale; in orizzontale rende meglio."
+        ]
+      ]
+    },
+    "home": "Pagina iniziale"
+  },
+  "de": {
+    "title": "Benutzerhandbuch",
+    "guides": "Wichtigste Funktionen",
+    "tips": "Tipps",
+    "entries": {
+      "play-recitation": [
+        "Rezitation abspielen",
+        "Vers auswählen, Rezitationsmenü öffnen, Rezitator wählen, dann abspielen.",
+        [
+          "Tippen Sie auf einen Vers der Seite, um ihn auszuwählen.",
+          "Tippen Sie in der Leiste auf die Rezitationstaste, um das Menü zu öffnen.",
+          "Tippen Sie auf den Namen des Rezitators, um einen anderen zu wählen, oder auf „Weiter“, um ihn zu behalten.",
+          "Wählen Sie „Play ayah“, um nur den ausgewählten Vers zu hören, oder „Rezitation weiterführen“, um danach fortzufahren."
+        ]
+      ],
+      "mushaf-edition": [
+        "Mushaf-Ausgabe wechseln",
+        "Wählen Sie zwischen Medina-Mushaf und Katar-Mushaf.",
+        [
+          "Tippen Sie in der Leiste auf die Darstellungstaste, um das Menü zu öffnen.",
+          "Wählen Sie „Medina-Mushaf“ oder „Katar-Mushaf“. Der Katar-Mushaf muss beim ersten Mal eventuell heruntergeladen werden."
+        ]
+      ],
+      "reading-modes": [
+        "Mushaf und Lesemodus wechseln, ohne zur Startseite zurückzugehen",
+        "Gehen Sie die Lesemodi Tab für Tab durch und wählen Sie dann.",
+        [
+          "Tippen Sie in der Leiste auf die Taste für die Lesemodi.",
+          "Tippen Sie auf den Tab „Tadschwid“, um seinen Inhalt zu sehen.",
+          "Tippen Sie auf den Tab „Tafsir und Geschichten“, um seinen Inhalt zu sehen.",
+          "Tippen Sie auf den Tab „Übersetzung“, um seinen Inhalt zu sehen.",
+          "Tippen Sie auf den Tab „Rezitation“, um seinen Inhalt zu sehen.",
+          "Tippen Sie auf einen Modus, um ihn zu öffnen, oder schließen Sie das Menü, um im aktuellen zu bleiben."
+        ]
+      ],
+      "search-words": [
+        "In den Wörtern des Korans suchen",
+        "Ein Wort eingeben und zu seiner Stelle im Mushaf springen.",
+        [
+          "Tippen Sie in der Leiste auf die Suchtaste.",
+          "Geben Sie mindestens zwei Buchstaben eines Koranwortes auf Arabisch ein, zum Beispiel „الرحمن“.",
+          "Tippen Sie auf ein Ergebnis, um zu seiner Stelle im Mushaf zu springen."
+        ]
+      ],
+      "page-colors": [
+        "Text- und Hintergrundfarbe des Mushafs ändern",
+        "Farben anpassen, zum Standard zurückkehren und fette Schrift sowie farbigen Mushaf kennenlernen.",
+        [
+          "Tippen Sie in der Leiste auf die Darstellungstaste, um das Menü zu öffnen.",
+          "Tippen Sie auf „Mushaf appearance“.",
+          "Tippen Sie auf „Customize or Change text color“.",
+          "Wählen Sie eine Farbe; die Mushaf-Seite zeigt sie sofort.",
+          "Zurück zu den ursprünglichen Farben: Tippen Sie auf den Zurück-Pfeil und dann auf „Default view“. Oder auf „Weiter“, um Ihre Farbe zu behalten.",
+          "Tippen Sie auf den Zurück-Pfeil, bis Sie im Menü Darstellung sind.",
+          "„Fetter Text“ wird hier ein- oder ausgeschaltet. Probieren Sie es aus, wenn Sie möchten, und tippen Sie dann auf „Weiter“.",
+          "„Colored Mushaf“ wird hier ein- oder ausgeschaltet. Probieren Sie es aus, wenn Sie möchten, und tippen Sie dann auf „Weiter“."
+        ]
+      ],
+      "khatma-plan": [
+        "Khatma-Plan",
+        "Wo der Khatma-Plan ist, wie Sie einen anlegen und was jede Option bedeutet.",
+        [
+          "Tippen Sie in der Leiste auf die Taste für Gespeichertes.",
+          "Tippen Sie auf „Khatma“. Sie finden es auch auf der Startseite.",
+          "Tippen Sie auf „Plan erstellen“, um die Optionen des Plans zu öffnen. Hier haben Sie bereits einen Plan. Tippen Sie auf die Bearbeiten-Taste (den Stift), um seine Optionen zu sehen. Ohne Speichern ändert sich nichts.",
+          "Startseite: die Seite, ab der Ihre Khatma beginnt.",
+          "Ziel: Wählen Sie ein Enddatum, dann berechnet die App Ihre täglichen Seiten; oder wählen Sie die täglichen Seiten, dann berechnet sie das Enddatum.",
+          "Lesetage: Entfernen Sie die Tage, an denen Sie nicht lesen; die Seiten werden auf die übrigen verteilt.",
+          "Fortschritt speichern. Mit der Taste „Fortschritt speichern“: wird nur gespeichert, wenn Sie die Taste drücken. Automatisch beim Schließen: Ihr Fortschritt wird bis zur Seite vor der geöffneten gespeichert, damit Sie bei der Rückkehr dort weiterlesen. Ist die letzte Seite geöffnet, gilt die Khatma als abgeschlossen.",
+          "Erinnerung: Schalten Sie sie ein und wählen Sie eine Uhrzeit; die App erinnert Sie an Ihre täglichen Seiten.",
+          "Tippen Sie auf „Speichern“, um den Plan zu speichern, oder auf „Cancel“, um ohne Änderungen zu gehen."
+        ]
+      ],
+      "saved-items": [
+        "Gespeichertes",
+        "Wählen Sie eine Aya, öffnen Sie Gespeichertes und lernen Sie jede Option kennen.",
+        [
+          "Tippen Sie auf einen Vers der Seite, um ihn auszuwählen.",
+          "Tippen Sie in der Leiste auf die Taste für Gespeichertes.",
+          "„Bookmarks“: Merken Sie sich die Stelle der gewählten Aya für später und sehen Sie Ihre Lesezeichen durch.",
+          "„Favorites“: Fügen Sie die gewählte Aya zu Ihren Lieblings-Ayat hinzu und lesen Sie sie jederzeit.",
+          "„Notes“: Schreiben Sie eine Notiz zur gewählten Aya und kehren Sie zu Ihren Notizen zurück.",
+          "„Khatma“: Legen Sie einen Plan an, um den Koran abzuschließen, und verfolgen Sie Ihren Fortschritt.",
+          "„My Mushafs“: mehrere Mushafs, jeder mit eigener Seite, eigenen Lesezeichen und Notizen."
+        ]
+      ],
+      "offline-use": [
+        "Ohne Internet hören und lesen",
+        "Wie Sie zur Seite der Offline-Inhalte kommen und Mushafs und Rezitationen herunterladen.",
+        [
+          "Tippen Sie in der Leiste auf die Taste für Einstellungen.",
+          "Tippen Sie auf „Downloads and offline content“.",
+          "Lesen geht immer: Der Madinah-Mushaf ist in der App enthalten und funktioniert ohne Internet, ganz ohne Download.",
+          "„Fetter Tadschwid-Text“: ein optionaler Download, nur nötig, wenn Sie im Tajwid-Mushaf fetten Text möchten.",
+          "„Katar-Mushaf“: Laden Sie ihn hier einmal herunter, danach funktioniert er ohne Internet.",
+          "„Offline recitations“: Wählen Sie den Rezitator und laden Sie dann den ganzen Koran oder nur den aktuellen Dschuz herunter, um ohne Internet zu hören."
+        ]
+      ],
+      "tips/tips-page": [
+        "Benutzerhandbuch",
+        "Hier findest du Tipps zu den Funktionen der App. Öffne sie jederzeit über diese Taste oder in den Einstellungen.",
+        []
+      ],
+      "tips/khatma": [
+        "Khatma-Plan",
+        "Plane, den Koran in der für dich passenden Zeit vollständig zu lesen, und verfolge deinen Fortschritt Tag für Tag.",
+        []
+      ],
+      "tips/new-mushaf": [
+        "Ein neuer Mushaf",
+        "Lege einen weiteren Mushaf mit eigenen Einstellungen und Lesezeichen an, etwa einen zum Auswendiglernen und einen zum Wiederholen.",
+        []
+      ],
+      "tips/learn": [
+        "Lernen",
+        "Lerne die Tadschwid-Regeln und übe deine Rezitation zusammen mit dem Rezitator.",
+        []
+      ],
+      "tips/tafsir": [
+        "Tafsir und Geschichten",
+        "Lies den Tafsir neben den Versen oder stöbere in den Geschichten des Korans.",
+        []
+      ],
+      "tips/translation": [
+        "Übersetzung",
+        "Lies die Übersetzung der Bedeutungen in deiner Sprache oder die Umschrift.",
+        []
+      ],
+      "tips/qibla": [
+        "Qibla",
+        "Finde die Gebetsrichtung von überall mit dem Kompass deines Telefons.",
+        []
+      ],
+      "tips/auto-scroll": [
+        "Automatisches Scrollen",
+        "Tippe hier, und der Mushaf scrollt von selbst in einem Tempo, das zu deinem Lesen passt.",
+        []
+      ],
+      "tips/ayah-options": [
+        "Vers-Optionen",
+        "Halte einen Vers gedrückt, um ihn zu hören, seinen Tafsir und seine Übersetzung zu lesen oder ihn zu teilen.",
+        []
+      ],
+      "tips/ayah-card": [
+        "Verskarte",
+        "Gestalte aus einem Vers eine schöne Karte und teile sie mit deinen Freunden: Halte den Vers gedrückt und wähle Verskarte.",
+        []
+      ],
+      "tips/full-screen": [
+        "Vollbild",
+        "Tippe zweimal auf die Seite, um das Vollbild zu öffnen oder zu verlassen.",
+        []
+      ],
+      "tips/lock-menus": [
+        "Menüs fixieren",
+        "Tippe auf das Schloss, damit die Menüs beim Lesen sichtbar bleiben.",
+        []
+      ],
+      "tips/zoom": [
+        "Zoomen",
+        "Ziehe zwei Finger auseinander, um den Mushaf-Text zu vergrößern, und zusammen, um ihn zu verkleinern.",
+        []
+      ],
+      "tips/index": [
+        "Inhaltsverzeichnis",
+        "Öffne das Inhaltsverzeichnis, um zu einer Sure, einem Dschuz oder einer Seite zu springen oder zwischen deinen Mushafs zu wechseln.",
+        []
+      ],
+      "tips/search": [
+        "Suche",
+        "Suche ein beliebiges Wort im Koran und gehe direkt zu der Stelle, an der es steht.",
+        []
+      ],
+      "tips/bookmarks": [
+        "Lesezeichen",
+        "Setze Lesezeichen in verschiedenen Farben für verschiedene Zwecke: Auswendiglernen, Wiederholen oder Nachsinnen.",
+        []
+      ],
+      "tips/reciter": [
+        "Rezitator",
+        "Wähle aus der Liste den Rezitator, den du gern hörst.",
+        []
+      ],
+      "tips/repeat-ayah": [
+        "Vers wiederholen",
+        "Wiederhole einen Vers mehrmals, um ihn leichter auswendig zu lernen.",
+        []
+      ],
+      "tips/background-listening": [
+        "Im Hintergrund hören",
+        "Die Rezitation läuft auch bei ausgeschaltetem Bildschirm weiter, so kannst du überall zuhören.",
+        []
+      ],
+      "tips/tafsir-source": [
+        "Tafsir-Quelle",
+        "Wähle im Menü Lesemodi eine Ansicht mit Tafsir und tippe dann auf den Namen des Tafsirs über dem Text, um einen anderen aus mehreren vertrauenswürdigen Quellen zu wählen.",
+        []
+      ],
+      "tips/ai-discussion": [
+        "KI-Gespräch",
+        "Sprich mit der KI über den Tafsir eines Verses: Halte den Vers gedrückt und wähle Besprechen.",
+        []
+      ],
+      "tips/offline": [
+        "Offline-Downloads",
+        "Lade Rezitationen, Tafsire und Übersetzungen herunter, um sie ohne Internetverbindung zu nutzen.",
+        []
+      ],
+      "tips/appearance": [
+        "Darstellungsmenü",
+        "Im Darstellungsmenü kannst du den Dunkelmodus einschalten, den farbigen Mushaf wählen, Text- oder Hintergrundfarbe ändern und das Design der App anpassen.",
+        []
+      ],
+      "tips/spread": [
+        "Zwei Seiten nebeneinander",
+        "Wähle „Zweiseitiger Mushaf“ unter Lesemodi, um zwei Seiten nebeneinander zu sehen, wie in einem gedruckten Mushaf. Er funktioniert hochkant und quer; quer passt er am besten.",
+        []
+      ],
+      "tips/tajweed-mushaf": [
+        "Tadschwid-Mushaf",
+        "Probiere den farbigen Tadschwid-Mushaf aus, um beim Lesen die Rezitationsregeln zu sehen.",
+        []
+      ],
+      "tips/bold-font": [
+        "Fette Schrift",
+        "Wechsle zu einer fetten Mushaf-Schrift, um klarer zu lesen. Das gilt nur für die Mushaf-Seiten.",
+        []
+      ],
+      "tips/qatar-mushaf": [
+        "Katar-Mushaf",
+        "Lade den Katar-Mushaf herunter und wähle ihn im Darstellungsmenü.",
+        []
+      ],
+      "tips/kahf-reminder": [
+        "Al-Kahf-Erinnerung",
+        "Schalte die Freitagserinnerung ein, um Sure Al-Kahf zu einer Uhrzeit deiner Wahl zu lesen.",
+        []
+      ],
+      "tips/auto-open": [
+        "Mushaf automatisch öffnen",
+        "Aktiviere diese Option, wenn du beim nächsten Öffnen der App die Startseite überspringen und direkt zum Mushaf gehen möchtest.",
+        []
+      ],
+      "tips/read-together": [
+        "Gemeinsam lesen",
+        "Teile deinen Fortschritt im Mushaf mit deinen Freunden oder gründe eine Gruppe für Rezitations- und Auswendiglernkreise.",
+        []
+      ],
+      "reader-gestures": [
+        "Lesen",
+        "",
+        [
+          "Halte einen Vers gedrückt, um ihn zu hören, seinen Tafsir und seine Übersetzung zu lesen oder ihn zu teilen.",
+          "Ziehe zwei Finger auseinander, um den Mushaf-Text zu vergrößern, und zusammen, um ihn zu verkleinern.",
+          "Wähle „Zweiseitiger Mushaf“ unter Lesemodi, um zwei Seiten nebeneinander zu sehen, wie in einem gedruckten Mushaf. Er funktioniert hochkant und quer; quer passt er am besten."
+        ]
+      ]
+    },
+    "home": "Startseite"
+  },
+  "nl": {
+    "title": "Gebruikershandleiding",
+    "guides": "Belangrijkste functies",
+    "tips": "Tips",
+    "entries": {
+      "play-recitation": [
+        "Recitatie afspelen",
+        "Selecteer een vers, open het recitatiemenu, kies een recitator en speel af.",
+        [
+          "Tik op een vers op de pagina om het te selecteren.",
+          "Tik op de recitatieknop in de balk om het menu te openen.",
+          "Tik op de naam van de recitator om een andere te kiezen, of op ‘Volgende’ om deze te houden.",
+          "Kies ‘Play ayah’ om alleen het geselecteerde vers te horen, of ‘Recitatie voortzetten’ om daarna door te gaan."
+        ]
+      ],
+      "mushaf-edition": [
+        "Mushaf-editie wijzigen",
+        "Kies tussen de Medina-Mushaf en de Qatar-Mushaf.",
+        [
+          "Tik op de weergaveknop in de balk om het menu Weergave te openen.",
+          "Kies ‘Medina-Mushaf’ of ‘Qatar-Mushaf’. De Qatar-Mushaf moet de eerste keer mogelijk worden gedownload."
+        ]
+      ],
+      "reading-modes": [
+        "Mushaf en leesmodus wijzigen zonder terug te gaan naar de startpagina",
+        "Bekijk de leesmodi tab voor tab en kies daarna.",
+        [
+          "Tik op de knop voor leesmodi in de balk.",
+          "Tik op het tabblad ‘Tajweed’ om de inhoud te zien.",
+          "Tik op het tabblad ‘Tafsir en verhalen’ om de inhoud te zien.",
+          "Tik op het tabblad ‘Vertaling’ om de inhoud te zien.",
+          "Tik op het tabblad ‘Recitatie’ om de inhoud te zien.",
+          "Tik op een modus om die te openen, of sluit het menu om in de huidige te blijven."
+        ]
+      ],
+      "search-words": [
+        "Zoeken in de woorden van de Koran",
+        "Typ een woord en ga naar de plaats ervan in de Mushaf.",
+        [
+          "Tik op de zoekknop in de balk.",
+          "Typ ten minste twee letters van een Koranwoord in het Arabisch, bijvoorbeeld ‘الرحمن’.",
+          "Tik op een resultaat om naar de plaats ervan in de Mushaf te gaan."
+        ]
+      ],
+      "page-colors": [
+        "Tekst- en achtergrondkleur van de Mushaf wijzigen",
+        "Pas de kleuren aan, ga terug naar de standaard en ontdek het vette lettertype en de gekleurde Mushaf.",
+        [
+          "Tik op de weergaveknop in de balk om het menu Weergave te openen.",
+          "Tik op ‘Mushaf appearance’.",
+          "Tik op ‘Customize or Change text color’.",
+          "Kies een kleur; de Mushaf-pagina toont die meteen.",
+          "Terug naar de oorspronkelijke kleuren: tik op de terugpijl en dan op ‘Default view’. Of tik op ‘Volgende’ om uw kleur te houden.",
+          "Tik op de terugpijl tot u in het menu Weergave bent.",
+          "‘Vetgedrukte tekst’ zet u hier aan of uit. Probeer het als u wilt en tik dan op ‘Volgende’.",
+          "‘Colored Mushaf’ zet u hier aan of uit. Probeer het als u wilt en tik dan op ‘Volgende’."
+        ]
+      ],
+      "khatma-plan": [
+        "Khatma-plan",
+        "Waar het khatma-plan staat, hoe u er een maakt en wat elke optie betekent.",
+        [
+          "Tik op de knop voor opgeslagen items in de balk.",
+          "Tik op ‘Khatma’. Het staat ook op de startpagina.",
+          "Tik op ‘Plan maken’ om de opties van het plan te openen. U hebt hier al een plan. Tik op de bewerkknop (het potlood) om de opties te zien. Er verandert niets tenzij u opslaat.",
+          "Beginpagina: de pagina waar uw khatma begint.",
+          "Doel: kies een einddatum en de app berekent uw pagina’s per dag, of kies de pagina’s per dag en de app berekent de einddatum.",
+          "Leesdagen: vink de dagen uit waarop u niet leest; de pagina’s worden over de andere dagen verdeeld.",
+          "Voortgang opslaan. Met de knop ‘Voortgang opslaan’: wordt alleen opgeslagen wanneer u op de knop drukt. Automatisch bij het sluiten: uw voortgang wordt opgeslagen tot de pagina vóór de geopende pagina, zodat u daar verdergaat wanneer u terugkomt. Is de laatste pagina geopend, dan telt de khatma als voltooid.",
+          "Herinnering: zet hem aan en kies een tijd; de app herinnert u aan uw pagina’s van de dag.",
+          "Tik op ‘Opslaan’ om het plan op te slaan, of op ‘Cancel’ om zonder wijzigingen te stoppen."
+        ]
+      ],
+      "saved-items": [
+        "Opgeslagen items",
+        "Selecteer een aya, open de opgeslagen items en bekijk waar elke optie voor dient.",
+        [
+          "Tik op een vers op de pagina om het te selecteren.",
+          "Tik op de knop voor opgeslagen items in de balk.",
+          "‘Bookmarks’: bewaar de plaats van de geselecteerde aya om later terug te keren, en blader door uw bladwijzers.",
+          "‘Favorites’: voeg de geselecteerde aya toe aan uw favoriete aya’s en lees ze wanneer u wilt.",
+          "‘Notes’: schrijf een notitie bij de geselecteerde aya en bekijk uw notities opnieuw.",
+          "‘Khatma’: maak een plan om de Koran uit te lezen en volg uw voortgang.",
+          "‘My Mushafs’: meer dan één mushaf, elk met een eigen pagina, bladwijzers en notities."
+        ]
+      ],
+      "offline-use": [
+        "Luisteren en lezen zonder internet",
+        "Hoe u bij de pagina met offline inhoud komt en de mushafs en recitaties downloadt.",
+        [
+          "Tik op de instellingenknop in de balk.",
+          "Tik op ‘Downloads and offline content’.",
+          "Lezen kan altijd: de Medina-mushaf zit in de app en werkt zonder internet, zonder iets te downloaden.",
+          "‘Vetgedrukte tajwid-tekst’: een optionele download, alleen nodig als u vette tekst in de Tajwied-mushaf wilt.",
+          "‘Qatar-Mushaf’: download hem hier één keer, daarna werkt hij zonder internet.",
+          "‘Offline recitations’: kies de recitator en download daarna de hele Koran of alleen de huidige juz om zonder internet te luisteren."
+        ]
+      ],
+      "tips/tips-page": [
+        "Gebruikershandleiding",
+        "Hier vind je tips over de functies van de app. Open ze altijd via deze knop of via Instellingen.",
+        []
+      ],
+      "tips/khatma": [
+        "Khatma-plan",
+        "Maak een plan om de Koran uit te lezen in de tijd die bij je past, en volg je voortgang dag na dag.",
+        []
+      ],
+      "tips/new-mushaf": [
+        "Een nieuwe Mushaf",
+        "Maak nog een Mushaf met eigen instellingen en bladwijzers, bijvoorbeeld een om te memoriseren en een om te herhalen.",
+        []
+      ],
+      "tips/learn": [
+        "Leren",
+        "Leer de tajwiedregels en oefen je recitatie samen met de reciteur.",
+        []
+      ],
+      "tips/tafsir": [
+        "Tafsir en verhalen",
+        "Lees de tafsir naast de verzen, of blader door de verhalen van de Koran.",
+        []
+      ],
+      "tips/translation": [
+        "Vertaling",
+        "Lees de vertaling van de betekenissen in je eigen taal, of de transliteratie.",
+        []
+      ],
+      "tips/qibla": [
+        "Qibla",
+        "Vind overal de gebedsrichting met het kompas van je telefoon.",
+        []
+      ],
+      "tips/auto-scroll": [
+        "Automatisch scrollen",
+        "Tik hier en de Mushaf scrolt vanzelf, op een snelheid die bij jouw lezen past.",
+        []
+      ],
+      "tips/ayah-options": [
+        "Versopties",
+        "Houd een vers ingedrukt om het te beluisteren, de tafsir en vertaling te lezen of het te delen.",
+        []
+      ],
+      "tips/ayah-card": [
+        "Verskaart",
+        "Maak een mooie kaart van een vers en deel hem met je vrienden: houd het vers ingedrukt en kies Verskaart.",
+        []
+      ],
+      "tips/full-screen": [
+        "Volledig scherm",
+        "Tik twee keer op de pagina om volledig scherm te openen of te sluiten.",
+        []
+      ],
+      "tips/lock-menus": [
+        "Menu’s vastzetten",
+        "Tik op het slotje om de menu’s tijdens het lezen in beeld te houden.",
+        []
+      ],
+      "tips/zoom": [
+        "Zoomen",
+        "Spreid twee vingers om de Mushaf-tekst te vergroten, en knijp ze samen om hem te verkleinen.",
+        []
+      ],
+      "tips/index": [
+        "Inhoudsopgave",
+        "Open de inhoudsopgave om naar een soera, juz of pagina te gaan, of om tussen je Mushafs te wisselen.",
+        []
+      ],
+      "tips/search": [
+        "Zoeken",
+        "Zoek een woord in de Koran en ga meteen naar de plek waar het staat.",
+        []
+      ],
+      "tips/bookmarks": [
+        "Bladwijzers",
+        "Zet bladwijzers in verschillende kleuren voor verschillende doelen: memoriseren, herhalen of overdenken.",
+        []
+      ],
+      "tips/reciter": [
+        "Reciteur",
+        "Kies uit de lijst de reciteur naar wie je graag luistert.",
+        []
+      ],
+      "tips/repeat-ayah": [
+        "Vers herhalen",
+        "Herhaal een vers een paar keer om het makkelijker te memoriseren.",
+        []
+      ],
+      "tips/background-listening": [
+        "Luisteren op de achtergrond",
+        "De recitatie speelt door met het scherm uit, zodat je overal kunt luisteren.",
+        []
+      ],
+      "tips/tafsir-source": [
+        "Tafsirbron",
+        "Kies een weergave met tafsir in het menu Leesmodi en tik dan op de naam van de tafsir boven de tekst om een andere te kiezen uit verschillende betrouwbare bronnen.",
+        []
+      ],
+      "tips/ai-discussion": [
+        "Gesprek met AI",
+        "Bespreek de tafsir van een vers met AI: houd het vers ingedrukt en kies Bespreken.",
+        []
+      ],
+      "tips/offline": [
+        "Offline downloads",
+        "Download recitaties, tafsirs en vertalingen om ze zonder internetverbinding te gebruiken.",
+        []
+      ],
+      "tips/appearance": [
+        "Weergavemenu",
+        "In het weergavemenu kun je de donkere modus aanzetten, de gekleurde Mushaf kiezen, de tekst- of achtergrondkleur wijzigen en het thema van de app aanpassen.",
+        []
+      ],
+      "tips/spread": [
+        "Twee pagina’s naast elkaar",
+        "Kies “Mushaf met twee pagina’s” bij Leesmodi om twee pagina’s naast elkaar te zien, zoals in een gedrukte Mushaf. Het werkt staand en liggend; liggend past het best.",
+        []
+      ],
+      "tips/tajweed-mushaf": [
+        "Tajwied-Mushaf",
+        "Probeer de gekleurde tajwied-Mushaf om tijdens het lezen de recitatieregels te zien.",
+        []
+      ],
+      "tips/bold-font": [
+        "Vetgedrukt lettertype",
+        "Kies een vetgedrukt Mushaf-lettertype voor duidelijker lezen. Dit werkt alleen op de Mushaf-pagina’s.",
+        []
+      ],
+      "tips/qatar-mushaf": [
+        "Qatar-Mushaf",
+        "Download de Qatar-Mushaf en kies hem in het weergavemenu.",
+        []
+      ],
+      "tips/kahf-reminder": [
+        "Al-Kahf-herinnering",
+        "Zet de vrijdagherinnering aan om soera Al-Kahf te lezen op een tijd die jij kiest.",
+        []
+      ],
+      "tips/auto-open": [
+        "Mushaf automatisch openen",
+        "Vink deze optie aan als je de startpagina de volgende keer wilt overslaan en direct naar de Mushaf wilt gaan.",
+        []
+      ],
+      "tips/read-together": [
+        "Samen lezen",
+        "Probeer je voortgang in de Mushaf te delen met je vrienden, of maak een groep voor recitatie- en memorisatiekringen.",
+        []
+      ],
+      "reader-gestures": [
+        "Lezen",
+        "",
+        [
+          "Houd een vers ingedrukt om het te beluisteren, de tafsir en vertaling te lezen of het te delen.",
+          "Spreid twee vingers om de Mushaf-tekst te vergroten, en knijp ze samen om hem te verkleinen.",
+          "Kies “Mushaf met twee pagina’s” bij Leesmodi om twee pagina’s naast elkaar te zien, zoals in een gedrukte Mushaf. Het werkt staand en liggend; liggend past het best."
+        ]
+      ]
+    },
+    "home": "Startpagina"
+  },
+  "screenshots": {
+    "": [
+      {
+        "file": "app-home.png",
+        "label": "app-home"
+      }
+    ],
+    "tips/auto-open": [
+      {
+        "file": "app-home.png",
+        "label": "app-home"
+      }
+    ]
+  }
+}

@@ -67,7 +67,8 @@
     "androidPackage": "com.moalemadi.qurankareem",
     "iosBundleId": "com.mushaf.reader",
     "stores": {
-      "android": "https://play.google.com/store/apps/details?id=com.moalemadi.qurankareem"
+      "android": "https://play.google.com/store/apps/details?id=com.moalemadi.qurankareem",
+      "ios": "https://apps.apple.com/app/id6814167296"
     },
     "screenshots": []
   },
