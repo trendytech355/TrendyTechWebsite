@@ -3379,18 +3379,5 @@
     },
     "home": "Startpagina"
   },
-  "screenshots": {
-    "": [
-      {
-        "file": "app-home.png",
-        "label": "app-home"
-      }
-    ],
-    "tips/auto-open": [
-      {
-        "file": "app-home.png",
-        "label": "app-home"
-      }
-    ]
-  }
+  "screenshots": {}
 }
