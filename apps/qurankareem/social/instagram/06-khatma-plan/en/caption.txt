@@ -1,0 +1,18 @@
+Khatma plan
+
+Where the Khatma plan is, how to create one, and what each option means.
+
+1. Tap the saved items button in the bar.
+2. Tap “Khatma plan”. It is also on the home page.
+3. Tap “Create plan” to open the plan’s options. You already have a plan here. Tap the edit button (the pencil) to see its options. Nothing changes unless you save.
+4. Start page: the page your khatma begins from.
+5. Goal: choose a finish date and the app works out your daily pages, or choose the daily pages and it works out the finish date.
+6. Reading days: untick the days you do not read, and the pages are spread over the others.
+7. Saving progress. With the “Save progress” button: saved only when you press the button. Automatically when closing: your progress is saved up to the page before the open one, so you continue from the open page when you come back. If the last page is open, the khatma counts as complete.
+8. Reminder: turn it on and choose a time, and the app reminds you of your daily pages.
+9. Tap “Save” to save the plan, or “Cancel” to leave without changes.
+
+Quran Kareem is on the App Store and Google Play.
+More guides at trendytech.info
+
+#QuranKareem #Quran #QuranApp #Mushaf #QuranRecitation #Tilawah
