@@ -1,0 +1,49 @@
+name: Instagram schedule
+
+# Posts the day's Quran Kareem items to Instagram (account app.qurankareem).
+# Times are UTC; Qatar is UTC+3. The second run of each pair is a retry: the script
+# skips whatever is already on the account, so it posts only what is missing.
+on:
+  schedule:
+    - cron: '30 7 * * *'    # 10:30 Qatar: reel row and stories
+    - cron: '30 8 * * *'    # 11:30 Qatar: retry
+    - cron: '30 15 * * *'   # 18:30 Qatar: tip row (and anything missing from the morning)
+    - cron: '30 16 * * *'   # 19:30 Qatar: retry
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'check = read only, post = publish what is missing'
+        type: choice
+        options: [check, post]
+        default: check
+      date:
+        description: 'Day to act on, YYYY-MM-DD (empty = today in Qatar)'
+        required: false
+      slot:
+        type: choice
+        options: [auto, morning, evening]
+        default: auto
+
+permissions:
+  contents: read
+
+concurrency:
+  group: instagram-schedule
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          MODE: ${{ github.event_name == 'schedule' && 'post' || inputs.mode }}
+          DAY: ${{ inputs.date }}
+          SLOT: ${{ inputs.slot || 'auto' }}
+        run: |
+          args=("$MODE" --slot "$SLOT")
+          if [ -n "$DAY" ]; then args+=(--date "$DAY"); fi
+          python3 scripts/instagram/ig_post.py "${args[@]}"
