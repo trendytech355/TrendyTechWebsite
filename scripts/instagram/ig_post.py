@@ -19,7 +19,8 @@ Standard library only.
 """
 import argparse, datetime, json, os, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request
 
-API = 'https://graph.instagram.com/v27.0'
+API = 'https://graph.facebook.com/v27.0'   # token from the app dashboard: Instagram > API setup with Unified login
+ACCOUNT = 'app.qurankareem'
 QATAR = datetime.timezone(datetime.timedelta(hours=3))
 HERE = pathlib.Path(__file__).resolve().parent
 EVENING_FROM_HOUR = 14          # "auto": before 14:00 Qatar only the morning list, after it both
@@ -158,9 +159,14 @@ def main():
     schedule = json.loads((HERE / 'schedule.json').read_text())
     entry = schedule.get(day)
 
-    me = call('GET', 'me', {'fields': 'user_id,username,account_type'})
-    uid = me['user_id']
-    print(f'account: {me.get("username")} ({me.get("account_type")})   day: {day}   time in Qatar: {now:%H:%M}')
+    # With a Unified login token "/me" is the app's system user, not the Instagram account,
+    # so the Instagram account id is looked up among the accounts the token was given.
+    accounts = call('GET', 'me/assigned_instagram_accounts', {'fields': 'id,username'}).get('data', [])
+    me = next((x for x in accounts if x.get('username') == ACCOUNT), None)
+    if not me:
+        raise ApiError(f'the token is not connected to {ACCOUNT} (it sees: {", ".join(x.get("username", "?") for x in accounts) or "no account"})')
+    uid = me['id']
+    print(f'account: {me["username"]}   day: {day}   time in Qatar: {now:%H:%M}')
     if a.mode == 'check':
         try:
             lim = call('GET', f'{uid}/content_publishing_limit', {'fields': 'quota_usage,config'})
