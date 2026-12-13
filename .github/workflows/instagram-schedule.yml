@@ -5,10 +5,12 @@ name: Instagram schedule
 # skips whatever is already on the account, so it posts only what is missing.
 on:
   schedule:
-    - cron: '30 7 * * *'    # 10:30 Qatar: reel row and stories
-    - cron: '30 8 * * *'    # 11:30 Qatar: retry
-    - cron: '30 15 * * *'   # 18:30 Qatar: tip row (and anything missing from the morning)
-    - cron: '30 16 * * *'   # 19:30 Qatar: retry
+    # Backup only: a timer on the owner's Mac starts this job at 10:00 and 20:00 Qatar time.
+    # These runs post only what is still missing, and never before a list's hour (see ig_post.py).
+    - cron: '30 8 * * *'    # 11:30 Qatar: backup for the reel row and stories
+    - cron: '30 10 * * *'   # 13:30 Qatar: second backup
+    - cron: '30 18 * * *'   # 21:30 Qatar: backup for the tip row
+    - cron: '0 20 * * *'    # 23:00 Qatar: second backup
   workflow_dispatch:
     inputs:
       mode:

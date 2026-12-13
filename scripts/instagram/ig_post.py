@@ -23,7 +23,15 @@ API = 'https://graph.facebook.com/v27.0'   # token from the app dashboard: Insta
 ACCOUNT = 'app.qurankareem'
 QATAR = datetime.timezone(datetime.timedelta(hours=3))
 HERE = pathlib.Path(__file__).resolve().parent
-EVENING_FROM_HOUR = 14          # "auto": before 14:00 Qatar only the morning list, after it both
+# "auto" posts a list only once its hour has come (Qatar time), so a run that starts early or
+# arrives late from the day before posts nothing ahead of time. --date or an explicit --slot skips this.
+MORNING_FROM = (10, 0)          # reel row and stories
+EVENING_FROM = (20, 0)          # tip row
+
+
+def due_slots(now):
+    t = (now.hour, now.minute)
+    return [s for s, start in (('morning', MORNING_FROM), ('evening', EVENING_FROM)) if t >= start]
 PAUSE_BETWEEN_POSTS = 20        # seconds, so the posts land on the grid in order
 CONTAINER_TIMEOUT = 600         # seconds to wait for Instagram to process one upload
 
@@ -179,7 +187,10 @@ def main():
         return 0
 
     if a.slot == 'auto':
-        slots = ['morning'] if (not a.date and now.hour < EVENING_FROM_HOUR) else ['morning', 'evening']
+        slots = ['morning', 'evening'] if a.date else due_slots(now)
+        if not slots:
+            print(f'nothing is due yet (morning list from {MORNING_FROM[0]:02}:{MORNING_FROM[1]:02}, evening list from {EVENING_FROM[0]:02}:{EVENING_FROM[1]:02} Qatar time)')
+            return 0
     else:
         slots = [a.slot]
     # Number each post within its kind over the whole day, so "the 2nd carousel" means the same in every run.
